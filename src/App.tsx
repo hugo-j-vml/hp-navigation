@@ -21,26 +21,22 @@ function initialVariant(): string {
 
 export default function App() {
   const [variant, setVariant] = useState(initialVariant)
-  const [lastLink, setLastLink] = useState<string | null>(null)
   const isDesktop = useMediaQuery(DESKTOP_QUERY)
   const [showPage, setShowPage] = useState(true)
 
   function choose(next: string) {
     setVariant(next)
-    setLastLink(null)
     const url = new URL(window.location.href)
     url.searchParams.set('ia', next)
     window.history.replaceState(null, '', url)
   }
 
-  // Demo only: the prototype's page URLs don't exist, so show where a link
-  // would go instead of navigating to a 404.
+  // Demo only: the prototype's page URLs don't exist, so don't navigate to a 404.
   function showLinkTarget(event: MouseEvent) {
     const link = (event.target as HTMLElement).closest('a')
     const href = link?.getAttribute('href')
     if (!link || !href || href.startsWith('?')) return
     event.preventDefault()
-    setLastLink(href)
   }
 
   return (
@@ -65,9 +61,6 @@ export default function App() {
           />{' '}
           Show page content
         </label>
-        <span className="demo-bar__link" aria-live="polite">
-          {lastLink ? `Link clicked: ${lastLink}` : 'Links show their destination here'}
-        </span>
       </div>
 
       {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
