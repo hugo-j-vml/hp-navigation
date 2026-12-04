@@ -2,23 +2,17 @@
  * DRAFT props contract for the Header component.
  *
  * This is the shape the CMS would need to supply. It is a starting point and
- * will change once the new IA and Figma designs are settled. See docs/SPEC.md.
+ * will change once the Figma designs are settled. See docs/SPEC.md.
  */
 
-export interface NavLink {
+/**
+ * One item in the navigation tree. The tree can nest to any depth: level 1
+ * items are the top-level nav buttons, and their children fill the panel.
+ */
+export interface NavNode {
   title: string
   href: string
-  /** Optional short description shown under the title in a panel. */
-  description?: string
-  /** Second-level links nested under this link. */
-  children?: NavLink[]
-}
-
-export interface NavSection {
-  title: string
-  href: string
-  /** Links shown inside this section's mega-menu panel. */
-  links: NavLink[]
+  children?: NavNode[]
 }
 
 export interface UtilityLink {
@@ -29,6 +23,7 @@ export interface UtilityLink {
 export interface HeaderProps {
   siteName: string
   logoHref: string
-  sections: NavSection[]
+  /** Level 1 items. Each one's `children` become its panel contents. */
+  sections: NavNode[]
   utilityLinks: UtilityLink[]
 }

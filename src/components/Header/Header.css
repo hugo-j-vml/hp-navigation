@@ -96,3 +96,25 @@
 .header__panel a:hover {
   text-decoration: underline;
 }
+
+/* Placeholder tree styling until the panel layout is designed. */
+.header__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.header__list[data-depth='0'] {
+  display: contents;
+}
+
+.header__list[data-depth='0'] > li > a {
+  font-weight: var(--font-weight-semibold);
+}
+
+.header__list[data-depth='1'],
+.header__list[data-depth='2'],
+.header__list[data-depth='3'] {
+  padding-left: var(--space-3);
+  font-size: 0.875rem;
+}

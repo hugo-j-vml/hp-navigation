@@ -1,6 +1,20 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import './Header.css'
-import type { HeaderProps } from './types'
+import type { HeaderProps, NavNode } from './types'
+
+/** Renders any depth of the tree as nested lists. Layout comes from Figma. */
+function NavList({ nodes, depth = 0 }: { nodes: NavNode[]; depth?: number }) {
+  return (
+    <ul className="header__list" data-depth={depth}>
+      {nodes.map((node) => (
+        <li key={node.href}>
+          <a href={node.href}>{node.title}</a>
+          {node.children && <NavList nodes={node.children} depth={depth + 1} />}
+        </li>
+      ))}
+    </ul>
+  )
+}
 
 /**
  * Header skeleton. Desktop disclosure-style mega-menu only for now; the real
@@ -88,11 +102,7 @@ export function Header({ siteName, logoHref, sections, utilityLinks }: HeaderPro
           inert={openIndex !== i}
         >
           <div className="header__panel-inner">
-            {section.links.map((link) => (
-              <a key={link.href} href={link.href}>
-                {link.title}
-              </a>
-            ))}
+            <NavList nodes={section.children ?? []} />
           </div>
         </div>
       ))}
