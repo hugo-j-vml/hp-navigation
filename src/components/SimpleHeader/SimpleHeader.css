@@ -1,0 +1,291 @@
+/*
+ * Simple header: slim bar plus a mega menu that reveals the IA column by
+ * column. Measurements come from the Figma frame "nav | combo | large"
+ * (1200 x 88). Colours, type and spacing use the tokens in tokens.css.
+ */
+
+:where(.simple-header) ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.simple-header) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:where(.simple-header) button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.simple-header {
+  position: relative;
+  z-index: 10;
+  background: var(--color-neutral-white);
+  box-shadow: var(--shadow-nav);
+  font-family: var(--font-family);
+  color: var(--color-text);
+}
+
+/* ---- Bar ------------------------------------------------------------- */
+
+.simple-header__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
+  height: 88px;
+  margin: 0 auto;
+  padding: 0 var(--nav-gutter);
+}
+
+.simple-header__logo {
+  display: block;
+  flex: none;
+  line-height: 0;
+}
+
+.simple-header__logo img {
+  display: block;
+  width: 166px;
+  height: auto;
+}
+
+.simple-header__actions {
+  display: flex;
+  height: 60px;
+}
+
+.simple-header__action {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 100%;
+  padding: 0 20px;
+  font-size: var(--text-body-size);
+  line-height: 22px;
+  letter-spacing: 0.0032px;
+  white-space: nowrap;
+}
+
+.simple-header__action--small {
+  font-size: 0.875rem;
+  line-height: 20px;
+}
+
+.simple-header__icon {
+  display: grid;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+}
+
+.simple-header__icon img {
+  display: block;
+  max-width: none;
+}
+
+.simple-header__action:hover,
+.simple-header__item:hover,
+.simple-header__overview:hover,
+.simple-header__back:hover {
+  color: var(--color-core-dark-red);
+}
+
+.simple-header :is(a, button):focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+}
+
+/* ---- Panel ----------------------------------------------------------- */
+
+.simple-header__panel {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  z-index: 2;
+  border-top: 1px solid var(--color-neutral-black-20);
+  background: var(--color-neutral-white);
+  box-shadow: var(--shadow-nav);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition:
+    opacity var(--duration-base) var(--ease-standard),
+    transform var(--duration-base) var(--ease-standard),
+    visibility 0s linear var(--duration-base);
+}
+
+.simple-header__panel[data-open='true'] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition-delay: 0s;
+}
+
+/* The track count is fixed, so column widths do not change as columns appear. */
+.simple-header__columns {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  box-sizing: border-box;
+  max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
+  min-height: 420px;
+  margin: 0 auto;
+  padding: 0 var(--nav-gutter);
+}
+
+.simple-header__column {
+  padding: var(--space-5) var(--space-4) var(--space-6);
+  border-right: 1px solid var(--color-neutral-black-20);
+  animation: simple-header-reveal var(--duration-base) var(--ease-standard);
+}
+
+.simple-header__column:first-child {
+  padding-left: 0;
+}
+
+.simple-header__column:last-child {
+  border-right: 0;
+}
+
+/* Line the root list up with the lists beside it, which sit under a "View all" link. */
+.simple-header__column[data-level='root'] {
+  padding-top: calc(var(--space-5) + var(--space-2) * 2 + var(--text-body-line));
+}
+
+/* Only the root column keeps its right border once nothing is revealed beside it. */
+.simple-header__column[data-level='root']:last-child {
+  border-right: 1px solid var(--color-neutral-black-20);
+}
+
+@keyframes simple-header-reveal {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+}
+
+.simple-header__overview,
+.simple-header__back {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-body-size);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--text-body-line);
+  color: var(--color-core-orange);
+}
+
+.simple-header__back img {
+  transform: rotate(180deg);
+}
+
+.simple-header__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  box-sizing: border-box;
+  width: 100%;
+  padding: var(--space-3);
+  border-radius: 4px;
+  font-size: var(--text-body-lg-size);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--text-body-lg-line);
+  letter-spacing: var(--text-body-lg-tracking);
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.simple-header__item img {
+  flex: none;
+}
+
+.simple-header__item[data-active='true'] {
+  background: var(--color-surface-alt);
+}
+
+/* Deeper columns read as supporting links, so they are a step lighter. */
+.simple-header__column[data-level='child'] .simple-header__item {
+  font-weight: var(--font-weight-regular);
+}
+
+/* ---- Scrim ----------------------------------------------------------- */
+
+.simple-header__scrim {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  z-index: 1;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--duration-base) var(--ease-standard),
+    visibility 0s linear var(--duration-base);
+}
+
+.simple-header__scrim[data-open='true'] {
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+/* ---- Tablet and mobile ----------------------------------------------- */
+
+@media (max-width: 1023px) {
+  .simple-header__action--small .simple-header__label {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .simple-header__bar {
+    height: 72px;
+    padding: 0 var(--space-2) 0 var(--space-4);
+  }
+
+  .simple-header__logo img {
+    width: 120px;
+  }
+
+  .simple-header__action {
+    padding: 0 var(--space-2);
+  }
+
+  /* Icon only; the text stays available to screen readers. */
+  .simple-header__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .simple-header__columns {
+    min-height: 0;
+    padding: 0 var(--space-2);
+  }
+
+  .simple-header__column,
+  .simple-header__column:first-child,
+  .simple-header__column[data-level='root'],
+  .simple-header__column[data-level='root']:last-child {
+    padding: var(--space-3) var(--space-2) var(--space-5);
+    border-right: 0;
+  }
+}

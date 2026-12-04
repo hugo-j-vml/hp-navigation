@@ -1,7 +1,7 @@
 # Status and next steps
 
 Live preview: https://hugo-j-vml.github.io/hp-navigation/ (pick a variant
-with `?ia=control`, `?ia=audience` or `?ia=problem-led`).
+with `?ia=control`, `?ia=audience`, `?ia=problem-led`, `?ia=audience-simple` or `?ia=problem-led-simple`).
 
 ## Built
 
@@ -10,6 +10,8 @@ with `?ia=control`, `?ia=audience` or `?ia=problem-led`).
 | Audience-led | Designed and built | Designed and built | Designed and built, with drill-in |
 | Control (production) | Rebuilt from grabs | Placeholder | Placeholder |
 | Problem-led | Placeholder | Placeholder | Placeholder |
+| Simple design, audience-led IA | Built (first pass) | Built (first pass) | Built (first pass) |
+| Simple design, problem-led IA | Built (first pass) | Built (first pass) | Built (first pass) |
 
 Also built: the demo bar (variant picker), the
 static homepage snapshot under the headers, and the GitHub Pages workflow.
@@ -18,7 +20,10 @@ static homepage snapshot under the headers, and the GitHub Pages workflow.
 
 1. **Control tablet and mobile.** Waiting on grabs of the production menu in
    its open and drill-in states.
-2. **Problem-led design.** Waiting on Figma frames.
+2. **Problem-led design.** Waiting on Figma frames. The simple design now
+   shows the problem-led IA in the meantime.
+   **Simple design.** Only the bar is designed in Figma; the mega menu is a first
+   pass to test and refine (see `docs/SPEC.md` section 1e).
 3. **Featured photos** for the control's Faults & outages, Help & support
    and Your community panels (currently a grey block).
 4. **Acceptance checks.** Turn the checklist in `docs/SPEC.md` section 4 into

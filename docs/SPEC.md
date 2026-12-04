@@ -213,6 +213,53 @@ header styles do not depend on it, and it is shown in an iframe so the site's
 own CSS cannot leak into the header components. See
 `public/reference/home/README.md` for how it was captured and changed.
 
+## 1e. Simple header (mega menu, any IA)
+
+Source: Figma "nav | combo | large" (1200 x 88). Only the bar is designed; the
+mega menu below it is a first pass built from the other mega menus, to be
+tested and refined.
+
+Component: `SimpleHeader`. Props (`src/components/SimpleHeader/types.ts`):
+`logo`, `sections` (the IA tree), `menuLabel`, `login`, `search`, `outages`.
+The same component shows the audience-led or the problem-led IA.
+
+Bar: 88px high, content no wider than 1200px. Logo on the left. On the right,
+four items with an icon, 8px gap and 20px side padding: Menu (button), Log in,
+Search, and the fault line "Faults & outages: 13 23 51" (14px text; the rest
+16px). Nothing wraps. Text goes navy to dark red on hover, with no underline.
+While the menu is open the Menu icon becomes a close icon.
+
+Mega menu: opens under the bar on click of Menu, full width, with the page
+dimmed and blurred behind it. Content is limited to 1200px. It reveals the IA
+one column at a time:
+
+- Column 1 is level 1. The first item is already chosen when the menu opens
+  (desktop and tablet), so the second column is never empty.
+- Choosing an item that has children shows them in the next column. This
+  works to any depth. By mouse, a short hover (100ms) is enough; by touch or
+  click, tap it; by keyboard, press Right arrow.
+- Items without children are plain links. Hovering one collapses the columns to
+  its right.
+- Every column after the first starts with "View all {parent}", a link to the
+  parent page, because choosing a parent only reveals its children.
+- The chosen item has a pale grey background. Chevrons mark items that open.
+
+Columns visible: 4 from 1024px, 2 from 768px, 1 below that. When the chosen path
+is deeper than the visible columns, the earlier ones are hidden and a Back
+button appears, so mobile works as a drill-in list without a separate design.
+On narrow screens the bar shows icons only (labels stay for screen readers) and
+the fault line text is hidden below 1024px.
+
+Keyboard: Enter or Space on Menu toggles. Up and Down move within a column,
+Right opens the item's children and moves into them, Left returns to the
+parent. Esc closes and returns focus to Menu. Moving focus out of the header
+closes it. The closed panel is `inert`.
+
+Open design questions for this variant: whether hover should reveal columns
+at all (click only is calmer), whether the root column should show the audience
+or problem items with a different weight, a featured card in the empty space on
+the right, and how the fault line should look on mobile.
+
 ## 2. Accessibility
 
 - Menu triggers are `<button>` elements with `aria-expanded` and `aria-controls`.

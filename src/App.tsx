@@ -4,19 +4,35 @@ import { AudienceHeader } from './components/AudienceHeader/AudienceHeader'
 import { DESKTOP_QUERY } from './components/AudienceHeader/breakpoints'
 import { ControlHeader } from './components/ControlHeader/ControlHeader'
 import { Header } from './components/Header/Header'
+import { SimpleHeader } from './components/SimpleHeader/SimpleHeader'
 import { ReferencePage } from './components/ReferencePage/ReferencePage'
 import { useMediaQuery } from './hooks/useMediaQuery'
 import { baseProps } from './fixtures/base'
 import { audienceHeaderProps } from './fixtures/audienceHeader'
 import { controlHeaderProps } from './fixtures/controlHeader'
+import { simpleHeaderBase } from './fixtures/simpleHeader'
 import { iaVariants } from './fixtures/ia'
 
 const DEFAULT_VARIANT = 'control'
 
+/**
+ * Variants that use the "simple" design (slim bar and mega menu) with one of
+ * the IAs. The key goes in ?ia=; `ia` names the IA tree it shows.
+ */
+const simpleVariants: Record<string, { label: string; ia: string }> = {
+  'audience-simple': { label: 'Variant: audience-led, simple design', ia: 'audience' },
+  'problem-led-simple': { label: 'Variant: problem-led, simple design', ia: 'problem-led' },
+}
+
+const variantLabels: Record<string, string> = {
+  ...Object.fromEntries(Object.entries(iaVariants).map(([key, v]) => [key, v.label])),
+  ...Object.fromEntries(Object.entries(simpleVariants).map(([key, v]) => [key, v.label])),
+}
+
 /** Reads ?ia=audience etc. so a specific variant can be shared as a link. */
 function initialVariant(): string {
   const requested = new URLSearchParams(window.location.search).get('ia')
-  return requested && requested in iaVariants ? requested : DEFAULT_VARIANT
+  return requested && requested in variantLabels ? requested : DEFAULT_VARIANT
 }
 
 export default function App() {
@@ -45,9 +61,9 @@ export default function App() {
         <label>
           IA variant{' '}
           <select value={variant} onChange={(e) => choose(e.target.value)}>
-            {Object.entries(iaVariants).map(([key, v]) => (
+            {Object.entries(variantLabels).map(([key, label]) => (
               <option key={key} value={key}>
-                {v.label}
+                {label}
               </option>
             ))}
           </select>
@@ -56,7 +72,12 @@ export default function App() {
 
       {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
       <div onClickCapture={showLinkTarget}>
-        {variant === 'audience' ? (
+        {variant in simpleVariants ? (
+          <SimpleHeader
+            {...simpleHeaderBase}
+            sections={iaVariants[simpleVariants[variant].ia].sections}
+          />
+        ) : variant === 'audience' ? (
           <AudienceHeader {...audienceHeaderProps} />
         ) : variant === 'control' && isDesktop ? (
           // Only the desktop design of the control is available so far.

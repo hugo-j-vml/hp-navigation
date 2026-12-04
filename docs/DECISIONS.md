@@ -113,3 +113,18 @@ content is exactly 1200px wide on large screens and keeps a gutter on narrower
 ones. Backgrounds, borders and the scrim still run edge to edge. Earlier
 builds used 1420px, taken from the Figma frame. At 1200px the audience-led
 menu row no longer fits on one line, so it wraps to two.
+
+## 21. "Simple" design type, tried with both new IAs
+
+A new design type, `SimpleHeader`: the slim bar from the Figma frame "nav |
+combo | large" with a Menu button that opens a mega menu. It is not tied to an
+IA, so the same component shows the audience-led and the problem-led trees
+(`?ia=audience-simple`, `?ia=problem-led-simple`). The mega menu is a first
+pass: the Figma frame covers the bar only.
+
+Principles: no navigation should ever wrap (a bar that needs to wrap is the
+flaw this redesign set out to fix), and deeper levels are revealed as the
+visitor interacts rather than shown all at once. One column model covers all
+screen sizes: 4, 2 or 1 columns visible, with a Back button once the path is
+deeper than that. Hover reveals after 100ms, and click, tap and arrow keys do
+the same.
