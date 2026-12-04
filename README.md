@@ -29,8 +29,29 @@ npm run preview    # serve the built site locally
 |---|---|
 | `src/components/Header/` | The header component, its styles and its props types |
 | `src/styles/tokens.css` | Every colour, spacing, timing and easing value in one place |
-| `src/fixtures/` | Sample data shaped like the props the CMS would supply |
+| `src/fixtures/ia/` | The three IA trees as typed data (generated, see below) |
+| `docs/ia/` | The source IA spreadsheets (CSV) |
+| `scripts/build-ia.mjs` | Converts the spreadsheets into the fixtures |
 | `docs/SPEC.md` | Behaviour spec: states, interactions, keyboard, breakpoints |
+
+## Information architecture (IA) variants
+
+The prototype can show three IA trees: the current production IA (control) and
+two variants (audience-led and problem-led). Use the dropdown at the top of the
+page, or link straight to one with `?ia=control`, `?ia=audience` or
+`?ia=problem-led`.
+
+The source of truth is the CSVs in `docs/ia/`. Each column is one level of the
+hierarchy (column A is level 1, column B is level 2, and so on) and each row
+holds one label. After editing a spreadsheet, regenerate the fixtures:
+
+```bash
+npm run ia
+```
+
+The script tidies stray whitespace, reports how deep each tree goes, and
+generates placeholder URLs from the labels. Real URLs are not in the
+spreadsheets yet.
 
 ## Design principles
 
