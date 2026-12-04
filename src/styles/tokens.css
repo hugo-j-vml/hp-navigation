@@ -69,7 +69,11 @@
   /* Layout */
   --header-height: 4.5rem;
   --container-max: 80rem;
-  --nav-container-max: 1420px;
+  /* Nothing in the navigation (logo, items, panels) extends beyond this width,
+     matching the site's 1200px content area. The gutter keeps it off the
+     screen edge on narrower windows. */
+  --nav-container-max: 1200px;
+  --nav-gutter: var(--space-5);
 }
 
 /* Honour the user's OS-level "reduce motion" setting everywhere. */

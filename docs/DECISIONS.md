@@ -102,3 +102,14 @@ The live site is behind a bot challenge. Nothing here tries to get round it.
 `:where(.component)` keeps their specificity at zero so component styles win.
 (Resets with normal specificity once overrode button text colour and panel
 padding.)
+
+## 20. Navigation content width is capped at 1200px
+
+The site's content area is 1200px wide, so no part of the navigation (logo,
+items, panels, featured column) extends beyond it. `--nav-container-max`
+(1200px) and `--nav-gutter` set this in `tokens.css`; every header container
+uses `max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter))` so the
+content is exactly 1200px wide on large screens and keeps a gutter on narrower
+ones. Backgrounds, borders and the scrim still run edge to edge. Earlier
+builds used 1420px, taken from the Figma frame. At 1200px the audience-led
+menu row no longer fits on one line, so it wraps to two.

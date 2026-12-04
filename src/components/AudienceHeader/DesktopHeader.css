@@ -1,6 +1,6 @@
 /*
  * Audience-led header. Measurements come from the Figma frame "nav.update"
- * (1420px wide). Colours, type and spacing use the tokens in tokens.css.
+ * (1200px content width). Colours, type and spacing use the tokens in tokens.css.
  */
 
 .desktop-header {
@@ -35,10 +35,11 @@
   display: flex;
   align-items: center;
   gap: var(--space-5);
-  max-width: var(--nav-container-max);
+  box-sizing: border-box;
+  max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
   min-height: 142px;
   margin: 0 auto;
-  padding: 0 var(--space-5);
+  padding: 0 var(--nav-gutter);
 }
 
 .desktop-header__logo {
@@ -262,8 +263,10 @@
 .desktop-header__panel-inner {
   display: flex;
   align-items: stretch;
-  max-width: var(--nav-container-max);
+  box-sizing: border-box;
+  max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
   margin: 0 auto;
+  padding: 0 var(--nav-gutter);
 }
 
 /*

@@ -12,10 +12,10 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: var(--space-2) var(--space-6);
-  max-width: var(--container-max);
+  max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
   min-height: var(--header-height);
   margin: 0 auto;
-  padding: 0 var(--space-4);
+  padding: 0 var(--nav-gutter);
 }
 
 .header__logo {
@@ -84,9 +84,9 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
   gap: var(--space-4) var(--space-6);
-  max-width: var(--container-max);
+  max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
   margin: 0 auto;
-  padding: var(--space-6) var(--space-4);
+  padding: var(--space-6) var(--nav-gutter);
 }
 
 .header__panel a {

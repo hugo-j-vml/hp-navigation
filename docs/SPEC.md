@@ -10,7 +10,7 @@ the control (section 1c) have designs. The problem-led IA uses a plain
 placeholder header until its design arrives.
 
 Design source: Figma file "Website | Project Phoenix", frame `nav.update`
-(desktop, 1420px wide).
+(desktop, 1200px content width).
 
 ## 1. Audience-led header
 
@@ -163,7 +163,7 @@ they are close rather than exact.
   are right aligned with 32px between them, 16px semibold. The header is
   about 134px tall with a 1px bottom border.
 - Panel (opens under the header, full width, white): a content area and a
-  featured column in a 1420px container.
+  featured column in a 1200px container.
   1. Heading: section name in 24px semibold with an orange arrow, linking to
      the section.
   2. Links: two columns, each a 32px icon and a 16px semibold label, 48px
