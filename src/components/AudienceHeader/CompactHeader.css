@@ -153,8 +153,8 @@
   line-height: var(--text-body-line);
 }
 
-.compact-header__login:hover span {
-  text-decoration: underline;
+.compact-header__login:hover {
+  background: var(--color-core-dark-red);
 }
 
 /* ---- Menu ------------------------------------------------------------ */
@@ -265,7 +265,7 @@
 }
 
 .compact-header__row:hover span:first-child {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 .compact-header__login-row {
@@ -300,7 +300,4 @@
 
 .compact-header__region a {
   font-weight: 500;
-  text-decoration: underline;
-  text-decoration-skip-ink: none;
-  text-underline-position: from-font;
 }

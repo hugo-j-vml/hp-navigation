@@ -84,7 +84,7 @@
 }
 
 .control-header__utility-link:hover span {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 /* ---- Menu row -------------------------------------------------------- */
@@ -112,7 +112,7 @@
 }
 
 .control-header__trigger:hover {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 .control-header__trigger[aria-expanded='true'] {
@@ -173,7 +173,7 @@
 }
 
 .control-header__heading a:hover span {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 .control-header__heading img {
@@ -208,7 +208,7 @@
 }
 
 .control-header__link:hover span {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 .control-header__popular {
@@ -237,7 +237,7 @@
 }
 
 .control-header__popular-link:hover {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 /* ---- Featured page --------------------------------------------------- */
@@ -266,7 +266,7 @@
 }
 
 .control-header__featured-title:hover {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 .control-header__featured-summary {

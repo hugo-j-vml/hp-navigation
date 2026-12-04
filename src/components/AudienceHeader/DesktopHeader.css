@@ -99,7 +99,7 @@
 }
 
 .desktop-header__audience:hover {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 .desktop-header__actions {
@@ -130,7 +130,7 @@
 }
 
 .desktop-header__login:hover {
-  text-decoration: underline;
+  background: var(--color-core-dark-red);
 }
 
 .desktop-header__action {
@@ -152,7 +152,7 @@
 }
 
 .desktop-header__action:hover {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 /* Icons sit in a 32px box; the glyphs are offset inside it as designed. */
@@ -229,7 +229,7 @@
 
 .desktop-header__menu-trigger:hover span,
 .desktop-header__menu-link:hover {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 /* ---- Panel ---------------------------------------------------------- */
@@ -306,7 +306,7 @@
 }
 
 .desktop-header__link:hover .desktop-header__link-title {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }
 
 /* ---- Featured card -------------------------------------------------- */
@@ -379,5 +379,5 @@
 }
 
 .desktop-header__featured-cta:hover {
-  text-decoration: underline;
+  color: var(--color-core-dark-red);
 }

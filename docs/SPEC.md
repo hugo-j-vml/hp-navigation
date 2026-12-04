@@ -69,7 +69,10 @@ Under `prefers-reduced-motion` all durations are 0.
 
 - Click to open, rather than hover.
 - Open state: the item gets a 2px underline and the chevron flips.
-- Hover: underline on links, pills and menu items.
+- Hover: text turns brand dark red (`--color-core-dark-red`, #790B03, sampled
+  from the hero band, so confirm the exact value). Nothing is underlined.
+  The filled Log in button changes its fill to dark red instead, because red
+  text on blue is unreadable.
 - Focus: 2px blue outline.
 - Selected audience: the pill style shown in the frame (light blue, semibold).
 - Menu items without children have no chevron.
@@ -181,6 +184,9 @@ they are close rather than exact.
 | Move keyboard focus outside the header | Closes the panel |
 
 The panel fades and slides 4px over 200ms. Closed panels are `inert`.
+
+Hover: same as the audience-led header. Text turns dark red, nothing is
+underlined.
 
 **Data.** `src/fixtures/controlHeader.ts` holds the production content:
 6 sections, their links (with the production SVG icons), popular pages and
