@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "typecheck": "tsc -b",
+    "ia": "node scripts/build-ia.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
