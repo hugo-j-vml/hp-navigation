@@ -131,8 +131,8 @@ While open, page scrolling is locked. The menu fades in over 200ms
 - Open and close behaviour: fade, fixed overlay, scroll lock, no focus trap.
 - Tablet drill-in is the same as mobile (only mobile is designed).
 - "Explore X" text is derived from the item title.
-- These frames use navy for text, icons and logo; desktop uses blue. Each
-  layout follows its own frame.
+- Text, icons and the logo are navy in every layout. Core blue is kept only
+  for the Log in button fill.
 
 **Open design questions.**
 

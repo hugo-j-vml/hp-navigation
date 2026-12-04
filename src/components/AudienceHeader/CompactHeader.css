@@ -2,10 +2,7 @@
  * Compact layout (tablet and mobile). Measurements come from the Figma frames
  * "nav | menu | medium" (768px) and "nav | menu | small" (390px).
  * Colours, type and spacing use the tokens in tokens.css.
- *
- * Note: these frames use core/navy for text, icons and the logo where the
- * desktop frame uses core/blue. Each layout follows its own frame.
- */
+ * */
 
 :where(.compact-header) ul {
   margin: 0;

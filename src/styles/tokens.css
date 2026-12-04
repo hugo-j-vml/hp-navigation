@@ -18,11 +18,11 @@
   /* Colour: roles */
   --color-text: var(--color-core-navy);
   --color-text-muted: #5c5c5c;
-  --color-link: var(--color-core-blue);
+  --color-link: var(--color-core-navy);
   --color-surface: var(--color-neutral-white);
   --color-surface-alt: #f4f6f8;
   --color-border: var(--color-neutral-black-20);
-  --color-accent: var(--color-core-blue);
+  --color-accent: var(--color-core-navy);
   --color-focus: #1a73e8;
 
   /* Spacing (Figma: 4, 8, 12, 16, 20, 24) */
