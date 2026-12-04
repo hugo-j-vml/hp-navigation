@@ -1,0 +1,595 @@
+{
+ "utilityLinks": [
+  {
+   "cssClass": "contact item-0",
+   "linkClass": "contact",
+   "href": "/utilities/contact-us/",
+   "title": "Contact us",
+   "icon": "<svg class=\"uk-preserve\" alt=\"\"  width=\"18\" height=\"18\" viewBox=\"0 0 18 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\r\n<path d=\"M16.6589 13.0161C17.1137 13.4638 17.1137 14.176 16.6589 14.6237L16.1835 15.0917L14.5815 16.6688C14.3024 16.9435 13.889 17.0554 13.4963 16.974C12.6384 16.7807 11.7909 16.5162 10.964 16.1804C8.98996 15.397 7.15023 14.2167 5.54822 12.6397C3.79118 10.91 2.51991 8.88526 1.72407 6.72826C1.41401 5.88377 1.18662 5.01894 1.02126 4.14393C0.948907 3.76747 1.0626 3.39101 1.34166 3.12648L3.0987 1.39681L3.16071 1.33576C3.61548 0.88808 4.33896 0.88808 4.79373 1.33576L6.98486 3.49276C7.43963 3.94044 7.43963 4.65265 6.98486 5.10033L5.94097 6.12796C5.57923 6.49424 5.49654 7.04367 5.7446 7.48117C6.32339 8.49862 7.04688 9.44486 7.91506 10.3097C8.63855 11.0219 9.42405 11.6324 10.2612 12.1411C10.716 12.4158 11.3051 12.3446 11.6772 11.9681L12.8244 10.8388C13.2792 10.3911 14.0027 10.3911 14.4575 10.8388L16.6589 13.0161Z\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\r\n</svg>\r\n",
+   "selectedRegion": "",
+   "hidden": false
+  },
+  {
+   "cssClass": "login",
+   "linkClass": "login",
+   "href": "https://login.horizonpower.com.au/",
+   "title": "Login",
+   "icon": "<svg class=\"uk-preserve\" alt=\"\"  width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\r\n<path d=\"M27 85V71.5811C27 61.0404 33.5326 52.0555 42.6557 48.7883C43.0686 48.6327 43.1062 48.0493 42.7308 47.8159C36.6862 44.6265 32.7442 37.7031 33.7578 29.9628C34.7715 22.1837 40.9287 15.9605 48.4374 15.1048C58.5366 13.9768 67.0965 22.106 67.0965 32.3355C67.0965 39.1033 63.3797 44.9376 57.9359 47.8159C57.5229 48.0493 57.5605 48.5938 58.011 48.7494C66.9839 51.9777 73.4414 60.7292 73.6667 71.0365V84.9611\" stroke=\"#00344F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\r\n</svg>\r\n",
+   "selectedRegion": "",
+   "hidden": false
+  },
+  {
+   "cssClass": "region",
+   "linkClass": "region",
+   "href": "#",
+   "title": "Select your region",
+   "icon": "<svg class=\"uk-preserve\" alt=\"\"  width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\r\n<path d=\"M45.0649 27.4301L13.3738 44.1084M45.065 34.187L14.658 50.1928M45.065 41.1122L16.5537 56.1242M45.0649 47.6551L16.9664 62.4379M45.0649 55.314L25.9708 65.3577L24.2433 66.2749L21.6903 67.6202M45.0344 59.6556V19.6489M71.8792 77.8168C71.6053 77.7924 71.3315 77.8646 71.1054 78.021C70.8792 78.1774 70.7149 78.408 70.641 78.6729C70.5046 78.914 70.4489 79.1923 70.4819 79.4673C70.5149 79.7423 70.6349 79.9996 70.8244 80.2016C71.3599 80.9358 71.9474 81.6306 72.5825 82.2807C73.3625 83.195 74.3472 83.9125 75.4565 84.375C75.9147 83.6406 76.2117 82.8173 76.3279 81.9596C76.6081 81.0116 76.9608 80.0866 77.3828 79.1926C77.9178 78.1531 77.9178 77.4652 77.7497 77.297L77.0311 77.6486C75.5095 78.2334 73.8359 78.2926 72.2767 77.8168H71.8792ZM13.4961 39.507C12.0744 41.2039 12.4107 42.7479 13.0528 46.2028C13.209 46.6115 13.4198 46.9972 13.6796 47.3493C14.2734 48.0416 14.5893 48.9294 14.5663 49.8411C14.5599 50.0231 14.4957 50.1982 14.3829 50.3412C14.2702 50.4841 14.1149 50.5874 13.9395 50.6361C13.7713 50.6361 13.7713 50.8195 13.7713 50.8195C13.7713 50.8195 13.6796 51.003 13.7713 51.0794C14.0312 51.538 14.4745 52.1495 14.8261 52.7763C16.5995 56.9956 17.7614 60.6645 16.5995 66.1679C18.0394 66.913 19.5868 67.4288 21.1858 67.6966C22.011 67.5347 22.8274 67.3306 23.6318 67.0851C25.1605 64.2417 29.1659 65.4188 31.2756 65.4188H32.9725C33.3448 65.4309 33.7149 65.3572 34.0541 65.2034C34.3934 65.0497 34.6929 64.82 34.9293 64.5322C35.7819 63.3542 36.8819 62.3771 38.1522 61.6694C39.4225 60.9616 40.8322 60.5404 42.2826 60.4352C42.9858 60.3435 43.6126 60.1753 44.3311 60.0836C44.591 59.9919 44.7745 59.9919 45.0343 59.9001C45.6048 59.6957 46.2024 59.5772 46.8077 59.5485C47.1708 59.5637 47.5304 59.6253 47.8778 59.732C50.7213 60.6186 53.84 60.4199 55.7051 63.7984L58.2887 61.5817C58.4025 61.4681 58.5471 61.3902 58.7046 61.3576C58.8621 61.325 59.0257 61.3392 59.1753 61.3983C59.3403 61.4523 59.4825 61.5599 59.5794 61.7039C59.6763 61.8479 59.7224 62.0201 59.7104 62.1932V63.3092C59.7104 64.5475 59.7104 65.0061 60.3219 65.3577C60.9334 65.7093 62.508 66.0915 62.3246 66.7183L61.1321 66.9476C61.2631 67.064 61.413 67.1571 61.5755 67.2227C61.9784 67.361 62.3348 67.6087 62.6048 67.9381C62.8748 68.2675 63.0478 68.6656 63.1042 69.0878C63.3794 72.558 64.1744 73.3529 67.9045 73.4446C69.5276 73.413 71.137 73.7474 72.6131 74.423C73.0279 74.6582 73.5026 74.7662 73.9783 74.7336C74.454 74.701 74.9096 74.5292 75.2884 74.2396C76.2586 73.399 77.4776 72.8996 78.7587 72.8179C79.1769 72.834 79.5921 72.8955 79.997 73.0013C80.1366 72.7844 80.2255 72.5388 80.2569 72.2828C81.3368 68.9247 83.0607 65.8092 85.3323 63.1105C88.0841 59.4721 88.5274 55.207 89.0625 50.6667V50.1469C89.0562 49.4291 88.9039 48.7201 88.6148 48.063C88.3257 47.406 87.9058 46.8147 87.3809 46.3251C87.0539 45.9268 86.7526 45.5081 86.4789 45.0715L86.1579 44.5976C85.9022 44.364 85.7053 44.0733 85.5831 43.7493C85.4609 43.4252 85.4169 43.0769 85.4546 42.7326V42.5491C83.4473 40.9436 82.072 38.6803 81.5716 36.1591C81.4634 35.9195 81.3029 35.7073 81.1018 35.5379C80.9007 35.3686 80.6642 35.2465 80.4097 35.1807C77.9332 34.9055 77.4898 33.1322 77.1229 31.8939C77.0368 31.4568 76.8875 31.0345 76.6796 30.6404C76.2046 29.5212 75.9953 28.3073 76.0681 27.0937C75.9764 24.8618 75.8846 23.5318 73.6679 22.9968C72.6895 22.7369 72.6895 21.3152 72.6895 21.3152C72.6063 20.1126 72.3004 18.9359 71.7876 17.845C71.6194 17.3099 69.9225 19.6183 69.6626 21.575C69.5828 22.3244 69.4654 23.0693 69.311 23.807C69.2193 24.0669 69.2193 24.4185 69.1275 24.6936C68.8971 26.1713 68.4543 27.6079 67.8128 28.9588C67.8128 29.0505 67.7211 29.1269 67.6294 29.2187L67.0026 29.8454C66.6265 30.1474 66.1546 30.3047 65.6725 30.2888C65.0995 30.2557 64.5456 30.0711 64.0673 29.7537C64.0673 29.662 63.8992 29.662 63.7157 29.5703C61.7476 28.5366 59.9015 27.2854 58.2122 25.8402L57.402 25.2287C56.5909 24.5694 56.0398 23.6439 55.8467 22.6167C55.6536 21.5895 55.8309 20.5271 56.3471 19.6183C56.5906 19.1985 56.8887 18.8129 57.2338 18.4717C57.3068 18.3641 57.3393 18.2341 57.3255 18.1048C57.3255 18.1048 57.2338 17.9367 57.0504 17.845C55.9038 17.6615 54.9254 17.5851 53.9929 17.4934L51.7609 17.2182C51.3889 17.1632 51.0097 17.1822 50.6451 17.274C50.2804 17.3658 49.9375 17.5287 49.6359 17.7532C49.4476 17.9341 49.2244 18.0749 48.98 18.1668C48.7356 18.2588 48.475 18.3001 48.2142 18.2883C47.6097 18.2896 47.0121 18.4167 46.4594 18.6614C45.9067 18.9062 45.411 19.2633 45.0038 19.71C44.6406 20.169 44.3747 20.6971 44.2223 21.2622C44.0698 21.8272 44.034 22.4174 44.1171 22.9968C44.1329 23.1506 44.1088 23.306 44.0473 23.4479C43.9857 23.5897 43.8886 23.7134 43.7655 23.807C43.6404 23.9031 43.4905 23.9614 43.3333 23.9749C43.1762 23.9885 43.0185 23.9567 42.8788 23.8834C41.824 23.5624 40.4175 21.8349 39.5308 21.8349C35.7089 21.8349 37.9256 23.3637 35.2656 25.1064L32.5444 27.2313C28.7531 27.7205 30.5417 29.0199 28.8295 31.0073C27.1173 32.9946 24.2433 35.5934 21.1858 35.5934C18.6175 35.5934 14.5815 38.2076 13.4961 39.507Z\" stroke=\"#00344F\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\r\n</svg>\r\n",
+   "selectedRegion": null,
+   "hidden": true
+  },
+  {
+   "cssClass": "search",
+   "linkClass": "search",
+   "href": "/search/",
+   "title": "Search",
+   "icon": "<svg class=\"uk-preserve\" alt=\"\"  width=\"100\" height=\"100\" viewBox=\"0 0 100 100\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\r\n<path d=\"M65.7553 39.4566C65.7553 53.786 54.0636 65.4131 39.6277 65.4131C25.1918 65.4131 13.5 53.786 13.5 39.4566C13.5 25.1271 25.1918 13.5 39.6277 13.5C54.0636 13.5 65.7553 25.1271 65.7553 39.4566Z\" stroke=\"#00344F\" stroke-width=\"2\"/>\r\n<line x1=\"58.2826\" y1=\"56.9834\" x2=\"85.9374\" y2=\"84.6382\" stroke=\"#00344F\" stroke-width=\"2\" stroke-linecap=\"round\"/>\r\n</svg>\r\n",
+   "selectedRegion": "",
+   "hidden": false
+  }
+ ],
+ "menuLinks": [
+  {
+   "title": "For home",
+   "href": "/for-home/",
+   "isMegaMenu": true,
+   "pageLinks": [
+    {
+     "title": "Create, open or transfer account",
+     "href": "/for-home/open-close-or-transfer-account/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Home_Moving_house\" data-name=\"Home / Moving house\"><path class=\"cls-2\" d=\"M46.84,52.32a5,5,0,1,1-9.9,0,4.66,4.66,0,0,1,.13-1.13,4.85,4.85,0,0,1,.59-1.43,4.94,4.94,0,0,1,3.87-2.38h.36a4.93,4.93,0,0,1,4.23,2.39,4.85,4.85,0,0,1,.59,1.43A4.66,4.66,0,0,1,46.84,52.32Z\"/><line class=\"cls-3\" x1=\"41.39\" y1=\"52.33\" x2=\"42.39\" y2=\"52.33\"/><line class=\"cls-3\" x1=\"41.89\" y1=\"51.83\" x2=\"41.89\" y2=\"52.83\"/><path class=\"cls-2\" d=\"M17.84,52.32a5,5,0,1,1-9.9,0,4.66,4.66,0,0,1,.13-1.13,4.85,4.85,0,0,1,.59-1.43,4.94,4.94,0,0,1,3.87-2.38h.36a4.93,4.93,0,0,1,4.23,2.39,4.85,4.85,0,0,1,.59,1.43A4.66,4.66,0,0,1,17.84,52.32Z\"/><line class=\"cls-3\" x1=\"12.39\" y1=\"52.33\" x2=\"13.39\" y2=\"52.33\"/><line class=\"cls-3\" x1=\"12.89\" y1=\"51.83\" x2=\"12.89\" y2=\"52.83\"/><path class=\"cls-2\" d=\"M41.53,27.87V47.38a4.94,4.94,0,0,0-3.87,2.38,4.85,4.85,0,0,0-.59,1.43H17.71a4.85,4.85,0,0,0-.59-1.43,4.94,4.94,0,0,0-8.46,0,4.85,4.85,0,0,0-.59,1.43H5.88V27.87a1.93,1.93,0,0,1,2-1.91H39.56A1.94,1.94,0,0,1,41.53,27.87Z\"/><path class=\"cls-2\" d=\"M57,41.77v9.42H46.71a4.85,4.85,0,0,0-.59-1.43,4.93,4.93,0,0,0-4.23-2.39h-.36V35.15h8.85Z\"/><polygon class=\"cls-2\" points=\"49.5 37.87 53.5 41.87 45.5 41.87 45.5 37.87 49.5 37.87\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Managing your account",
+     "href": "/for-home/managing-your-account/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Customer_account\" data-name=\"Customer account\"><path class=\"cls-2\" d=\"M57.88,34,51.57,51.28l0-.07a3.53,3.53,0,0,0,.05-.56V30h3.27A3.12,3.12,0,0,1,57.88,34Z\"/><path class=\"cls-2\" d=\"M51.6,24.06V50.65a3.53,3.53,0,0,1-.05.56,2.57,2.57,0,0,1-2.5,2H8.55A2.55,2.55,0,0,1,6,50.65V18.36a2.55,2.55,0,0,1,2.55-2.55h17V21.5H49.05A2.56,2.56,0,0,1,51.6,24.06Z\"/><path class=\"cls-3\" d=\"M13.65,47.8V44.15a7.47,7.47,0,0,1,5-7.06.16.16,0,0,0,0-.3,5.38,5.38,0,1,1,4.88,0,.16.16,0,0,0,0,.3,7.46,7.46,0,0,1,5,6.91v3.8\"/><polyline class=\"cls-3\" points=\"37.47 31.71 39.23 33.48 43.78 28.94\"/><polyline class=\"cls-3\" points=\"37.47 37.72 39.23 39.48 43.78 34.94\"/><polyline class=\"cls-3\" points=\"37.47 43.72 39.23 45.48 43.78 40.94\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Building or renovating?",
+     "href": "/for-home/building-or-renovating/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Tools\"><path class=\"cls-2\" d=\"M34.09,40.36l-6.06,6a9,9,0,0,1-9.67,11.26.15.15,0,0,1-.09-.25l3.53-3.53-1.61-6-6-1.61-3.53,3.53a.15.15,0,0,1-.25-.09,9,9,0,0,1,11.27-9.67l6.05-6Z\"/><path class=\"cls-2\" d=\"M55.3,25.5a9,9,0,0,1-8.68,2.32L40.1,34.34,33.74,28l6.52-6.52A9,9,0,0,1,49.93,10.2a.15.15,0,0,1,.09.25L46.49,14l1.61,6,6,1.61,3.53-3.53a.15.15,0,0,1,.25.09A9,9,0,0,1,55.3,25.5Z\"/><path class=\"cls-2\" d=\"M54.2,53l-1.48,1.48a3.2,3.2,0,0,1-4.53,0L18.43,24.7l6-6L33.74,28l6.36,6.35L54.2,48.45A3.2,3.2,0,0,1,54.2,53Z\"/><path class=\"cls-2\" d=\"M32.17,11l-7.72,7.73-6,6-1.71,1.72L9.85,19.55,18.44,11a9.72,9.72,0,0,1,13.73,0Z\"/><path class=\"cls-2\" d=\"M12.85,30.29h0a3,3,0,0,0,0-4.3l-2.57-2.57a3,3,0,0,0-4.3,0H6a3,3,0,0,0,0,4.29l2.58,2.58A3,3,0,0,0,12.85,30.29Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Solar & battery",
+     "href": "/for-home/solar-battery/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Solar_-_rooftop_battery\" data-name=\"Solar - rooftop &amp; battery\"><path class=\"cls-2\" d=\"M49.61,15.33a2.88,2.88,0,1,0-2.88-2.88A2.88,2.88,0,0,0,49.61,15.33Z\"/><line class=\"cls-3\" x1=\"49.61\" y1=\"5.53\" x2=\"49.61\" y2=\"8.06\"/><line class=\"cls-3\" x1=\"54.5\" y1=\"7.56\" x2=\"52.71\" y2=\"9.34\"/><line class=\"cls-3\" x1=\"56.53\" y1=\"12.45\" x2=\"54\" y2=\"12.45\"/><line class=\"cls-3\" x1=\"42.69\" y1=\"12.45\" x2=\"45.21\" y2=\"12.45\"/><line class=\"cls-3\" x1=\"44.71\" y1=\"7.56\" x2=\"46.5\" y2=\"9.34\"/><line class=\"cls-3\" x1=\"54.5\" y1=\"17.35\" x2=\"52.71\" y2=\"15.56\"/><line class=\"cls-3\" x1=\"49.61\" y1=\"19.37\" x2=\"49.61\" y2=\"16.85\"/><line class=\"cls-3\" x1=\"44.71\" y1=\"17.35\" x2=\"46.5\" y2=\"15.56\"/><polyline class=\"cls-3\" points=\"28.52 44.1 26.54 48.86 30.46 48.86 28.5 53.63\"/><rect class=\"cls-2\" x=\"22.79\" y=\"41.32\" width=\"11.41\" height=\"14.94\" rx=\"3.2\"/><line class=\"cls-3\" x1=\"25.82\" y1=\"38.54\" x2=\"31.18\" y2=\"38.54\"/><line class=\"cls-3\" x1=\"32.14\" y1=\"13.21\" x2=\"50\" y2=\"28.18\"/><path class=\"cls-3\" d=\"M43.41,32.87V59.54s-30.19-.25-30.44,0V32.87\"/><path class=\"cls-3\" d=\"M7,32.05l7.46-6.36s0-9.32,0-9.32h7v3.47l6-4.91a1.25,1.25,0,0,1,1.55,0L49.39,32.07\"/><line class=\"cls-3\" x1=\"32.28\" y1=\"17.05\" x2=\"34.16\" y2=\"15.17\"/><line class=\"cls-3\" x1=\"38.56\" y1=\"22.49\" x2=\"40.44\" y2=\"20.61\"/><line class=\"cls-3\" x1=\"45.96\" y1=\"28.35\" x2=\"47.84\" y2=\"26.47\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Electric vehicles",
+     "href": "/for-home/electric-vehicles/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3,.cls-4,.cls-5{fill:none;}.cls-2,.cls-3,.cls-4,.cls-5{stroke:#001834;stroke-width:1.75px;}.cls-2,.cls-3{stroke-linejoin:round;}.cls-3,.cls-4{stroke-linecap:round;}.cls-4,.cls-5{stroke-miterlimit:10;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Electric_vehicle\" data-name=\"Electric vehicle\"><circle class=\"cls-2\" cx=\"18.83\" cy=\"54.47\" r=\"4.4\"/><line class=\"cls-3\" x1=\"18.39\" y1=\"54.47\" x2=\"19.27\" y2=\"54.47\"/><line class=\"cls-3\" x1=\"18.83\" y1=\"54.03\" x2=\"18.83\" y2=\"54.91\"/><circle class=\"cls-2\" cx=\"39.96\" cy=\"54.47\" r=\"4.4\"/><line class=\"cls-3\" x1=\"39.52\" y1=\"54.47\" x2=\"40.4\" y2=\"54.47\"/><line class=\"cls-3\" x1=\"39.96\" y1=\"54.03\" x2=\"39.96\" y2=\"54.91\"/><line class=\"cls-3\" x1=\"34.67\" y1=\"32.46\" x2=\"34.67\" y2=\"42.15\"/><path class=\"cls-2\" d=\"M31.15,45.67h0Z\"/><path class=\"cls-2\" d=\"M47,44.74v9.73H44.36a4.41,4.41,0,0,0-8.81,0H23.23a4.41,4.41,0,0,0-8.81,0H6.5v-3a9.28,9.28,0,0,1,9.27-9.27h.41a9.7,9.7,0,0,1,9.69-9.69H36.75A9.08,9.08,0,0,1,45,37.78l.91,2A12.12,12.12,0,0,1,47,44.74Z\"/><path class=\"cls-2\" d=\"M10.9,46.11a3.08,3.08,0,0,1-3.08,3.08,2.77,2.77,0,0,1-1-.18,9.19,9.19,0,0,1,3.31-4.94A3.07,3.07,0,0,1,10.9,46.11Z\"/><line class=\"cls-3\" x1=\"16.18\" y1=\"42.15\" x2=\"46.12\" y2=\"42.15\"/><line class=\"cls-4\" x1=\"55.3\" y1=\"27.17\" x2=\"55.3\" y2=\"28.84\"/><line class=\"cls-4\" x1=\"52.91\" y1=\"27.17\" x2=\"52.91\" y2=\"28.84\"/><path class=\"cls-5\" d=\"M51.94,34.65v-.36a3.88,3.88,0,0,0,4.33,0v.36a2.17,2.17,0,0,1-2.17,2.17h0A2.17,2.17,0,0,1,51.94,34.65Z\"/><path class=\"cls-5\" d=\"M50.21,31.05v-1a1,1,0,0,1,1-1H57a1,1,0,0,1,1,1v1a3.9,3.9,0,0,1-1.73,3.24,3.88,3.88,0,0,1-4.33,0A3.9,3.9,0,0,1,50.21,31.05Z\"/><path class=\"cls-4\" d=\"M54.06,36.82v9a3,3,0,0,1-3,3H47.5\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Monitoring your usage",
+     "href": "/for-home/monitoring-your-usage/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"App\"><polyline class=\"cls-2\" points=\"53 18.17 54.71 17.87 54.63 19.63\"/><line class=\"cls-2\" x1=\"27.16\" y1=\"35.41\" x2=\"27.16\" y2=\"39.93\"/><line class=\"cls-2\" x1=\"37.35\" y1=\"32.24\" x2=\"37.35\" y2=\"39.93\"/><line class=\"cls-2\" x1=\"47.53\" y1=\"29.08\" x2=\"47.53\" y2=\"39.93\"/><polyline class=\"cls-2\" points=\"26.85 33.01 34.22 25.64 36.89 28.32 43.6 21.61 47.29 25.29 54.35 18.23\"/><path class=\"cls-2\" d=\"M29.74,56.09a2.27,2.27,0,0,0,2.19-2.87,2.25,2.25,0,0,0-1.58-1.59,2.27,2.27,0,1,0-.61,4.46\"/><line class=\"cls-2\" x1=\"22.9\" y1=\"9.34\" x2=\"35.59\" y2=\"9.34\"/><line class=\"cls-2\" x1=\"13.34\" y1=\"13.93\" x2=\"46.58\" y2=\"13.93\"/><line class=\"cls-2\" x1=\"13.11\" y1=\"48.92\" x2=\"46.58\" y2=\"48.92\"/><path class=\"cls-2\" d=\"M47.14,46.53v10a3.22,3.22,0,0,1-3.22,3.22H16.11a3.22,3.22,0,0,1-3.22-3.22V7.6a3.23,3.23,0,0,1,3.22-3.23H43.92A3.23,3.23,0,0,1,47.14,7.6v7.5\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Understand your bill",
+     "href": "/for-home/managing-your-account/understand-your-bill/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Bill_Pay_bill\" data-name=\"Bill / Pay bill\"><line class=\"cls-2\" x1=\"18.5\" y1=\"39.11\" x2=\"44.08\" y2=\"39.11\"/><line class=\"cls-2\" x1=\"18.5\" y1=\"43.79\" x2=\"44.08\" y2=\"43.79\"/><line class=\"cls-2\" x1=\"18.5\" y1=\"48.47\" x2=\"44.08\" y2=\"48.47\"/><line class=\"cls-2\" x1=\"31.29\" y1=\"17.28\" x2=\"31.29\" y2=\"15.11\"/><path class=\"cls-2\" d=\"M27.89,27.47a3.4,3.4,0,1,0,3.4-3.4,3.4,3.4,0,1,1,3.39-3.39\"/><line class=\"cls-2\" x1=\"31.29\" y1=\"33.04\" x2=\"31.29\" y2=\"30.87\"/><path class=\"cls-3\" d=\"M52.1,17.43H41.5a2.1,2.1,0,0,1-2.07-2.14V4.37Z\"/><path class=\"cls-3\" d=\"M52.1,17.43V56.14A3.06,3.06,0,0,1,49,59.2H13.54a3.06,3.06,0,0,1-3.07-3.06V7.44a3.06,3.06,0,0,1,3.07-3.07H39.43Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Pay your bill",
+     "href": "/for-home/managing-your-account/pay-your-bill/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Bill_Payment_options\" data-name=\"Bill / Payment options\"><path class=\"cls-2\" d=\"M53.53,47.07A27,27,0,0,1,8.81,48\"/><polyline class=\"cls-2\" points=\"54.18 53.96 53.93 46.97 46.94 47.22\"/><path class=\"cls-2\" d=\"M8.07,17.68a27,27,0,0,1,44.72-.89\"/><polyline class=\"cls-2\" points=\"7.42 10.79 7.67 17.78 14.66 17.53\"/><line class=\"cls-2\" x1=\"24.85\" y1=\"35.77\" x2=\"36.74\" y2=\"35.77\"/><line class=\"cls-2\" x1=\"24.85\" y1=\"37.95\" x2=\"36.74\" y2=\"37.95\"/><line class=\"cls-2\" x1=\"24.85\" y1=\"40.13\" x2=\"36.74\" y2=\"40.13\"/><line class=\"cls-2\" x1=\"30.8\" y1=\"25.63\" x2=\"30.8\" y2=\"24.62\"/><path class=\"cls-2\" d=\"M29.22,30.37a1.58,1.58,0,1,0,3.13-.32,1.64,1.64,0,0,0-1.6-1.26,1.58,1.58,0,1,1,1.63-1.58\"/><line class=\"cls-2\" x1=\"30.8\" y1=\"32.96\" x2=\"30.8\" y2=\"31.95\"/><rect class=\"cls-3\" x=\"21.12\" y=\"19.63\" width=\"19.35\" height=\"25.48\" rx=\"1.55\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Get financial assistance",
+     "href": "/for-home/managing-your-account/get-financial-assistance/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Community_-_our_communities\" data-name=\"Community - our communities\"><path class=\"cls-2\" d=\"M25.33,31.24V25.82a6.67,6.67,0,0,1,4.83-6.41,4.79,4.79,0,1,1,3.68,0,6.65,6.65,0,0,1,4.83,6.27v5.56\"/><path class=\"cls-2\" d=\"M38.67,36.91V31.49a6.67,6.67,0,0,1,4.82-6.41,4.79,4.79,0,1,1,3.69,0A6.67,6.67,0,0,1,52,31.35\"/><path class=\"cls-2\" d=\"M12,31.49a6.68,6.68,0,0,1,4.82-6.41,4.8,4.8,0,1,1,3.69,0,6.66,6.66,0,0,1,4.82,6.27v2.56\"/><path class=\"cls-2\" d=\"M23.28,44.21c2.09.74,6.23.58,11.46,2.44s7.08-3.36,1.86-5.22C26.15,37.7,19.71,35.1,13.84,37.88L8,40.64a3.55,3.55,0,0,0-1.69,4.73l2.35,5a3.55,3.55,0,0,0,5,1.52l2-1.17a3.57,3.57,0,0,1,3-.31L32.27,55.2a3.55,3.55,0,0,0,3-.29c3.73-2.21,15.87-9.09,19.87-11,5.67-2.69,1.74-7.31-1.8-5.63L40,44.6\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Concessions & rebates",
+     "href": "/for-home/managing-your-account/concessions-and-rebates/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Contact_-_enquiry_form\" data-name=\"Contact - enquiry form\"><path class=\"cls-2\" d=\"M25.3,33.21v-4.7A5.78,5.78,0,0,1,29.48,23a4.15,4.15,0,1,1,3.2,0,5.77,5.77,0,0,1,4.17,5.43v4.22\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"38.95\" x2=\"44.05\" y2=\"38.95\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"43.47\" x2=\"44.05\" y2=\"43.47\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"48\" x2=\"44.05\" y2=\"48\"/><path class=\"cls-3\" d=\"M51.8,18H41.56a2,2,0,0,1-2-2.08V5.37Z\"/><path class=\"cls-3\" d=\"M51.8,18V55.41a3,3,0,0,1-3,3H14.53a3,3,0,0,1-3-3V8.34a3,3,0,0,1,3-3h25Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Register for life support",
+     "href": "/for-home/managing-your-account/register-for-life-support/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Community_involvement\" data-name=\"Community involvement\"><path class=\"cls-2\" d=\"M57.93,12.91a5,5,0,0,0-5.22-4.66H10.21A5,5,0,0,0,5,12.91V43.24a5,5,0,0,0,5.21,4.66h6l-2.11,8.42a.5.5,0,0,0,.72.56l16.91-9H52.79A5,5,0,0,0,58,43.24Z\"/><path class=\"cls-2\" d=\"M37.38,17.06a7.62,7.62,0,0,0-5.88,2.72,7.54,7.54,0,0,0-5.88-2.72,7.7,7.7,0,0,0-7.7,7.7c0,7.29,12.72,14.41,13.24,14.69a.64.64,0,0,0,.68,0c.52-.28,13.24-7.29,13.24-14.69A7.7,7.7,0,0,0,37.38,17.06Z\"/></g></g></svg>",
+     "childLinks": []
+    }
+   ],
+   "popularPages": [
+    {
+     "title": "Understand your bill",
+     "href": "/for-home/managing-your-account/understand-your-bill/"
+    },
+    {
+     "title": "Energy saving tips",
+     "href": "/for-home/energy-saving-tips/"
+    },
+    {
+     "title": "Pay online",
+     "href": "/payonline/"
+    }
+   ],
+   "featuredPages": [
+    {
+     "title": "Electric vehicle basics",
+     "href": "/for-home/electric-vehicles/electric-vehicle-101/",
+     "summary": "<p><span>We cover which EVs are available, what you need to know about electric cars and their features and some of the benefits of driving an EV. Plus, you'll learn about the different sustainable technologies that are fuelling our vision for decarbonisation. Discover how making the switch to EVs can have a positive impact on your home, work, family holidays and community.</span></p>",
+     "image": {
+      "Alt": null,
+      "Src": "/cdn-cgi/image/w=402,q=100,g=0.49x0.76,fit=crop,h=210,f=auto/globalassets/media/images/photography/campaigns/evs/1208-0934.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "For business",
+   "href": "/for-business/",
+   "isMegaMenu": true,
+   "pageLinks": [
+    {
+     "title": "Create, open or transfer account",
+     "href": "/for-business/open-close-or-transfer-an-account/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Home_Moving_house\" data-name=\"Home / Moving house\"><path class=\"cls-2\" d=\"M46.84,52.32a5,5,0,1,1-9.9,0,4.66,4.66,0,0,1,.13-1.13,4.85,4.85,0,0,1,.59-1.43,4.94,4.94,0,0,1,3.87-2.38h.36a4.93,4.93,0,0,1,4.23,2.39,4.85,4.85,0,0,1,.59,1.43A4.66,4.66,0,0,1,46.84,52.32Z\"/><line class=\"cls-3\" x1=\"41.39\" y1=\"52.33\" x2=\"42.39\" y2=\"52.33\"/><line class=\"cls-3\" x1=\"41.89\" y1=\"51.83\" x2=\"41.89\" y2=\"52.83\"/><path class=\"cls-2\" d=\"M17.84,52.32a5,5,0,1,1-9.9,0,4.66,4.66,0,0,1,.13-1.13,4.85,4.85,0,0,1,.59-1.43,4.94,4.94,0,0,1,3.87-2.38h.36a4.93,4.93,0,0,1,4.23,2.39,4.85,4.85,0,0,1,.59,1.43A4.66,4.66,0,0,1,17.84,52.32Z\"/><line class=\"cls-3\" x1=\"12.39\" y1=\"52.33\" x2=\"13.39\" y2=\"52.33\"/><line class=\"cls-3\" x1=\"12.89\" y1=\"51.83\" x2=\"12.89\" y2=\"52.83\"/><path class=\"cls-2\" d=\"M41.53,27.87V47.38a4.94,4.94,0,0,0-3.87,2.38,4.85,4.85,0,0,0-.59,1.43H17.71a4.85,4.85,0,0,0-.59-1.43,4.94,4.94,0,0,0-8.46,0,4.85,4.85,0,0,0-.59,1.43H5.88V27.87a1.93,1.93,0,0,1,2-1.91H39.56A1.94,1.94,0,0,1,41.53,27.87Z\"/><path class=\"cls-2\" d=\"M57,41.77v9.42H46.71a4.85,4.85,0,0,0-.59-1.43,4.93,4.93,0,0,0-4.23-2.39h-.36V35.15h8.85Z\"/><polygon class=\"cls-2\" points=\"49.5 37.87 53.5 41.87 45.5 41.87 45.5 37.87 49.5 37.87\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Switching to renewables",
+     "href": "/for-business/switching-to-renewables/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Standalone_power_systems\" data-name=\"Standalone power systems\"><polyline class=\"cls-2\" points=\"31.63 45.6 29.58 50.53 33.64 50.53 31.61 55.47\"/><path class=\"cls-3\" d=\"M37.52,46v8.85a3.31,3.31,0,0,1-3.31,3.31H29a3.31,3.31,0,0,1-3.31-3.31V46A3.33,3.33,0,0,1,29,42.71h5.2A3.33,3.33,0,0,1,37.52,46Z\"/><line class=\"cls-2\" x1=\"28.83\" y1=\"39.83\" x2=\"34.39\" y2=\"39.83\"/><rect class=\"cls-3\" x=\"40.55\" y=\"36.61\" width=\"12.14\" height=\"6.87\"/><path class=\"cls-3\" d=\"M37.53,36.61v6.87H36.32a3.27,3.27,0,0,0-2.11-.77H29a3.27,3.27,0,0,0-2.11.77H25.71V36.61Z\"/><rect class=\"cls-3\" x=\"10.54\" y=\"36.61\" width=\"12.14\" height=\"6.87\"/><rect class=\"cls-3\" x=\"25.71\" y=\"26.4\" width=\"11.83\" height=\"7.18\"/><path class=\"cls-3\" d=\"M14,26.4h8.64v7.19H10.54V29.9A3.5,3.5,0,0,1,14,26.4Z\"/><path class=\"cls-3\" d=\"M52.68,29.9v3.69H40.55V26.4h8.63A3.5,3.5,0,0,1,52.68,29.9Z\"/><path class=\"cls-3\" d=\"M10.54,50.2V46.51H22.68V53.7H14A3.5,3.5,0,0,1,10.54,50.2Z\"/><path class=\"cls-3\" d=\"M49.18,53.7H40.55V46.51H52.68V50.2A3.5,3.5,0,0,1,49.18,53.7Z\"/><path class=\"cls-3\" d=\"M31.28,18.05a3.75,3.75,0,1,0-3.76-3.75A3.75,3.75,0,0,0,31.28,18.05Z\"/><line class=\"cls-2\" x1=\"31.28\" y1=\"5.29\" x2=\"31.28\" y2=\"8.58\"/><line class=\"cls-2\" x1=\"37.65\" y1=\"7.93\" x2=\"35.33\" y2=\"10.25\"/><line class=\"cls-2\" x1=\"40.29\" y1=\"14.3\" x2=\"37\" y2=\"14.3\"/><line class=\"cls-2\" x1=\"37.65\" y1=\"20.68\" x2=\"35.33\" y2=\"18.35\"/><line class=\"cls-2\" x1=\"31.28\" y1=\"23.32\" x2=\"31.28\" y2=\"20.03\"/><line class=\"cls-2\" x1=\"24.9\" y1=\"20.68\" x2=\"27.23\" y2=\"18.35\"/><line class=\"cls-2\" x1=\"22.26\" y1=\"14.3\" x2=\"25.55\" y2=\"14.3\"/><line class=\"cls-2\" x1=\"24.9\" y1=\"7.93\" x2=\"27.23\" y2=\"10.25\"/><line class=\"cls-2\" x1=\"17.2\" y1=\"54.2\" x2=\"17.2\" y2=\"58.2\"/><line class=\"cls-2\" x1=\"46.2\" y1=\"54.2\" x2=\"46.2\" y2=\"58.2\"/></g></g></svg>",
+     "childLinks": [
+      {
+       "title": null,
+       "href": "/for-business/switching-to-renewables/solar-101/",
+       "text": "Solar"
+      },
+      {
+       "title": null,
+       "href": "/retired-pages/see-if-you-could-save-old/",
+       "text": "See if you could save"
+      },
+      {
+       "title": null,
+       "href": "/for-business/switching-to-renewables/battery-101/",
+       "text": "Battery"
+      },
+      {
+       "title": null,
+       "href": "/for-business/electric-vehicles/",
+       "text": "EVs"
+      }
+     ]
+    },
+    {
+     "title": "Monitoring your usage",
+     "href": "/for-business/monitoring-your-usage/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Sustainable_business\" data-name=\"Sustainable business\"><line class=\"cls-2\" x1=\"16.87\" y1=\"35.52\" x2=\"16.87\" y2=\"40.8\"/><line class=\"cls-2\" x1=\"29.44\" y1=\"31.81\" x2=\"29.44\" y2=\"40.8\"/><line class=\"cls-2\" x1=\"42\" y1=\"28.12\" x2=\"42\" y2=\"40.8\"/><polyline class=\"cls-2\" points=\"16.87 31.2 22.86 24.82 29.44 27.39 35.5 21.44 42 23.51 49.55 15.15\"/><polyline class=\"cls-2\" points=\"47.56 15.5 49.55 15.15 49.47 17.21\"/><polyline class=\"cls-2\" points=\"36.25 46.09 37.94 54.09 42.3 54.09 42.3 57.63 32.5 57.63\"/><polyline class=\"cls-2\" points=\"28.76 46.04 27.06 54.09 22.7 54.09 22.7 57.63 32.5 57.63\"/><rect class=\"cls-3\" x=\"7\" y=\"10.85\" width=\"51\" height=\"34.93\" rx=\"3.14\"/></g></g></svg>",
+     "childLinks": [
+      {
+       "title": null,
+       "href": "/for-business/energy-advice-for-small-business/energy-saving-tips/",
+       "text": "Energy saving tips"
+      },
+      {
+       "title": null,
+       "href": "/retired-pages/download-the-app2/",
+       "text": "Download the app"
+      },
+      {
+       "title": null,
+       "href": "/retired-pages/register-for-my-account/",
+       "text": "Register for My Account"
+      }
+     ]
+    },
+    {
+     "title": "Managing your account/s",
+     "href": "/for-business/managing-your-account/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Customer_account\" data-name=\"Customer account\"><path class=\"cls-2\" d=\"M57.88,34,51.57,51.28l0-.07a3.53,3.53,0,0,0,.05-.56V30h3.27A3.12,3.12,0,0,1,57.88,34Z\"/><path class=\"cls-2\" d=\"M51.6,24.06V50.65a3.53,3.53,0,0,1-.05.56,2.57,2.57,0,0,1-2.5,2H8.55A2.55,2.55,0,0,1,6,50.65V18.36a2.55,2.55,0,0,1,2.55-2.55h17V21.5H49.05A2.56,2.56,0,0,1,51.6,24.06Z\"/><path class=\"cls-3\" d=\"M13.65,47.8V44.15a7.47,7.47,0,0,1,5-7.06.16.16,0,0,0,0-.3,5.38,5.38,0,1,1,4.88,0,.16.16,0,0,0,0,.3,7.46,7.46,0,0,1,5,6.91v3.8\"/><polyline class=\"cls-3\" points=\"37.47 31.71 39.23 33.48 43.78 28.94\"/><polyline class=\"cls-3\" points=\"37.47 37.72 39.23 39.48 43.78 34.94\"/><polyline class=\"cls-3\" points=\"37.47 43.72 39.23 45.48 43.78 40.94\"/></g></g></svg>",
+     "childLinks": [
+      {
+       "title": null,
+       "href": "/for-business/managing-your-account/update-your-details/",
+       "text": "Update your details"
+      },
+      {
+       "title": null,
+       "href": "/for-business/managing-your-account/understand-your-bill/",
+       "text": "Understand your bill"
+      },
+      {
+       "title": null,
+       "href": "/for-business/managing-your-account/pay-your-bill/",
+       "text": "Pay your bill"
+      },
+      {
+       "title": null,
+       "href": "/for-business/managing-your-account/critical-load-application/",
+       "text": "Critical load application"
+      },
+      {
+       "title": null,
+       "href": "/for-business/managing-your-account/get-financial-assistance/",
+       "text": "Get financial assistance"
+      }
+     ]
+    },
+    {
+     "title": "Energy advice for small business",
+     "href": "/for-business/energy-advice-for-small-business/",
+     "icon": "<svg class=\"\" alt=\"\"  width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.1612 29.9009H8M27.2408 30.3697H32.0306M32.0306 30.3697V50.7645M32.0306 30.3697H36.821M32.0306 30.3697L32.0313 51.8143M27.1588 55.4734H36.8407M29.6055 59H34.3953M19.3912 17.344L15.0312 13.0021M32.0003 12.1358V6M44.6195 17.344L48.9692 13.0021M49.8388 29.9009H56M30.4953 52.0793H33.5145C35.326 52.0793 36.7896 50.6218 36.7896 48.8177V42.7839C42.5926 40.6435 46.5636 34.7524 45.6834 28.0458C44.8749 21.8795 39.7985 16.9362 33.5861 16.2432C25.2552 15.3259 18.2036 21.7878 18.2036 29.9008C18.2036 35.8124 21.9597 40.8372 27.2202 42.7737V48.8075C27.2202 50.6218 28.6838 52.0793 30.4953 52.0793Z\" stroke=\"#00344F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+     "childLinks": []
+    },
+    {
+     "title": "Pay your bill",
+     "href": "/for-business/managing-your-account/pay-your-bill/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Bill_Payment_options\" data-name=\"Bill / Payment options\"><path class=\"cls-2\" d=\"M53.53,47.07A27,27,0,0,1,8.81,48\"/><polyline class=\"cls-2\" points=\"54.18 53.96 53.93 46.97 46.94 47.22\"/><path class=\"cls-2\" d=\"M8.07,17.68a27,27,0,0,1,44.72-.89\"/><polyline class=\"cls-2\" points=\"7.42 10.79 7.67 17.78 14.66 17.53\"/><line class=\"cls-2\" x1=\"24.85\" y1=\"35.77\" x2=\"36.74\" y2=\"35.77\"/><line class=\"cls-2\" x1=\"24.85\" y1=\"37.95\" x2=\"36.74\" y2=\"37.95\"/><line class=\"cls-2\" x1=\"24.85\" y1=\"40.13\" x2=\"36.74\" y2=\"40.13\"/><line class=\"cls-2\" x1=\"30.8\" y1=\"25.63\" x2=\"30.8\" y2=\"24.62\"/><path class=\"cls-2\" d=\"M29.22,30.37a1.58,1.58,0,1,0,3.13-.32,1.64,1.64,0,0,0-1.6-1.26,1.58,1.58,0,1,1,1.63-1.58\"/><line class=\"cls-2\" x1=\"30.8\" y1=\"32.96\" x2=\"30.8\" y2=\"31.95\"/><rect class=\"cls-3\" x=\"21.12\" y=\"19.63\" width=\"19.35\" height=\"25.48\" rx=\"1.55\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Large business solutions",
+     "href": "https://web.horizonpower.com.au/enterprise/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Innovative_customer_solutions\" data-name=\"Innovative customer solutions\"><line class=\"cls-2\" x1=\"12.62\" y1=\"28.83\" x2=\"6.6\" y2=\"28.83\"/><polyline class=\"cls-2\" points=\"25.41 29.29 30.08 29.29 30.08 49.29\"/><polyline class=\"cls-2\" points=\"34.76 29.29 30.08 29.29 30.08 50.32\"/><line class=\"cls-2\" x1=\"25.33\" y1=\"53.92\" x2=\"34.78\" y2=\"53.92\"/><line class=\"cls-2\" x1=\"27.72\" y1=\"57.37\" x2=\"32.39\" y2=\"57.37\"/><path class=\"cls-3\" d=\"M28.58,50.58h3a3.2,3.2,0,0,0,3.2-3.2V41.47a13.49,13.49,0,1,0-9.35,0v5.91A3.2,3.2,0,0,0,28.58,50.58Z\"/><line class=\"cls-2\" x1=\"17.73\" y1=\"16.5\" x2=\"13.47\" y2=\"12.24\"/><line class=\"cls-2\" x1=\"30.05\" y1=\"11.4\" x2=\"30.05\" y2=\"5.37\"/><line class=\"cls-2\" x1=\"42.38\" y1=\"16.5\" x2=\"46.64\" y2=\"12.24\"/><line class=\"cls-2\" x1=\"47.48\" y1=\"28.83\" x2=\"53.51\" y2=\"28.83\"/></g></g></svg>",
+     "childLinks": []
+    }
+   ],
+   "popularPages": [
+    {
+     "title": "Electric vehicles",
+     "href": "/for-business/electric-vehicles/"
+    },
+    {
+     "title": "Energy saving tips",
+     "href": "/for-business/energy-advice-for-small-business/energy-saving-tips/"
+    }
+   ],
+   "featuredPages": [
+    {
+     "title": "DIY Business Energy Audit",
+     "href": "/for-business/energy-advice-for-small-business/DIY-business-energy-audit/",
+     "summary": "We've created a free, easy-to-use DIY Business Energy Audit tool. Your energy audit will recommend practical steps you can take to be more energy efficient, identify where energy may be wasted and suggest areas for future investment that will save your business money.",
+     "image": {
+      "Alt": null,
+      "Src": "/cdn-cgi/image/w=402,q=100,g=0.58x0.51,fit=crop,h=210,f=auto/globalassets/media/images/photography/people/pilbara/pilbara-photoshoot-2023-19-.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Contractors & installers",
+   "href": "/contractors-installers/",
+   "isMegaMenu": true,
+   "pageLinks": [
+    {
+     "title": "Become a supplier",
+     "href": "/contractors-installers/become-a-supplier/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Partnership_Agreement\" data-name=\"Partnership / Agreement\"><path class=\"cls-2\" d=\"M17.73,22.08l4.52,4.38a63.21,63.21,0,0,1,8.26-3.35c3.34-.94,4.83.46,7.47,1.27,4.18,1.4,5.91-.1,7.88-1.7s4.1-2.87,6.28-.77,5.74,5.78,5.74,5.78S59.45,30.55,56,33.9s-8.35,8.61-8.35,8.61a3.22,3.22,0,0,1-.43,4.38c-2.26,2.11-3.9.92-3.9.92A2.66,2.66,0,0,1,42,50.61a3.21,3.21,0,0,1-3.72,0s.55,1.3-1.32,2.55-4-.13-4-.13a3.49,3.49,0,0,1-1.43,2.45,3.22,3.22,0,0,1-3.65.22c-.79-.59-3.31-3.12-3.31-3.12s-2,2.13-3.47,1.61C19.93,53.8,10.29,44,10.29,44s-1.2-2-.32-3.18,2.09-2.45,3.74-2.23c-2.23-2.22-6-6.06-6.74-6.85A3.68,3.68,0,0,1,7.23,27C9,25.3,12.49,22,12.9,21.59A3.76,3.76,0,0,1,17.73,22.08Z\"/><path class=\"cls-3\" d=\"M22.25,26.46l-2,1.36s-.38,2.89,3.7,3,8.27-1.84,9-1.33c.54.37,3.28,2.79,3.28,2.79l11.4,10.26\"/><line class=\"cls-3\" x1=\"43.29\" y1=\"47.81\" x2=\"35.7\" y2=\"40.39\"/><line class=\"cls-3\" x1=\"32.18\" y1=\"44.63\" x2=\"38.3\" y2=\"50.61\"/><line class=\"cls-3\" x1=\"28.37\" y1=\"48.24\" x2=\"32.94\" y2=\"53.03\"/><path class=\"cls-3\" d=\"M24.55,52.58a3.23,3.23,0,0,0,.33-4c-1.26-1.64-11.17-10-11.17-10\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Power supply",
+     "href": "/contractors-installers/power-supply/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-miterlimit:10;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Energy_connection\" data-name=\"Energy connection\"><line class=\"cls-2\" x1=\"29.71\" y1=\"30.24\" x2=\"33.17\" y2=\"26.91\"/><line class=\"cls-2\" x1=\"34.66\" y1=\"35.01\" x2=\"38.13\" y2=\"31.67\"/><path class=\"cls-3\" d=\"M52.17,22l-.74.71a10.78,10.78,0,0,0-3.12-5.61,11.57,11.57,0,0,0-5.85-3l.75-.72a6.53,6.53,0,0,1,9,0l.08.08A5.93,5.93,0,0,1,52.17,22Z\"/><path class=\"cls-3\" d=\"M48.3,32.65l-2,1.94a3,3,0,0,1-4.12,0L30.15,23a2.74,2.74,0,0,1,0-4l2-1.94a11.69,11.69,0,0,1,10.3-3,11.57,11.57,0,0,1,5.85,3,10.69,10.69,0,0,1,0,15.53Z\"/><line class=\"cls-2\" x1=\"52.05\" y1=\"12.9\" x2=\"58.29\" y2=\"6.9\"/><path class=\"cls-3\" d=\"M22.29,51.09l-.75.73a6.51,6.51,0,0,1-8.81.13l-.15-.13a5.94,5.94,0,0,1,0-8.63l.66-.63a10.68,10.68,0,0,0,2.62,4.9c.13.16.29.32.45.48l0,0,.11.12A11.48,11.48,0,0,0,22.29,51.09Z\"/><path class=\"cls-3\" d=\"M15.85,47.46a10.68,10.68,0,0,1-2.62-4.9l.09-.09A10.79,10.79,0,0,0,15.85,47.46Z\"/><path class=\"cls-3\" d=\"M34.45,46l-2,1.95a11.69,11.69,0,0,1-10.29,3,11.43,11.43,0,0,1-5.8-3l0,0c-.16-.16-.32-.32-.45-.48a10.68,10.68,0,0,1-2.62-4.9l-.06-.25a10.7,10.7,0,0,1,3.12-9.9l2-1.95a3,3,0,0,1,4.14,0L34.46,42A2.72,2.72,0,0,1,34.45,46Z\"/><line class=\"cls-2\" x1=\"6.65\" y1=\"57.81\" x2=\"12.61\" y2=\"51.98\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Manuals, standards & metering",
+     "href": "/contractors-installers/manuals-standards/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Customer_account\" data-name=\"Customer account\"><path class=\"cls-2\" d=\"M57.88,34,51.57,51.28l0-.07a3.53,3.53,0,0,0,.05-.56V30h3.27A3.12,3.12,0,0,1,57.88,34Z\"/><path class=\"cls-2\" d=\"M51.6,24.06V50.65a3.53,3.53,0,0,1-.05.56,2.57,2.57,0,0,1-2.5,2H8.55A2.55,2.55,0,0,1,6,50.65V18.36a2.55,2.55,0,0,1,2.55-2.55h17V21.5H49.05A2.56,2.56,0,0,1,51.6,24.06Z\"/><path class=\"cls-3\" d=\"M13.65,47.8V44.15a7.47,7.47,0,0,1,5-7.06.16.16,0,0,0,0-.3,5.38,5.38,0,1,1,4.88,0,.16.16,0,0,0,0,.3,7.46,7.46,0,0,1,5,6.91v3.8\"/><polyline class=\"cls-3\" points=\"37.47 31.71 39.23 33.48 43.78 28.94\"/><polyline class=\"cls-3\" points=\"37.47 37.72 39.23 39.48 43.78 34.94\"/><polyline class=\"cls-3\" points=\"37.47 43.72 39.23 45.48 43.78 40.94\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Upgrade or modify supply",
+     "href": "/contractors-installers/upgrade-or-modify-power-supply/",
+     "icon": "<svg class=\"\" alt=\"\"  width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M19.5148 37.5621H29.8575M19.5148 12.3979H44.3188V28.6386H19.5148V12.3979ZM19.3396 46.7735H44.6699V52.1313H19.3396V46.7735ZM44.6606 37.562C44.6606 40.6134 42.1758 43.087 39.1106 43.087C36.0454 43.087 33.5606 40.6134 33.5606 37.562C33.5606 34.5107 36.0454 32.037 39.1106 32.037C42.1758 32.037 44.6606 34.5107 44.6606 37.562ZM15.2578 6H48.7423C50.3386 6 51.6327 7.30125 51.6327 8.90643V55.0936C51.6327 56.6987 50.3386 58 48.7423 58H15.2578C13.6615 58 12.3674 56.6987 12.3674 55.0936V8.90643C12.3674 7.30125 13.6615 6 15.2578 6Z\" stroke=\"#001E3C\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M19.5148 37.5621H29.8575M19.5148 12.3979H44.3188V28.6386H19.5148V12.3979ZM19.3396 46.7735H44.6699V52.1313H19.3396V46.7735ZM44.6606 37.562C44.6606 40.6134 42.1758 43.087 39.1106 43.087C36.0454 43.087 33.5606 40.6134 33.5606 37.562C33.5606 34.5107 36.0454 32.037 39.1106 32.037C42.1758 32.037 44.6606 34.5107 44.6606 37.562ZM15.2578 6H48.7423C50.3386 6 51.6327 7.30125 51.6327 8.90643V55.0936C51.6327 56.6987 50.3386 58 48.7423 58H15.2578C13.6615 58 12.3674 56.6987 12.3674 55.0936V8.90643C12.3674 7.30125 13.6615 6 15.2578 6Z\" stroke=\"black\" stroke-opacity=\"0.2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n<path d=\"M19.5148 37.5621H29.8575M19.5148 12.3979H44.3188V28.6386H19.5148V12.3979ZM19.3396 46.7735H44.6699V52.1313H19.3396V46.7735ZM44.6606 37.562C44.6606 40.6134 42.1758 43.087 39.1106 43.087C36.0454 43.087 33.5606 40.6134 33.5606 37.562C33.5606 34.5107 36.0454 32.037 39.1106 32.037C42.1758 32.037 44.6606 34.5107 44.6606 37.562ZM15.2578 6H48.7423C50.3386 6 51.6327 7.30125 51.6327 8.90643V55.0936C51.6327 56.6987 50.3386 58 48.7423 58H15.2578C13.6615 58 12.3674 56.6987 12.3674 55.0936V8.90643C12.3674 7.30125 13.6615 6 15.2578 6Z\" stroke=\"black\" stroke-opacity=\"0.2\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+     "childLinks": []
+    },
+    {
+     "title": "Connect solar, battery, EV",
+     "href": "/contractors-installers/connect-solar-battery-ev/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Solar_-_rooftop_battery\" data-name=\"Solar - rooftop &amp; battery\"><path class=\"cls-2\" d=\"M49.61,15.33a2.88,2.88,0,1,0-2.88-2.88A2.88,2.88,0,0,0,49.61,15.33Z\"/><line class=\"cls-3\" x1=\"49.61\" y1=\"5.53\" x2=\"49.61\" y2=\"8.06\"/><line class=\"cls-3\" x1=\"54.5\" y1=\"7.56\" x2=\"52.71\" y2=\"9.34\"/><line class=\"cls-3\" x1=\"56.53\" y1=\"12.45\" x2=\"54\" y2=\"12.45\"/><line class=\"cls-3\" x1=\"42.69\" y1=\"12.45\" x2=\"45.21\" y2=\"12.45\"/><line class=\"cls-3\" x1=\"44.71\" y1=\"7.56\" x2=\"46.5\" y2=\"9.34\"/><line class=\"cls-3\" x1=\"54.5\" y1=\"17.35\" x2=\"52.71\" y2=\"15.56\"/><line class=\"cls-3\" x1=\"49.61\" y1=\"19.37\" x2=\"49.61\" y2=\"16.85\"/><line class=\"cls-3\" x1=\"44.71\" y1=\"17.35\" x2=\"46.5\" y2=\"15.56\"/><polyline class=\"cls-3\" points=\"28.52 44.1 26.54 48.86 30.46 48.86 28.5 53.63\"/><rect class=\"cls-2\" x=\"22.79\" y=\"41.32\" width=\"11.41\" height=\"14.94\" rx=\"3.2\"/><line class=\"cls-3\" x1=\"25.82\" y1=\"38.54\" x2=\"31.18\" y2=\"38.54\"/><line class=\"cls-3\" x1=\"32.14\" y1=\"13.21\" x2=\"50\" y2=\"28.18\"/><path class=\"cls-3\" d=\"M43.41,32.87V59.54s-30.19-.25-30.44,0V32.87\"/><path class=\"cls-3\" d=\"M7,32.05l7.46-6.36s0-9.32,0-9.32h7v3.47l6-4.91a1.25,1.25,0,0,1,1.55,0L49.39,32.07\"/><line class=\"cls-3\" x1=\"32.28\" y1=\"17.05\" x2=\"34.16\" y2=\"15.17\"/><line class=\"cls-3\" x1=\"38.56\" y1=\"22.49\" x2=\"40.44\" y2=\"20.61\"/><line class=\"cls-3\" x1=\"45.96\" y1=\"28.35\" x2=\"47.84\" y2=\"26.47\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Contractor registration & authorisation",
+     "href": "/contractors-installers/contractor-authorisation/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Contact_-_enquiry_form\" data-name=\"Contact - enquiry form\"><path class=\"cls-2\" d=\"M25.3,33.21v-4.7A5.78,5.78,0,0,1,29.48,23a4.15,4.15,0,1,1,3.2,0,5.77,5.77,0,0,1,4.17,5.43v4.22\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"38.95\" x2=\"44.05\" y2=\"38.95\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"43.47\" x2=\"44.05\" y2=\"43.47\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"48\" x2=\"44.05\" y2=\"48\"/><path class=\"cls-3\" d=\"M51.8,18H41.56a2,2,0,0,1-2-2.08V5.37Z\"/><path class=\"cls-3\" d=\"M51.8,18V55.41a3,3,0,0,1-3,3H14.53a3,3,0,0,1-3-3V8.34a3,3,0,0,1,3-3h25Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Keeping safe",
+     "href": "/contractors-installers/keeping-safe/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Safety_-_workers\" data-name=\"Safety - workers\"><path class=\"cls-2\" d=\"M54.63,30.56v.94H9.37v-.94a21.64,21.64,0,0,1,18-21.32,2.72,2.72,0,0,0,0,.28l.83,22h7.7l.83-22a2.62,2.62,0,0,0,0-.28A21.64,21.64,0,0,1,54.63,30.56Z\"/><path class=\"cls-2\" d=\"M55.24,31.5H8.76a2.76,2.76,0,0,0,0,5.52H55.24a2.76,2.76,0,1,0,0-5.52Z\"/><path class=\"cls-2\" d=\"M36.68,9.52l-.83,22h-7.7l-.83-22a2.72,2.72,0,0,1,0-.28A3.08,3.08,0,0,1,30.4,6.32h3.21a3.07,3.07,0,0,1,3.06,2.92A2.62,2.62,0,0,1,36.68,9.52Z\"/><line class=\"cls-3\" x1=\"45.35\" y1=\"27.5\" x2=\"45.35\" y2=\"12.8\"/><line class=\"cls-3\" x1=\"18.65\" y1=\"27.5\" x2=\"18.65\" y2=\"12.8\"/><path class=\"cls-2\" d=\"M54.7,46.2v6.61a4.58,4.58,0,0,1-4.59,4.58H40.69a4.59,4.59,0,0,1-4.31-3l-2.09-5.74a2.43,2.43,0,0,0-4.58,0l-2.09,5.74a4.59,4.59,0,0,1-4.31,3H13.89A4.58,4.58,0,0,1,9.3,52.81V46.2a4.58,4.58,0,0,1,4.59-4.59H50.11A4.58,4.58,0,0,1,54.7,46.2Z\"/><line class=\"cls-3\" x1=\"46.6\" y1=\"44.85\" x2=\"40.65\" y2=\"50.8\"/><line class=\"cls-3\" x1=\"49.84\" y1=\"45.93\" x2=\"45.51\" y2=\"50.26\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Electrical licensing",
+     "href": "/contractors-installers/electrical-licensing/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Contact_-_enquiry_form\" data-name=\"Contact - enquiry form\"><path class=\"cls-2\" d=\"M25.3,33.21v-4.7A5.78,5.78,0,0,1,29.48,23a4.15,4.15,0,1,1,3.2,0,5.77,5.77,0,0,1,4.17,5.43v4.22\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"38.95\" x2=\"44.05\" y2=\"38.95\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"43.47\" x2=\"44.05\" y2=\"43.47\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"48\" x2=\"44.05\" y2=\"48\"/><path class=\"cls-3\" d=\"M51.8,18H41.56a2,2,0,0,1-2-2.08V5.37Z\"/><path class=\"cls-3\" d=\"M51.8,18V55.41a3,3,0,0,1-3,3H14.53a3,3,0,0,1-3-3V8.34a3,3,0,0,1,3-3h25Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Pilbara network",
+     "href": "https://nwis.com.au/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Transmission\"><polygon class=\"cls-2\" points=\"53.29 57.37 31.36 43.74 9.44 57.36 18.54 35.78 31.37 5.37 44.18 35.76 53.29 57.37\"/><polyline class=\"cls-3\" points=\"9.42 57.37 9.44 57.37 9.44 57.36 31.36 43.74 44.18 35.76\"/><polyline class=\"cls-3\" points=\"53.29 57.37 31.36 43.74 18.54 35.78 18.53 35.76\"/><polyline class=\"cls-3\" points=\"18.55 35.76 31.37 27.8 38.86 23.14 48.39 23.14 48.39 25.93\"/><polyline class=\"cls-3\" points=\"44.18 35.76 31.37 27.8 23.88 23.14 14.29 23.14 14.29 25.97\"/><polyline class=\"cls-3\" points=\"35.7 15.54 45.23 15.54 45.23 18.32\"/><polyline class=\"cls-3\" points=\"27.08 15.54 17.48 15.54 17.48 18.35\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Supplier portal for safety reporting",
+     "href": "/contractors-installers/supplier-portal-for-safety-reporting/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3,.cls-4{fill:none;}.cls-2,.cls-3,.cls-4{stroke:#001834;stroke-width:1.75px;}.cls-2,.cls-3{stroke-linecap:round;}.cls-2{stroke-miterlimit:10;}.cls-3,.cls-4{stroke-linejoin:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Digital_services\" data-name=\"Digital services\"><line class=\"cls-2\" x1=\"16.05\" y1=\"29.66\" x2=\"23.76\" y2=\"29.66\"/><line class=\"cls-3\" x1=\"10.21\" y1=\"32.48\" x2=\"29.62\" y2=\"32.48\"/><line class=\"cls-3\" x1=\"10.06\" y1=\"53.08\" x2=\"29.77\" y2=\"53.08\"/><rect class=\"cls-4\" x=\"9.83\" y=\"26.25\" width=\"20.17\" height=\"32.63\" rx=\"1.96\"/><path class=\"cls-4\" d=\"M19.92,57.3a1.34,1.34,0,1,1,.36-2.63,1.34,1.34,0,0,1-.36,2.63Z\"/><path class=\"cls-4\" d=\"M19.92,57.3a1.34,1.34,0,1,1,.36-2.63,1.34,1.34,0,0,1-.36,2.63Z\"/><polyline class=\"cls-3\" points=\"36.24 47.12 37.96 55.27 42.41 55.27 42.41 58.88 28.5 58.88\"/><path class=\"cls-4\" d=\"M58.41,14.38V43.59a3.2,3.2,0,0,1-3.2,3.2H30V28.21a2,2,0,0,0-2-2H11.79a2,2,0,0,0-2,2V46.79H9.61a3.2,3.2,0,0,1-3.2-3.2V14.38a3.2,3.2,0,0,1,3.2-3.2h45.6A3.2,3.2,0,0,1,58.41,14.38Z\"/></g></g></svg>",
+     "childLinks": []
+    }
+   ],
+   "popularPages": [
+    {
+     "title": "High and wide loads",
+     "href": "/help-support/safety/electrical-asset-safety/high-wide-loads/"
+    }
+   ],
+   "featuredPages": [
+    {
+     "title": "Manuals, standards & metering",
+     "href": "/contractors-installers/manuals-standards/",
+     "summary": "<p><span data-contrast=\"auto\">Always follow the manuals and industry standards relevant to your project and work environment to make sure your work is carried out safely and in line with the relevant laws and regulations.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}\">&nbsp;</span></p>",
+     "image": {
+      "Alt": null,
+      "Src": "/cdn-cgi/image/w=402,q=100,g=0.69x0.51,fit=crop,h=210,f=auto/globalassets/media/images/photography/colleagues/kimberley/horizonpower_broome_crewtruck3_lr.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Faults & outages",
+   "href": "/faults-outages/",
+   "isMegaMenu": true,
+   "pageLinks": [
+    {
+     "title": "Outage finder",
+     "href": "/faults-outages/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Regions_first\" data-name=\"Regions first\"><path class=\"cls-2\" d=\"M45.69,54.78a.77.77,0,0,0-.81.56.86.86,0,0,0,.12,1,12.52,12.52,0,0,0,1.15,1.35A5.29,5.29,0,0,0,48,59.07a4.33,4.33,0,0,0,.58-1.58,11.17,11.17,0,0,1,.69-1.81c.34-.68.34-1.13.23-1.24l-.46.22a4.74,4.74,0,0,1-3.12.12Z\"/><path class=\"cls-3\" d=\"M7.5,29.72c-1,1-.71,2.11-.28,4.37a3,3,0,0,0,.4.76,2.41,2.41,0,0,1,.58,1.63.56.56,0,0,1-.4.52.12.12,0,0,0-.12.12c0,.06-.06.11,0,.17.17.29.47.7.7,1.11,1.68,2.56,3.43,5.23,2.67,8.83a7.29,7.29,0,0,0,2.62.59,2,2,0,0,0,.46-.06,4,4,0,0,1,4-2.09h1.1a1.53,1.53,0,0,0,1.28-.59c1.57-1.91,3.72-2.32,5.81-2.67.47-.06.88-.18,1.34-.23.18-.06.29-.06.47-.12a3.63,3.63,0,0,1,1.16-.23,3.51,3.51,0,0,1,.7.11,8.11,8.11,0,0,1,5.11,3.67l1.69-1.46a.56.56,0,0,1,.58-.11.51.51,0,0,1,.35.52v.7c0,.81.06,1.1.41,1.34s1.42.48,1.3.89l-.78.15a1.22,1.22,0,0,0,.29.18A1.52,1.52,0,0,1,40,49c.17,2.26.7,2.79,3.14,2.85a6.93,6.93,0,0,1,3.08.64A1.58,1.58,0,0,0,48,52.41a3.12,3.12,0,0,1,3.08-.81,1.32,1.32,0,0,0,.18-.47,17.81,17.81,0,0,1,3.31-6C56.35,42.76,56.64,40,57,37v-.35a3.54,3.54,0,0,0-1.11-2.5,6.79,6.79,0,0,1-.58-.81L55,33.05a1.42,1.42,0,0,1-.47-1.22v-.12A7.18,7.18,0,0,1,52,27.52a1.15,1.15,0,0,0-.75-.63c-1.63-.18-1.92-1.34-2.15-2.16a3.67,3.67,0,0,0-.29-.81,5.17,5.17,0,0,1-.41-2.33c-.06-1.45-.12-2.32-1.57-2.67-.64-.17-.64-1.11-.64-1.11a6.51,6.51,0,0,0-.58-2.26c-.12-.35-1.22,1.16-1.4,2.44A10.4,10.4,0,0,1,44,19.44c-.06.18-.06.41-.12.58a10,10,0,0,1-.81,2.8c0,.05-.06.11-.12.17l-.34.35-.06.06a1.32,1.32,0,0,1-.87.29,2.08,2.08,0,0,1-1-.35c-.06-.06-.12-.06-.23-.12a19.87,19.87,0,0,1-3.61-2.44l-.52-.41a2.87,2.87,0,0,1-.7-3.66,3.92,3.92,0,0,1,.58-.76c.06,0,.06-.17.06-.23s-.06-.11-.17-.17c-.76-.12-1.4-.18-2-.24l-1.45-.17a1.88,1.88,0,0,0-1.4.35,1.23,1.23,0,0,1-.93.35,2.83,2.83,0,0,0-2.09.93,2.74,2.74,0,0,0-.58,2.15.55.55,0,0,1-.24.52.52.52,0,0,1-.58.06,5.74,5.74,0,0,0-1.86-.41,6.32,6.32,0,0,0-4.24,2.1l-.83.36\"/><path class=\"cls-2\" d=\"M12.43,15.26A7.55,7.55,0,0,0,5.08,24c.75,5.22,5.92,9.63,7.1,10.38a.48.48,0,0,0,.49,0c1.28-.81,7.19-5.72,7.19-11.64A7.45,7.45,0,0,0,12.43,15.26Z\"/><path class=\"cls-2\" d=\"M12.43,25.21a2.5,2.5,0,1,1,2.5-2.5A2.5,2.5,0,0,1,12.43,25.21Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "About power outages",
+     "href": "/faults-outages/about-power-outages/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Information_Help\" data-name=\"Information / Help\"><path class=\"cls-2\" d=\"M57.34,13.89V37.62a4,4,0,0,1-4,4h-38a2.31,2.31,0,0,0-2,1.16l-1.7,3L6.67,54.41a.55.55,0,0,1-1-.27V13.89a4,4,0,0,1,4-4H53.36A4,4,0,0,1,57.34,13.89Z\"/><path class=\"cls-3\" d=\"M29.93,22c0-3.52,5.63-3.52,5.63,0a3,3,0,0,1-2.81,2.82v3.51\"/><line class=\"cls-3\" x1=\"32.75\" y1=\"31.37\" x2=\"32.75\" y2=\"30.47\"/><circle class=\"cls-2\" cx=\"32.66\" cy=\"25.31\" r=\"10\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Report a faulty streetlight",
+     "href": "/faults-outages/report-a-faulty-streetlight/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Streetlights\"><line class=\"cls-2\" x1=\"56.02\" y1=\"20.93\" x2=\"53.7\" y2=\"18.61\"/><line class=\"cls-2\" x1=\"49.67\" y1=\"23.56\" x2=\"49.67\" y2=\"20.28\"/><line class=\"cls-2\" x1=\"43.32\" y1=\"20.93\" x2=\"45.64\" y2=\"18.61\"/><line class=\"cls-2\" x1=\"31.79\" y1=\"57.87\" x2=\"31.79\" y2=\"12.35\"/><path class=\"cls-2\" d=\"M31.79,19.86,39,13a1.67,1.67,0,0,1,1.16-.52H52.5c0,5.41-6,5.41-6,.41\"/><line class=\"cls-2\" x1=\"7.55\" y1=\"20.93\" x2=\"9.87\" y2=\"18.61\"/><line class=\"cls-2\" x1=\"13.9\" y1=\"23.56\" x2=\"13.9\" y2=\"20.28\"/><line class=\"cls-2\" x1=\"20.25\" y1=\"20.93\" x2=\"17.93\" y2=\"18.61\"/><path class=\"cls-2\" d=\"M31.79,19.86,24.62,13a1.71,1.71,0,0,0-1.17-.52H11.07c0,5.41,6,5.41,6,.41\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "What to do before, during & after a power outage",
+     "href": "/faults-outages/what-to-do-in-an-outage/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Outages_-_view_outages\" data-name=\"Outages - view outages\"><line class=\"cls-2\" x1=\"14.06\" y1=\"29.04\" x2=\"7.98\" y2=\"29.04\"/><line class=\"cls-2\" x1=\"26.88\" y1=\"54.36\" x2=\"36.42\" y2=\"54.36\"/><line class=\"cls-2\" x1=\"29.29\" y1=\"57.84\" x2=\"34.01\" y2=\"57.84\"/><path class=\"cls-3\" d=\"M30.08,51h3.14a3.15,3.15,0,0,0,3.15-3.14V41.79a13.61,13.61,0,1,0-9.44,0v6.06A3.15,3.15,0,0,0,30.08,51Z\"/><line class=\"cls-2\" x1=\"19.21\" y1=\"16.6\" x2=\"14.91\" y2=\"12.3\"/><line class=\"cls-2\" x1=\"31.65\" y1=\"11.45\" x2=\"31.65\" y2=\"5.37\"/><line class=\"cls-2\" x1=\"44.08\" y1=\"16.6\" x2=\"48.38\" y2=\"12.3\"/><line class=\"cls-2\" x1=\"49.23\" y1=\"29.04\" x2=\"55.31\" y2=\"29.04\"/><rect class=\"cls-3\" x=\"30\" y=\"34.43\" width=\"3.29\" height=\"3.29\" rx=\"1.45\"/><path class=\"cls-3\" d=\"M31.65,20.65A1.64,1.64,0,0,0,30,22.29v8.15a1.65,1.65,0,0,0,3.29,0V22.29A1.63,1.63,0,0,0,31.65,20.65Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Life support & critical loads",
+     "href": "/faults-outages/register-for-life-support/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Community_involvement\" data-name=\"Community involvement\"><path class=\"cls-2\" d=\"M57.93,12.91a5,5,0,0,0-5.22-4.66H10.21A5,5,0,0,0,5,12.91V43.24a5,5,0,0,0,5.21,4.66h6l-2.11,8.42a.5.5,0,0,0,.72.56l16.91-9H52.79A5,5,0,0,0,58,43.24Z\"/><path class=\"cls-2\" d=\"M37.38,17.06a7.62,7.62,0,0,0-5.88,2.72,7.54,7.54,0,0,0-5.88-2.72,7.7,7.7,0,0,0-7.7,7.7c0,7.29,12.72,14.41,13.24,14.69a.64.64,0,0,0,.68,0c.52-.28,13.24-7.29,13.24-14.69A7.7,7.7,0,0,0,37.38,17.06Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Stay safe in severe weather",
+     "href": "/faults-outages/stay-safe-in-severe-weather/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Safety_-_storms\" data-name=\"Safety - storms\"><path class=\"cls-2\" d=\"M24.07,40.59a2.72,2.72,0,0,1,0-5.44h.17a4.48,4.48,0,0,1,3-3.35,4.25,4.25,0,0,1,8.36-.25h.19a2.21,2.21,0,0,1,1.85,1A4,4,0,0,1,41,35.16h.26a2.72,2.72,0,0,1,0,5.44l-4,.06H28.62Z\"/><line class=\"cls-3\" x1=\"26.78\" y1=\"46.08\" x2=\"26.78\" y2=\"43.44\"/><line class=\"cls-3\" x1=\"32.67\" y1=\"46.08\" x2=\"32.67\" y2=\"43.44\"/><line class=\"cls-3\" x1=\"38.57\" y1=\"46.08\" x2=\"38.57\" y2=\"43.44\"/><line class=\"cls-3\" x1=\"29.72\" y1=\"50.84\" x2=\"29.72\" y2=\"48.2\"/><line class=\"cls-3\" x1=\"35.62\" y1=\"50.84\" x2=\"35.62\" y2=\"48.2\"/><polyline class=\"cls-3\" points=\"15.09 27.46 15.09 58.26 50.25 58.26 50.25 27.46\"/><path class=\"cls-3\" d=\"M8.19,26.51l8.62-7.35c.06.05,0-10.76,0-10.76h8.05v4l6.9-5.66a1.41,1.41,0,0,1,1.78,0L57.16,26.53\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Make a claim",
+     "href": "/faults-outages/make-a-claim/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Contact_-_enquiry_form\" data-name=\"Contact - enquiry form\"><path class=\"cls-2\" d=\"M25.3,33.21v-4.7A5.78,5.78,0,0,1,29.48,23a4.15,4.15,0,1,1,3.2,0,5.77,5.77,0,0,1,4.17,5.43v4.22\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"38.95\" x2=\"44.05\" y2=\"38.95\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"43.47\" x2=\"44.05\" y2=\"43.47\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"48\" x2=\"44.05\" y2=\"48\"/><path class=\"cls-3\" d=\"M51.8,18H41.56a2,2,0,0,1-2-2.08V5.37Z\"/><path class=\"cls-3\" d=\"M51.8,18V55.41a3,3,0,0,1-3,3H14.53a3,3,0,0,1-3-3V8.34a3,3,0,0,1,3-3h25Z\"/></g></g></svg>",
+     "childLinks": []
+    }
+   ],
+   "popularPages": [],
+   "featuredPages": [
+    {
+     "title": "Life support & critical loads",
+     "href": "/faults-outages/register-for-life-support/",
+     "summary": "<p><span class=\"TrackChangeTextInsertion TrackedChange SCXW249812972 BCX0\"><span data-contrast=\"none\" xml:lang=\"EN-AU\" lang=\"EN-AU\" class=\"TextRun SCXW249812972 BCX0\"><span class=\"NormalTextRun SCXW249812972 BCX0\">Our number one priority remains the safety and wellbeing of our customers and regional communities. We&rsquo;re here to support our customers with life support equipment and 'critical load' businesses - before, during and after a power outage.</span></span></span></p>",
+     "image": {
+      "Alt": null,
+      "Src": "/cdn-cgi/image/w=402,q=100,g=auto,fit=crop,h=210,f=auto/globalassets/media/images/safety/life_support.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Help & support",
+   "href": "/help-support/",
+   "isMegaMenu": true,
+   "pageLinks": [
+    {
+     "title": "Bills & payments",
+     "href": "/help-support/bills-and-payments/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-width:1.75px;}.cls-2{stroke-linecap:round;stroke-miterlimit:10;}.cls-3{stroke-linejoin:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Bill_Retailer\" data-name=\"Bill / Retailer\"><line class=\"cls-2\" x1=\"20.82\" y1=\"38.35\" x2=\"41.72\" y2=\"38.35\"/><line class=\"cls-2\" x1=\"20.82\" y1=\"42.18\" x2=\"41.72\" y2=\"42.18\"/><line class=\"cls-2\" x1=\"20.82\" y1=\"46\" x2=\"41.72\" y2=\"46\"/><line class=\"cls-2\" x1=\"31.27\" y1=\"20.52\" x2=\"31.27\" y2=\"18.74\"/><path class=\"cls-2\" d=\"M28.49,28.85a2.78,2.78,0,1,0,2.8-2.78,2.68,2.68,0,0,1-2.42-1.32,2.79,2.79,0,1,1,5.18-1.46\"/><line class=\"cls-2\" x1=\"31.27\" y1=\"33.4\" x2=\"31.27\" y2=\"31.62\"/><path class=\"cls-3\" d=\"M51,10.43v46a2.89,2.89,0,0,1-2.9,2.9H14.49a2.9,2.9,0,0,1-2.9-2.9v-46a2.9,2.9,0,0,1,2.9-2.9h9.45v6.13a.56.56,0,0,0,.55.56H38.06a.55.55,0,0,0,.55-.55V7.53h9.44A2.9,2.9,0,0,1,51,10.43Z\"/><path class=\"cls-3\" d=\"M38.61,7.06v6.61a.55.55,0,0,1-.55.55H24.49a.56.56,0,0,1-.55-.56V7.06a1.69,1.69,0,0,1,1.7-1.69H36.92A1.69,1.69,0,0,1,38.61,7.06Z\"/><path class=\"cls-3\" d=\"M46.63,11.85v43.2H15.91V11.85h8v1.81a.56.56,0,0,0,.55.56H38.06a.55.55,0,0,0,.55-.55V11.85Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Complaints",
+     "href": "/help-support/complaints/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Contact_-_enquiry_form\" data-name=\"Contact - enquiry form\"><path class=\"cls-2\" d=\"M25.3,33.21v-4.7A5.78,5.78,0,0,1,29.48,23a4.15,4.15,0,1,1,3.2,0,5.77,5.77,0,0,1,4.17,5.43v4.22\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"38.95\" x2=\"44.05\" y2=\"38.95\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"43.47\" x2=\"44.05\" y2=\"43.47\"/><line class=\"cls-2\" x1=\"19.32\" y1=\"48\" x2=\"44.05\" y2=\"48\"/><path class=\"cls-3\" d=\"M51.8,18H41.56a2,2,0,0,1-2-2.08V5.37Z\"/><path class=\"cls-3\" d=\"M51.8,18V55.41a3,3,0,0,1-3,3H14.53a3,3,0,0,1-3-3V8.34a3,3,0,0,1,3-3h25Z\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Connections",
+     "href": "/help-support/connections/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-miterlimit:10;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Energy_connection\" data-name=\"Energy connection\"><line class=\"cls-2\" x1=\"29.71\" y1=\"30.24\" x2=\"33.17\" y2=\"26.91\"/><line class=\"cls-2\" x1=\"34.66\" y1=\"35.01\" x2=\"38.13\" y2=\"31.67\"/><path class=\"cls-3\" d=\"M52.17,22l-.74.71a10.78,10.78,0,0,0-3.12-5.61,11.57,11.57,0,0,0-5.85-3l.75-.72a6.53,6.53,0,0,1,9,0l.08.08A5.93,5.93,0,0,1,52.17,22Z\"/><path class=\"cls-3\" d=\"M48.3,32.65l-2,1.94a3,3,0,0,1-4.12,0L30.15,23a2.74,2.74,0,0,1,0-4l2-1.94a11.69,11.69,0,0,1,10.3-3,11.57,11.57,0,0,1,5.85,3,10.69,10.69,0,0,1,0,15.53Z\"/><line class=\"cls-2\" x1=\"52.05\" y1=\"12.9\" x2=\"58.29\" y2=\"6.9\"/><path class=\"cls-3\" d=\"M22.29,51.09l-.75.73a6.51,6.51,0,0,1-8.81.13l-.15-.13a5.94,5.94,0,0,1,0-8.63l.66-.63a10.68,10.68,0,0,0,2.62,4.9c.13.16.29.32.45.48l0,0,.11.12A11.48,11.48,0,0,0,22.29,51.09Z\"/><path class=\"cls-3\" d=\"M15.85,47.46a10.68,10.68,0,0,1-2.62-4.9l.09-.09A10.79,10.79,0,0,0,15.85,47.46Z\"/><path class=\"cls-3\" d=\"M34.45,46l-2,1.95a11.69,11.69,0,0,1-10.29,3,11.43,11.43,0,0,1-5.8-3l0,0c-.16-.16-.32-.32-.45-.48a10.68,10.68,0,0,1-2.62-4.9l-.06-.25a10.7,10.7,0,0,1,3.12-9.9l2-1.95a3,3,0,0,1,4.14,0L34.46,42A2.72,2.72,0,0,1,34.45,46Z\"/><line class=\"cls-2\" x1=\"6.65\" y1=\"57.81\" x2=\"12.61\" y2=\"51.98\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Metering",
+     "href": "/help-support/metering/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Advanced_meter\" data-name=\"Advanced meter\"><rect class=\"cls-2\" x=\"18.93\" y=\"11.26\" width=\"26.86\" height=\"17.49\"/><rect class=\"cls-2\" x=\"18.74\" y=\"48.28\" width=\"27.43\" height=\"5.77\"/><ellipse class=\"cls-2\" cx=\"40.15\" cy=\"38.36\" rx=\"6.01\" ry=\"5.95\"/><line class=\"cls-3\" x1=\"18.93\" y1=\"38.36\" x2=\"30.13\" y2=\"38.36\"/><rect class=\"cls-2\" x=\"11.19\" y=\"4.37\" width=\"42.52\" height=\"56\" rx=\"3.13\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Safety",
+     "href": "/help-support/safety/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Safety_-_storms\" data-name=\"Safety - storms\"><path class=\"cls-2\" d=\"M24.07,40.59a2.72,2.72,0,0,1,0-5.44h.17a4.48,4.48,0,0,1,3-3.35,4.25,4.25,0,0,1,8.36-.25h.19a2.21,2.21,0,0,1,1.85,1A4,4,0,0,1,41,35.16h.26a2.72,2.72,0,0,1,0,5.44l-4,.06H28.62Z\"/><line class=\"cls-3\" x1=\"26.78\" y1=\"46.08\" x2=\"26.78\" y2=\"43.44\"/><line class=\"cls-3\" x1=\"32.67\" y1=\"46.08\" x2=\"32.67\" y2=\"43.44\"/><line class=\"cls-3\" x1=\"38.57\" y1=\"46.08\" x2=\"38.57\" y2=\"43.44\"/><line class=\"cls-3\" x1=\"29.72\" y1=\"50.84\" x2=\"29.72\" y2=\"48.2\"/><line class=\"cls-3\" x1=\"35.62\" y1=\"50.84\" x2=\"35.62\" y2=\"48.2\"/><polyline class=\"cls-3\" points=\"15.09 27.46 15.09 58.26 50.25 58.26 50.25 27.46\"/><path class=\"cls-3\" d=\"M8.19,26.51l8.62-7.35c.06.05,0-10.76,0-10.76h8.05v4l6.9-5.66a1.41,1.41,0,0,1,1.78,0L57.16,26.53\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Solar, battery & renewables",
+     "href": "/help-support/solar-battery-renewables/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Solar_-_rooftop_battery\" data-name=\"Solar - rooftop &amp; battery\"><path class=\"cls-2\" d=\"M49.61,15.33a2.88,2.88,0,1,0-2.88-2.88A2.88,2.88,0,0,0,49.61,15.33Z\"/><line class=\"cls-3\" x1=\"49.61\" y1=\"5.53\" x2=\"49.61\" y2=\"8.06\"/><line class=\"cls-3\" x1=\"54.5\" y1=\"7.56\" x2=\"52.71\" y2=\"9.34\"/><line class=\"cls-3\" x1=\"56.53\" y1=\"12.45\" x2=\"54\" y2=\"12.45\"/><line class=\"cls-3\" x1=\"42.69\" y1=\"12.45\" x2=\"45.21\" y2=\"12.45\"/><line class=\"cls-3\" x1=\"44.71\" y1=\"7.56\" x2=\"46.5\" y2=\"9.34\"/><line class=\"cls-3\" x1=\"54.5\" y1=\"17.35\" x2=\"52.71\" y2=\"15.56\"/><line class=\"cls-3\" x1=\"49.61\" y1=\"19.37\" x2=\"49.61\" y2=\"16.85\"/><line class=\"cls-3\" x1=\"44.71\" y1=\"17.35\" x2=\"46.5\" y2=\"15.56\"/><polyline class=\"cls-3\" points=\"28.52 44.1 26.54 48.86 30.46 48.86 28.5 53.63\"/><rect class=\"cls-2\" x=\"22.79\" y=\"41.32\" width=\"11.41\" height=\"14.94\" rx=\"3.2\"/><line class=\"cls-3\" x1=\"25.82\" y1=\"38.54\" x2=\"31.18\" y2=\"38.54\"/><line class=\"cls-3\" x1=\"32.14\" y1=\"13.21\" x2=\"50\" y2=\"28.18\"/><path class=\"cls-3\" d=\"M43.41,32.87V59.54s-30.19-.25-30.44,0V32.87\"/><path class=\"cls-3\" d=\"M7,32.05l7.46-6.36s0-9.32,0-9.32h7v3.47l6-4.91a1.25,1.25,0,0,1,1.55,0L49.39,32.07\"/><line class=\"cls-3\" x1=\"32.28\" y1=\"17.05\" x2=\"34.16\" y2=\"15.17\"/><line class=\"cls-3\" x1=\"38.56\" y1=\"22.49\" x2=\"40.44\" y2=\"20.61\"/><line class=\"cls-3\" x1=\"45.96\" y1=\"28.35\" x2=\"47.84\" y2=\"26.47\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "My account",
+     "href": "/help-support/my-account/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Customer_account\" data-name=\"Customer account\"><path class=\"cls-2\" d=\"M57.88,34,51.57,51.28l0-.07a3.53,3.53,0,0,0,.05-.56V30h3.27A3.12,3.12,0,0,1,57.88,34Z\"/><path class=\"cls-2\" d=\"M51.6,24.06V50.65a3.53,3.53,0,0,1-.05.56,2.57,2.57,0,0,1-2.5,2H8.55A2.55,2.55,0,0,1,6,50.65V18.36a2.55,2.55,0,0,1,2.55-2.55h17V21.5H49.05A2.56,2.56,0,0,1,51.6,24.06Z\"/><path class=\"cls-3\" d=\"M13.65,47.8V44.15a7.47,7.47,0,0,1,5-7.06.16.16,0,0,0,0-.3,5.38,5.38,0,1,1,4.88,0,.16.16,0,0,0,0,.3,7.46,7.46,0,0,1,5,6.91v3.8\"/><polyline class=\"cls-3\" points=\"37.47 31.71 39.23 33.48 43.78 28.94\"/><polyline class=\"cls-3\" points=\"37.47 37.72 39.23 39.48 43.78 34.94\"/><polyline class=\"cls-3\" points=\"37.47 43.72 39.23 45.48 43.78 40.94\"/></g></g></svg>",
+     "childLinks": [
+      {
+       "title": "Setting up direct debit",
+       "href": "/help-support/bills-and-payments/setting-up-direct-debit/",
+       "text": "Setting up direct debit"
+      }
+     ]
+    },
+    {
+     "title": "High & wide loads",
+     "href": "/help-support/safety/electrical-asset-safety/high-wide-loads/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Home_Moving_house\" data-name=\"Home / Moving house\"><path class=\"cls-2\" d=\"M46.84,52.32a5,5,0,1,1-9.9,0,4.66,4.66,0,0,1,.13-1.13,4.85,4.85,0,0,1,.59-1.43,4.94,4.94,0,0,1,3.87-2.38h.36a4.93,4.93,0,0,1,4.23,2.39,4.85,4.85,0,0,1,.59,1.43A4.66,4.66,0,0,1,46.84,52.32Z\"/><line class=\"cls-3\" x1=\"41.39\" y1=\"52.33\" x2=\"42.39\" y2=\"52.33\"/><line class=\"cls-3\" x1=\"41.89\" y1=\"51.83\" x2=\"41.89\" y2=\"52.83\"/><path class=\"cls-2\" d=\"M17.84,52.32a5,5,0,1,1-9.9,0,4.66,4.66,0,0,1,.13-1.13,4.85,4.85,0,0,1,.59-1.43,4.94,4.94,0,0,1,3.87-2.38h.36a4.93,4.93,0,0,1,4.23,2.39,4.85,4.85,0,0,1,.59,1.43A4.66,4.66,0,0,1,17.84,52.32Z\"/><line class=\"cls-3\" x1=\"12.39\" y1=\"52.33\" x2=\"13.39\" y2=\"52.33\"/><line class=\"cls-3\" x1=\"12.89\" y1=\"51.83\" x2=\"12.89\" y2=\"52.83\"/><path class=\"cls-2\" d=\"M41.53,27.87V47.38a4.94,4.94,0,0,0-3.87,2.38,4.85,4.85,0,0,0-.59,1.43H17.71a4.85,4.85,0,0,0-.59-1.43,4.94,4.94,0,0,0-8.46,0,4.85,4.85,0,0,0-.59,1.43H5.88V27.87a1.93,1.93,0,0,1,2-1.91H39.56A1.94,1.94,0,0,1,41.53,27.87Z\"/><path class=\"cls-2\" d=\"M57,41.77v9.42H46.71a4.85,4.85,0,0,0-.59-1.43,4.93,4.93,0,0,0-4.23-2.39h-.36V35.15h8.85Z\"/><polygon class=\"cls-2\" points=\"49.5 37.87 53.5 41.87 45.5 41.87 45.5 37.87 49.5 37.87\"/></g></g></svg>",
+     "childLinks": []
+    }
+   ],
+   "popularPages": [
+    {
+     "title": "Register for Life Support",
+     "href": "/for-home/managing-your-account/register-for-life-support/"
+    },
+    {
+     "title": "Electricity fees & charges",
+     "href": "/utilities/pricing/"
+    }
+   ],
+   "featuredPages": [
+    {
+     "title": "Safety",
+     "href": "/help-support/safety/",
+     "summary": "<p>Electricity can be extremely dangerous. Explore key safety information and resources to help homes, communities, businesses, contractors, and installers.</p>",
+     "image": {
+      "Alt": null,
+      "Src": "/cdn-cgi/image/w=402,q=100,g=auto,fit=crop,h=210,f=auto/globalassets/media/images/photography/colleagues/kimberley/horizonpower_broome_crewtruck2_lr.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Your community",
+   "href": "/your-community/",
+   "isMegaMenu": true,
+   "pageLinks": [
+    {
+     "title": "Reconciliation commitment",
+     "href": "/your-community/reconciliation-commitment/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-3{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"ATSI_strategy\" data-name=\"ATSI strategy\"><path class=\"cls-2\" d=\"M20.76,45.43l-2.83,2.75.67,3.88a.29.29,0,0,1-.28.34.58.58,0,0,1-.14,0L14.7,50.53l-3.49,1.84a.21.21,0,0,1-.13,0,.29.29,0,0,1-.29-.34l.67-3.88L8.63,45.43a.29.29,0,0,1,.17-.49l3.89-.56,1.75-3.54a.27.27,0,0,1,.26-.16.28.28,0,0,1,.26.16l1.74,3.54,3.9.56A.29.29,0,0,1,20.76,45.43Z\"/><path class=\"cls-2\" d=\"M39.45,51,36.63,53.7l.67,3.88a.29.29,0,0,1-.29.34.35.35,0,0,1-.14,0l-3.48-1.84-3.48,1.84a.24.24,0,0,1-.14,0,.29.29,0,0,1-.28-.34l.67-3.88L27.33,51a.28.28,0,0,1,.16-.49l3.89-.56,1.75-3.54a.29.29,0,0,1,.26-.17.28.28,0,0,1,.26.17l1.75,3.54,3.89.56A.29.29,0,0,1,39.45,51Z\"/><path class=\"cls-2\" d=\"M57.49,45.43l-2.83,2.75.67,3.88a.29.29,0,0,1-.29.34l-.14,0-3.48-1.84-3.48,1.84a.24.24,0,0,1-.14,0,.29.29,0,0,1-.28-.34l.67-3.88-2.83-2.75a.28.28,0,0,1,.16-.49l3.9-.56,1.74-3.54a.28.28,0,0,1,.26-.16.27.27,0,0,1,.26.16l1.75,3.54,3.89.56A.3.3,0,0,1,57.49,45.43Z\"/><path class=\"cls-3\" d=\"M60,41.81v-5.6a10.1,10.1,0,0,0-5.74-9.29,6.49,6.49,0,0,0,1.9-1.9,6.57,6.57,0,1,0-11,0,6.49,6.49,0,0,0,1.9,1.9,10.12,10.12,0,0,0-5.74,9.29v3a10.12,10.12,0,0,0-5.43-6.72,6.58,6.58,0,1,0-7.19,0,10.1,10.1,0,0,0-5.43,6.71v-3a10.12,10.12,0,0,0-5.74-9.29,6.49,6.49,0,0,0,1.9-1.9,6.57,6.57,0,1,0-11,0,6.49,6.49,0,0,0,1.9,1.9,10.1,10.1,0,0,0-5.74,9.29v5.6\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Gascoyne Mid West projects",
+     "href": "/your-community/getting-future-ready/#gascoyne",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"HP_local_office\" data-name=\"HP local office\"><path class=\"cls-2\" d=\"M19.18,28.14c-3.55-8.87,2.44-18.93,12-19.51l.87,0c.29,0,.58,0,.87,0C42.44,9.16,48.47,19.19,45,28.08L32.15,55.61Z\"/><circle class=\"cls-2\" cx=\"31.94\" cy=\"23.39\" r=\"7.28\" transform=\"translate(-1.73 44.21) rotate(-67.94)\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Community Partnerships",
+     "href": "/your-community/local-community-partnerships/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Community_-_our_communities\" data-name=\"Community - our communities\"><path class=\"cls-2\" d=\"M25.33,31.24V25.82a6.67,6.67,0,0,1,4.83-6.41,4.79,4.79,0,1,1,3.68,0,6.65,6.65,0,0,1,4.83,6.27v5.56\"/><path class=\"cls-2\" d=\"M38.67,36.91V31.49a6.67,6.67,0,0,1,4.82-6.41,4.79,4.79,0,1,1,3.69,0A6.67,6.67,0,0,1,52,31.35\"/><path class=\"cls-2\" d=\"M12,31.49a6.68,6.68,0,0,1,4.82-6.41,4.8,4.8,0,1,1,3.69,0,6.66,6.66,0,0,1,4.82,6.27v2.56\"/><path class=\"cls-2\" d=\"M23.28,44.21c2.09.74,6.23.58,11.46,2.44s7.08-3.36,1.86-5.22C26.15,37.7,19.71,35.1,13.84,37.88L8,40.64a3.55,3.55,0,0,0-1.69,4.73l2.35,5a3.55,3.55,0,0,0,5,1.52l2-1.17a3.57,3.57,0,0,1,3-.31L32.27,55.2a3.55,3.55,0,0,0,3-.29c3.73-2.21,15.87-9.09,19.87-11,5.67-2.69,1.74-7.31-1.8-5.63L40,44.6\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Goldfields Esperance projects",
+     "href": "/your-community/getting-future-ready/#goldfields",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"HP_local_office\" data-name=\"HP local office\"><path class=\"cls-2\" d=\"M19.18,28.14c-3.55-8.87,2.44-18.93,12-19.51l.87,0c.29,0,.58,0,.87,0C42.44,9.16,48.47,19.19,45,28.08L32.15,55.61Z\"/><circle class=\"cls-2\" cx=\"31.94\" cy=\"23.39\" r=\"7.28\" transform=\"translate(-1.73 44.21) rotate(-67.94)\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Getting future ready",
+     "href": "/your-community/getting-future-ready/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2,.cls-3{fill:none;}.cls-2,.cls-3{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}.cls-2{stroke-linecap:round;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Energy_solutions_Innovation\" data-name=\"Energy solutions / Innovation\"><polyline class=\"cls-2\" points=\"26.51 29.98 29.48 32.95 37.12 25.31\"/><line class=\"cls-2\" x1=\"13.72\" y1=\"28.73\" x2=\"7.46\" y2=\"28.73\"/><line class=\"cls-2\" x1=\"26.91\" y1=\"54.79\" x2=\"36.73\" y2=\"54.79\"/><line class=\"cls-2\" x1=\"29.39\" y1=\"58.37\" x2=\"34.24\" y2=\"58.37\"/><path class=\"cls-3\" d=\"M30.2,51.32h3.23a3.24,3.24,0,0,0,3.24-3.24V41.86a14,14,0,1,0-9.71,0v6.22A3.24,3.24,0,0,0,30.2,51.32Z\"/><line class=\"cls-2\" x1=\"19.02\" y1=\"15.93\" x2=\"14.6\" y2=\"11.51\"/><line class=\"cls-2\" x1=\"31.82\" y1=\"10.63\" x2=\"31.82\" y2=\"4.37\"/><line class=\"cls-2\" x1=\"44.61\" y1=\"15.93\" x2=\"49.04\" y2=\"11.51\"/><line class=\"cls-2\" x1=\"49.92\" y1=\"28.73\" x2=\"56.17\" y2=\"28.73\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Kimberley projects",
+     "href": "/your-community/getting-future-ready/#kimberley",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"HP_local_office\" data-name=\"HP local office\"><path class=\"cls-2\" d=\"M19.18,28.14c-3.55-8.87,2.44-18.93,12-19.51l.87,0c.29,0,.58,0,.87,0C42.44,9.16,48.47,19.19,45,28.08L32.15,55.61Z\"/><circle class=\"cls-2\" cx=\"31.94\" cy=\"23.39\" r=\"7.28\" transform=\"translate(-1.73 44.21) rotate(-67.94)\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Working towards net zero",
+     "href": "/your-community/working-towards-net-zero/",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"Cleaner_greener\" data-name=\"Cleaner &amp; greener\"><path class=\"cls-2\" d=\"M42.76,33.51c-2.86,1-5.23,4.69-6.73,7.58-.5,1.21.88,1.37.88,1.37,2.7-.12,7.73-.87,11.09-4.56a15.72,15.72,0,0,0,3.45-11.79,10.58,10.58,0,0,0-2.12-5.63c-1.53-1.54-1.54.11-1.54.11a13.89,13.89,0,0,1-3.7,3.86c-7.37,4.71-8,10.69-8,10.69\"/><path class=\"cls-2\" d=\"M30.42,36.81,29.34,34.9A41.42,41.42,0,0,0,23.12,27\"/><path class=\"cls-2\" d=\"M53.43,49.53a28,28,0,1,0-44.11-1.6C14,54.41,21,58.72,27.66,59.18l.5,0A5.17,5.17,0,0,0,32,57.64,9,9,0,0,0,34,50.88c0-.21-.09-1-.09-1-.05-.8-.14-1.89-.32-3.17l-.15-.94a31.23,31.23,0,0,0-2.81-8.45l-.25-.51h-.58a20.38,20.38,0,0,1-12-4.47c-2.88-2.35-4.61-6.46-4.61-11,0-3.76,1.28-7,3.42-8.8h.1c.14,0,.16,0,.17,0,1,1.79,3.29,2.86,5.1,3.72.59.27,1,.49,1.44.7,8.27,4.59,8.58,14,8.59,14.36\"/><path class=\"cls-2\" d=\"M41.15,54.3l4-2.86-1.68-2.32a.14.14,0,0,1,0-.13.17.17,0,0,1,.07-.12A7.63,7.63,0,0,1,48,47.39a6.32,6.32,0,0,1,5.39,2.51,6.83,6.83,0,0,1,.84,5.89,7.69,7.69,0,0,1-2.72,3.88\"/><polyline class=\"cls-2\" points=\"45.62 60.48 49.57 57.61 45.11 51.44\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Pilbara projects",
+     "href": "/your-community/getting-future-ready/#pilbara",
+     "icon": "<svg class=\"\" alt=\"\"  xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><defs><style>.cls-1,.cls-2{fill:none;}.cls-2{stroke:#001834;stroke-linejoin:round;stroke-width:1.75px;}</style></defs><g id=\"FRAME\"><rect class=\"cls-1\" width=\"64\" height=\"63.89\"/></g><g id=\"ARTWORK\"><g id=\"HP_local_office\" data-name=\"HP local office\"><path class=\"cls-2\" d=\"M19.18,28.14c-3.55-8.87,2.44-18.93,12-19.51l.87,0c.29,0,.58,0,.87,0C42.44,9.16,48.47,19.19,45,28.08L32.15,55.61Z\"/><circle class=\"cls-2\" cx=\"31.94\" cy=\"23.39\" r=\"7.28\" transform=\"translate(-1.73 44.21) rotate(-67.94)\"/></g></g></svg>",
+     "childLinks": []
+    },
+    {
+     "title": "Energy Hub",
+     "href": "/your-community/energyhub/",
+     "icon": "<svg class=\"\" alt=\"\"  width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M14.1612 29.9009H8M27.2408 30.3697H32.0306M32.0306 30.3697V50.7645M32.0306 30.3697H36.821M32.0306 30.3697L32.0313 51.8143M27.1588 55.4734H36.8407M29.6055 59H34.3953M19.3912 17.344L15.0312 13.0021M32.0003 12.1358V6M44.6195 17.344L48.9692 13.0021M49.8388 29.9009H56M30.4953 52.0793H33.5145C35.326 52.0793 36.7896 50.6218 36.7896 48.8177V42.7839C42.5926 40.6435 46.5636 34.7524 45.6834 28.0458C44.8749 21.8795 39.7985 16.9362 33.5861 16.2432C25.2552 15.3259 18.2036 21.7878 18.2036 29.9008C18.2036 35.8124 21.9597 40.8372 27.2202 42.7737V48.8075C27.2202 50.6218 28.6838 52.0793 30.4953 52.0793Z\" stroke=\"#00344F\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n",
+     "childLinks": []
+    }
+   ],
+   "popularPages": [
+    {
+     "title": "Distributed Energy Resources",
+     "href": "/your-community/getting-future-ready/integrating-distributed-energy-resources/"
+    }
+   ],
+   "featuredPages": [
+    {
+     "title": "Energy Hub",
+     "href": "/your-community/energyhub/",
+     "summary": "<p>Learn the basics about how energy works, ways to be more energy efficient and the future energy systems we're trialling to energise regional WA.</p>",
+     "image": {
+      "Alt": null,
+      "Src": "/cdn-cgi/image/w=402,q=100,g=auto,fit=crop,h=210,f=auto/globalassets/media/images/photography/always-on/energy-101/1200x770_outages.png"
+     }
+    }
+   ]
+  }
+ ],
+ "siteLogo": "/globalassets/media/logos-and-brand-assets/horizon-logo.svg",
+ "logoLink": "/",
+ "displayType": "OldNavigation",
+ "hideSearchButton": false,
+ "coBrandedLogo": "",
+ "coBrandedLink": "",
+ "megaMenuLabel1": "",
+ "megaMenuIcon1": "",
+ "megaMenuUrl1": "",
+ "megaMenuLabel2": "",
+ "megaMenuIcon2": "",
+ "megaMenuUrl2": "",
+ "megaMenuButtonLabel": "",
+ "megaMenuButtonIcon": "",
+ "megaMenuButtonUrl": "",
+ "menuBackgroundColor": "",
+ "menuButtonColor": ""
+}
