@@ -27,8 +27,10 @@ npm run preview    # serve the built site locally
 
 | Path | What it is |
 |---|---|
-| `src/components/Header/` | The header component, its styles and its props types |
-| `src/styles/tokens.css` | Every colour, spacing, timing and easing value in one place |
+| `src/components/AudienceHeader/` | The audience-led header design (from Figma) |
+| `src/components/Header/` | Plain placeholder header for IAs that have no design yet |
+| `src/styles/tokens.css` | Every colour, spacing, type, timing and easing value in one place |
+| `src/assets/` | Fonts (Beausite Classic), logo, icons and the sample photo |
 | `src/fixtures/ia/` | The three IA trees as typed data (generated, see below) |
 | `docs/ia/` | The source IA spreadsheets (CSV) |
 | `scripts/build-ia.mjs` | Converts the spreadsheets into the fixtures |
@@ -40,6 +42,9 @@ The prototype can show three IA trees: the current production IA (control) and
 two variants (audience-led and problem-led). Use the dropdown at the top of the
 page, or link straight to one with `?ia=control`, `?ia=audience` or
 `?ia=problem-led`.
+
+Each IA gets its own header design. The audience-led IA uses the
+`AudienceHeader`; the others use a plain placeholder until their designs arrive.
 
 The source of truth is the CSVs in `docs/ia/`. Each column is one level of the
 hierarchy (column A is level 1, column B is level 2, and so on) and each row

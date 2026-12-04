@@ -1,49 +1,115 @@
 # Header behaviour spec
 
-Status: skeleton. Filled in as the Figma designs and the final IA are agreed.
+Status: draft. The audience-led header is built from one Figma frame, so
+anything not visible in that frame is an **assumption**, marked as such below
+and to be confirmed by design.
 
-## 1. Props contract
+There is one header design per IA. Only the audience-led IA has a design so far;
+the other IAs use a plain placeholder header until their designs arrive.
 
-See `src/components/Header/types.ts`. Which fields are editor-controlled in the
-CMS and which are fixed in code is still to be decided.
+Design source: Figma file "Website | Project Phoenix", frame `nav.update`
+(desktop, 1420px wide).
 
-## 2. States
+## 1. Audience-led header
 
-To document, with a Figma frame reference for each:
+### Structure
 
-- Default (all panels closed)
-- Panel open (per top-level item)
-- Hover and keyboard focus on triggers and links
-- Mobile: menu closed, drawer open, nested level open
+1. **Primary bar** (min height 142px): logo on the left; on the right a utility
+   row above the main menu row.
+2. **Utility row** (72px): audience switcher on the left (For home, For
+   business, For contractors & installers); Log in button, Support and Search
+   on the right.
+3. **Main menu row**: the selected audience's menu items, followed by the shared
+   items (see the data contract).
+4. **Panel**: opens under the bar, full width. Two columns of links on the left
+   and a featured card (402px wide) on the right.
 
-## 3. Interactions
+### Data contract
 
-| Trigger | Result | Timing and easing |
-|---|---|---|
-| Click a top-level item | Opens its panel; closes any other open panel | tokens: `--duration-base`, `--ease-standard` |
-| Click the open item again | Closes the panel | as above |
-| Press `Esc` with a panel open | Closes it and returns focus to its trigger | immediate |
-| Click or tap outside the header | Closes the open panel | as above |
+See `src/components/AudienceHeader/types.ts`. How the IA maps onto the design:
 
-## 4. Keyboard and accessibility
+| IA level | Shown as |
+|---|---|
+| Level 1 (audience items: For home, For business, For contractors & installers) | Audience switcher pills |
+| Level 2 under the selected audience | Main menu items |
+| Level 1 items that are not audiences (Our community, Outages & safety) | Shared menu items, appended for every audience; their level 2 children fill the panel |
+| Children of a menu item | The panel links (title, plus an optional description) |
 
-- Triggers are `<button>` elements with `aria-expanded` and `aria-controls`.
+- A menu item with no children is a plain link with no chevron (assumption).
+- Panel links are only the next level down. Deeper levels (the audience-led IA
+  goes five levels deep) are **not shown** in the panel.
+- Links fill two columns, top to bottom then across, balanced by count.
+- The featured card is one global card in the prototype. Whether it varies per
+  menu item or is editor-chosen is to be decided.
+- Panel descriptions are optional and currently not in the IA data.
+
+### Design tokens
+
+All values live in `src/styles/tokens.css` and use the Figma variable names:
+`core/blue #0E3782`, `core/navy #001E3C`, `core/orange #C54630`,
+`sky/light 50 #DFEDFF`, `neutral/black 20 #CCCCCC`; spacing 4/8/12/16/20/24;
+Beausite Classic at 14, 16 and 18px; shadow `0 4px 20px rgba(0,52,79,0.08)`.
+
+### Interactions
+
+| Trigger | Result |
+|---|---|
+| Click a menu item that has children | Opens its panel; closes any other open panel |
+| Click the open item again | Closes the panel |
+| Press `Esc` with a panel open | Closes it and returns focus to its trigger |
+| Click or tap outside the header | Closes the open panel |
+| Move keyboard focus outside the header | Closes the open panel |
+| Click an audience | Switches the main menu to that audience and closes the panel (prototype only; in production each audience links to its section and the current one is marked) |
+
+Timing (assumption): the panel fades and slides 4px over 200ms with the
+standard easing curve; the chevron rotates 180° over the same time.
+Under `prefers-reduced-motion` all durations are 0.
+
+### Assumptions to confirm with design
+
+- Click to open, rather than hover.
+- Open state: the item gets a 2px underline and the chevron flips.
+- Hover: underline on links, pills and menu items.
+- Focus: 2px blue outline.
+- Selected audience: the pill style shown in the frame (light blue, semibold).
+- Menu items without children have no chevron.
+
+### Open design questions
+
+- **Menu width.** The frame shows 5 menu items. With the audience-led IA, "For
+  home" has 6 items plus 2 shared ones. The prototype wraps the row onto a
+  second line so nothing overflows or is hidden. Decide: fewer items, a "more"
+  pattern, smaller spacing, or a two-line menu by design.
+- **Depth.** What happens to levels below the panel's links?
+- **Mobile and tablet.** Not designed yet, so the prototype is desktop only.
+- **Search, Support, Log in.** Behaviour beyond being links is not specified.
+
+## 2. Accessibility
+
+- Menu triggers are `<button>` elements with `aria-expanded` and `aria-controls`.
 - Closed panels are `inert`, so they cannot be tabbed into or read out.
+- Each panel sits directly after its trigger in the page, so Tab moves from a
+  trigger straight into its open panel.
+- The audience switcher marks the current audience with `aria-current`.
+- Decorative icons and the featured photo have empty `alt` text.
 - Visible focus ring on every interactive element.
-- Motion respects `prefers-reduced-motion`.
 - Target: WCAG 2.2 AA. Automated checks cover part of this; a manual audit is
   still needed.
 
-## 5. Breakpoints
+## 3. Fonts
 
-To be agreed with the design.
+Beausite Classic (Light, Regular, Medium, Semibold, Bold) is loaded from
+`src/assets/fonts/`. The client holds the licence. Only Regular and Semibold are
+used by the design so far.
 
-## 6. Acceptance checks
+## 4. Acceptance checks
 
 To be written alongside each state, as plain pass/fail statements QA can tick
 through, and as automated tests where practical.
 
-## 7. Assumptions for the CMS team to confirm
+## 5. Assumptions for the CMS team to confirm
 
-To be listed as the IA settles (nesting depth, per-section promo content, extra
-fields).
+- Which level 1 items are audiences, and which are shared across audiences.
+- Nesting depth, and where deeper levels appear.
+- Whether the featured card is per menu item or global.
+- Whether panel descriptions will exist.
