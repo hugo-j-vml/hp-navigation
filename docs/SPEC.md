@@ -1,11 +1,13 @@
 # Header behaviour spec
 
-Status: draft. The audience-led header is built from one Figma frame, so
-anything not visible in that frame is an **assumption**, marked as such below
-and to be confirmed by design.
+Status: draft. Each header is built from Figma frames or design grabs, so
+anything not visible in them is an **assumption**, marked as such below and
+to be confirmed by design. See `docs/STATUS.md` for what is built and
+`docs/DECISIONS.md` for why.
 
-There is one header design per IA. Only the audience-led IA has a design so far;
-the other IAs use a plain placeholder header until their designs arrive.
+There is one header design per IA. The audience-led IA (sections 1 and 1b) and
+the control (section 1c) have designs. The problem-led IA uses a plain
+placeholder header until its design arrives.
 
 Design source: Figma file "Website | Project Phoenix", frame `nav.update`
 (desktop, 1420px wide).

@@ -37,6 +37,12 @@ npm run preview    # serve the built site locally
 | `scripts/build-ia.mjs` | Converts the spreadsheets into the fixtures |
 | `docs/SPEC.md` | Behaviour spec: states, interactions, keyboard, breakpoints |
 
+## Documentation
+
+- `docs/SPEC.md`: how each header looks and behaves, with assumptions
+- `docs/DECISIONS.md`: why it is built this way
+- `docs/STATUS.md`: what is built, what is next, open questions, and how to rebuild generated content
+
 ## Information architecture (IA) variants
 
 The prototype can show three IA trees: the current production IA (control) and
