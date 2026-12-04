@@ -70,7 +70,7 @@ Under `prefers-reduced-motion` all durations are 0.
 ### Assumptions to confirm with design
 
 - Click to open, rather than hover.
-- Open state: the item gets a 2px underline and the chevron flips.
+- Open state: the chevron flips. There is no underline or other marker on the item.
 - Hover: text turns brand dark red (`--color-core-dark-red`, #790B03, sampled
   from the hero band, so confirm the exact value). Nothing is underlined.
   The filled Log in button changes its fill to dark red instead, because red

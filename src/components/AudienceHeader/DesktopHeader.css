@@ -219,10 +219,6 @@
   transition: transform var(--duration-base) var(--ease-standard);
 }
 
-.desktop-header__menu-trigger[aria-expanded='true'] {
-  box-shadow: inset 0 -2px 0 var(--color-core-navy);
-}
-
 .desktop-header__menu-trigger[aria-expanded='true'] img {
   transform: rotate(180deg);
 }
