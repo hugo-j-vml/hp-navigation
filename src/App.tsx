@@ -1,9 +1,13 @@
 import { useState } from 'react'
 import type { MouseEvent } from 'react'
 import { AudienceHeader } from './components/AudienceHeader/AudienceHeader'
+import { DESKTOP_QUERY } from './components/AudienceHeader/breakpoints'
+import { ControlHeader } from './components/ControlHeader/ControlHeader'
 import { Header } from './components/Header/Header'
+import { useMediaQuery } from './hooks/useMediaQuery'
 import { baseProps } from './fixtures/base'
 import { audienceHeaderProps } from './fixtures/audienceHeader'
+import { controlHeaderProps } from './fixtures/controlHeader'
 import { iaVariants } from './fixtures/ia'
 
 const DEFAULT_VARIANT = 'control'
@@ -17,6 +21,7 @@ function initialVariant(): string {
 export default function App() {
   const [variant, setVariant] = useState(initialVariant)
   const [lastLink, setLastLink] = useState<string | null>(null)
+  const isDesktop = useMediaQuery(DESKTOP_QUERY)
 
   function choose(next: string) {
     setVariant(next)
@@ -55,10 +60,13 @@ export default function App() {
         </span>
       </div>
 
-      {/* The design follows the IA: the audience-led IA has its own design. */}
+      {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
       <div onClickCapture={showLinkTarget}>
         {variant === 'audience' ? (
           <AudienceHeader {...audienceHeaderProps} />
+        ) : variant === 'control' && isDesktop ? (
+          // Only the desktop design of the control is available so far.
+          <ControlHeader {...controlHeaderProps} />
         ) : (
           <Header {...baseProps} sections={iaVariants[variant].sections} />
         )}
@@ -69,7 +77,9 @@ export default function App() {
         <p>
           {variant === 'audience'
             ? 'Audience-led IA, shown with the audience-led header design.'
-            : 'This IA does not have a header design yet, so it uses a plain placeholder.'}
+            : variant === 'control' && isDesktop
+              ? 'Control: the current production header, rebuilt for reference.'
+              : 'This IA does not have a header design for this screen size yet, so it uses a plain placeholder.'}
         </p>
       </main>
     </>

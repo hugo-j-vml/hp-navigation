@@ -143,6 +143,60 @@ While open, page scrolling is locked. The menu fades in over 200ms
 - Levels deeper than one under a menu item are not designed.
 - The featured card shown on desktop has no compact equivalent.
 
+## 1c. Control header (current production navigation)
+
+Rebuilt from design grabs of the live site (For home, For business and
+Contractors & installers panels open) and the site's own header data. Desktop
+only, from 1024px. Below that the prototype shows the plain placeholder until
+tablet and mobile grabs are supplied. Measurements come from the grabs, so
+they are close rather than exact.
+
+**Structure.**
+
+- Header: logo (150 x 56) at left. At right, utility links (Contact us, Login,
+  Search; icon and text) over a menu row with a 1px line above it. Menu items
+  are right aligned with 32px between them, 16px semibold. The header is
+  about 134px tall with a 1px bottom border.
+- Panel (opens under the header, full width, white): a content area and a
+  featured column in a 1420px container.
+  1. Heading: section name in 24px semibold with an orange arrow, linking to
+     the section.
+  2. Links: two columns, each a 32px icon and a 16px semibold label, 48px
+     rows. The order is left, right, left, right.
+  3. "Popular pages": 24px semibold heading, then equal-width grey buttons
+     with 24px between them. A section with none hides the whole group.
+  4. Featured column (486px wide, light grey, sized by its own content): a
+     402 x 210 image, linked title and summary.
+- The open menu item turns orange.
+- The page behind an open panel is dimmed (30% black) and blurred.
+
+**Interactions** (assumed; the grabs show only the open state).
+
+| Action | Result |
+| --- | --- |
+| Click a menu item | Opens its panel. Any other open panel closes |
+| Click the open item again | Closes it |
+| Esc | Closes the panel and returns focus to its menu item |
+| Click the dimmed page | Closes the panel |
+| Move keyboard focus outside the header | Closes the panel |
+
+The panel fades and slides 4px over 200ms. Closed panels are `inert`.
+
+**Data.** `src/fixtures/controlHeader.ts` holds the production content:
+6 sections, their links (with the production SVG icons), popular pages and
+featured pages. Child links that production holds under some links are not
+shown in any grab, so they are not included.
+
+**Assumptions and gaps.**
+
+- Production may open panels on hover; confirm with a live check.
+- Featured photos exist only for the first three sections (cropped from the
+  grabs, so low resolution). The other three show a grey block in the image
+  slot. Production images are 402 x 210 crops.
+- Featured summaries are plain text. Production wraps them in HTML.
+- Text and headings are navy as agreed, where production uses blue.
+- Tablet and mobile production designs are not built.
+
 ## 2. Accessibility
 
 - Menu triggers are `<button>` elements with `aria-expanded` and `aria-controls`.

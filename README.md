@@ -43,7 +43,7 @@ two variants (audience-led and problem-led). Use the dropdown at the top of the
 page, or link straight to one with `?ia=control`, `?ia=audience` or
 `?ia=problem-led`.
 
-Each IA gets its own header design. The audience-led IA uses the
+Each IA gets its own header design. The control IA uses `ControlHeader`, a rebuild of the current production header (desktop only so far). The audience-led IA uses the
 `AudienceHeader` (desktop, tablet and mobile layouts, chosen by screen width); the others use a plain placeholder until their designs arrive.
 
 The source of truth is the CSVs in `docs/ia/`. Each column is one level of the
