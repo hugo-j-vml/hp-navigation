@@ -27,6 +27,7 @@ npm run preview    # serve the built site locally
 
 | Path | What it is |
 |---|---|
+| `public/reference/home/` | Static snapshot of the live homepage, shown under the headers for context |
 | `src/components/AudienceHeader/` | The audience-led header design (from Figma) |
 | `src/components/Header/` | Plain placeholder header for IAs that have no design yet |
 | `src/styles/tokens.css` | Every colour, spacing, type, timing and easing value in one place |

@@ -4,6 +4,7 @@ import { AudienceHeader } from './components/AudienceHeader/AudienceHeader'
 import { DESKTOP_QUERY } from './components/AudienceHeader/breakpoints'
 import { ControlHeader } from './components/ControlHeader/ControlHeader'
 import { Header } from './components/Header/Header'
+import { ReferencePage } from './components/ReferencePage/ReferencePage'
 import { useMediaQuery } from './hooks/useMediaQuery'
 import { baseProps } from './fixtures/base'
 import { audienceHeaderProps } from './fixtures/audienceHeader'
@@ -22,6 +23,7 @@ export default function App() {
   const [variant, setVariant] = useState(initialVariant)
   const [lastLink, setLastLink] = useState<string | null>(null)
   const isDesktop = useMediaQuery(DESKTOP_QUERY)
+  const [showPage, setShowPage] = useState(true)
 
   function choose(next: string) {
     setVariant(next)
@@ -55,6 +57,14 @@ export default function App() {
             ))}
           </select>
         </label>
+        <label>
+          <input
+            type="checkbox"
+            checked={showPage}
+            onChange={(e) => setShowPage(e.target.checked)}
+          />{' '}
+          Show page content
+        </label>
         <span className="demo-bar__link" aria-live="polite">
           {lastLink ? `Link clicked: ${lastLink}` : 'Links show their destination here'}
         </span>
@@ -72,6 +82,9 @@ export default function App() {
         )}
       </div>
 
+      {showPage ? (
+        <ReferencePage />
+      ) : (
       <main className="demo-page">
         <h1>Navigation prototype</h1>
         <p>
@@ -82,6 +95,7 @@ export default function App() {
               : 'This IA does not have a header design for this screen size yet, so it uses a plain placeholder.'}
         </p>
       </main>
+      )}
     </>
   )
 }
