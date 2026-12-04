@@ -1,0 +1,43 @@
+/*
+ * Beausite Classic (licensed to the client). Files live in src/assets/fonts and
+ * are resolved relative to this file, so they work under any deploy base path.
+ */
+@font-face {
+  font-family: 'Beausite Classic';
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url('../assets/fonts/BeausiteClassic-Light.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Beausite Classic';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('../assets/fonts/BeausiteClassic-Regular.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Beausite Classic';
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url('../assets/fonts/BeausiteClassic-Medium.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Beausite Classic';
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url('../assets/fonts/BeausiteClassic-Semibold.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Beausite Classic';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url('../assets/fonts/BeausiteClassic-Bold.woff') format('woff');
+}
