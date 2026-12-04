@@ -81,8 +81,67 @@ Under `prefers-reduced-motion` all durations are 0.
   second line so nothing overflows or is hidden. Decide: fewer items, a "more"
   pattern, smaller spacing, or a two-line menu by design.
 - **Depth.** What happens to levels below the panel's links?
-- **Mobile and tablet.** Not designed yet, so the prototype is desktop only.
+- **Mobile and tablet.** Designed (see section 1b). Open questions are listed there.
 - **Search, Support, Log in.** Behaviour beyond being links is not specified.
+
+### 1b. Tablet and mobile ("compact" layout)
+
+Source frames: tablet "nav | menu | medium" (768px) and mobile "nav | menu |
+small" (390px), plus the mobile drill-in frame.
+
+**Which layout shows.** Desktop from 1024px, tablet 768 to 1023px, mobile under
+768px (breakpoints are an assumption; see `breakpoints.ts`). The selected
+audience is kept when the window is resized across layouts.
+
+**Structure.**
+
+- Bar (64px, shadow, bottom border): logo, then Support, Search and Menu
+  buttons separated by 1px left borders. On tablet the buttons show text labels
+  and Log in sits in the bar. On mobile they are icon only (with `aria-label`s)
+  and Log in is a full-width button at the foot of the menu.
+- Menu (opens under the bar, fills the rest of the screen, scrolls if needed):
+  1. Audience switcher. Tablet: three equal columns. Mobile: content width.
+     The selected audience has a light blue pill and semibold text.
+  2. Menu items, 48px rows. Items with children show a chevron and drill in.
+     Items without children are plain links with no chevron.
+  3. Log in (mobile only), then "Select your region: *name*" link.
+- Drilled view: a Back row, the item's children as rows, then an orange
+  "Explore *item*" row linking to the item's own page. Only one level of
+  children is shown, as designed.
+
+**Interactions.**
+
+| Action | Result |
+| --- | --- |
+| Menu button | Opens or closes the menu. Icon swaps between menu and close; `aria-expanded` updates |
+| Item with chevron | Drills into that item. Focus moves to Back |
+| Back | Returns to the list. Focus returns to the item |
+| Audience | Switches the item list and resets any drill-in (prototype only) |
+| Esc | Closes the menu and returns focus to the Menu button |
+| Focus moves outside the header | Closes the menu |
+
+While open, page scrolling is locked. The menu fades in over 200ms
+(`--duration-base`); zero under `prefers-reduced-motion`. A closed menu is
+`inert`.
+
+**Assumptions to confirm with design** (the frames show only the open state):
+
+- Breakpoints 768 and 1024.
+- The closed-state Menu icon is a placeholder hamburger; none is designed.
+- Open and close behaviour: fade, fixed overlay, scroll lock, no focus trap.
+- Tablet drill-in is the same as mobile (only mobile is designed).
+- "Explore X" text is derived from the item title.
+- These frames use navy for text, icons and logo; desktop uses blue. Each
+  layout follows its own frame.
+
+**Open design questions.**
+
+- Region selector appears on tablet and mobile but not on the desktop frame.
+  Is it missing on desktop, or compact only?
+- Log in is in the bar on tablet but in the menu on mobile. Confirm intended.
+- The frames show 4 items; the audience-led IA has 8. The menu scrolls.
+- Levels deeper than one under a menu item are not designed.
+- The featured card shown on desktop has no compact equivalent.
 
 ## 2. Accessibility
 

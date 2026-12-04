@@ -44,7 +44,7 @@ page, or link straight to one with `?ia=control`, `?ia=audience` or
 `?ia=problem-led`.
 
 Each IA gets its own header design. The audience-led IA uses the
-`AudienceHeader`; the others use a plain placeholder until their designs arrive.
+`AudienceHeader` (desktop, tablet and mobile layouts, chosen by screen width); the others use a plain placeholder until their designs arrive.
 
 The source of truth is the CSVs in `docs/ia/`. Each column is one level of the
 hierarchy (column A is level 1, column B is level 2, and so on) and each row
