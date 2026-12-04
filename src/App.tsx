@@ -22,7 +22,6 @@ function initialVariant(): string {
 export default function App() {
   const [variant, setVariant] = useState(initialVariant)
   const isDesktop = useMediaQuery(DESKTOP_QUERY)
-  const [showPage, setShowPage] = useState(true)
 
   function choose(next: string) {
     setVariant(next)
@@ -53,14 +52,6 @@ export default function App() {
             ))}
           </select>
         </label>
-        <label>
-          <input
-            type="checkbox"
-            checked={showPage}
-            onChange={(e) => setShowPage(e.target.checked)}
-          />{' '}
-          Show page content
-        </label>
       </div>
 
       {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
@@ -75,20 +66,7 @@ export default function App() {
         )}
       </div>
 
-      {showPage ? (
-        <ReferencePage />
-      ) : (
-      <main className="demo-page">
-        <h1>Navigation prototype</h1>
-        <p>
-          {variant === 'audience'
-            ? 'Audience-led IA, shown with the audience-led header design.'
-            : variant === 'control' && isDesktop
-              ? 'Control: the current production header, rebuilt for reference.'
-              : 'This IA does not have a header design for this screen size yet, so it uses a plain placeholder.'}
-        </p>
-      </main>
-      )}
+      <ReferencePage />
     </>
   )
 }

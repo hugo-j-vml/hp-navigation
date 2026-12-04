@@ -11,7 +11,7 @@ with `?ia=control`, `?ia=audience` or `?ia=problem-led`).
 | Control (production) | Rebuilt from grabs | Placeholder | Placeholder |
 | Problem-led | Placeholder | Placeholder | Placeholder |
 
-Also built: the demo bar (variant picker, "Show page content" switch), the
+Also built: the demo bar (variant picker), the
 static homepage snapshot under the headers, and the GitHub Pages workflow.
 
 ## Next

@@ -208,8 +208,7 @@ shown in any grab, so they are not included.
 ## 1d. Page content under the header (demo only)
 
 The prototype shows a static snapshot of the current homepage under the
-header, so menus can be judged over real content. It is switched on and off
-with "Show page content" in the demo bar. It is not part of the design:
+header, so menus can be judged over real content. It is always shown. It is not part of the design:
 header styles do not depend on it, and it is shown in an iframe so the site's
 own CSS cannot leak into the header components. See
 `public/reference/home/README.md` for how it was captured and changed.
