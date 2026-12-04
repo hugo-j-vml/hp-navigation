@@ -72,8 +72,8 @@ page=f'''<!doctype html>
 <style>
 /* Static snapshot: nothing in here is interactive. */
 html {{ pointer-events: none; }}
-/* Quick links on narrow screens: rows with a chevron, as on the live site. */
-@media (max-width: 47.99em) {{
+/* Quick links below desktop (live site keeps rows at 768): */
+@media (max-width: 63.99em) {{
   .hero-banner-utility-bar {{ padding: 0; }}
   .hero-banner-utility-bar > .o-container {{ padding: 0; }}
   .hero-banner-utility-bar .u-flex.u-flex-space-between {{ flex-direction: column; }}
@@ -104,7 +104,10 @@ html {{ pointer-events: none; }}
 }}
 /* Hero carousel: below desktop the controls sit inside the navy block, so give it room. */
 @media (max-width: 63.99em) {{
-  .hero-banner.--carousel .hero-banner__contents {{ padding-bottom: 88px; }}
+  /* The quick-links band overlaps the hero by this much (as on the live site). */
+  .hero-banner.--carousel {{ --band-overlap: clamp(1.25rem, 7.564vw - .452rem, 8.625rem); }}
+  .hero-banner.--carousel .hero-banner__contents {{ padding-bottom: calc(var(--band-overlap) + 72px); }}
+  .hero-banner.--carousel .swiper-controls {{ bottom: calc(var(--band-overlap) + 28px); }}
 }}
 .site-footer {{ background-color: #001e3c; }}
 </style>
