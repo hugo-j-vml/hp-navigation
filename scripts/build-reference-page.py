@@ -102,6 +102,10 @@ html {{ pointer-events: none; }}
 @media (min-width: 48em) {{
   .swiper-slide:not(:only-child) {{ width: 360px; margin-right: 24px; }}
 }}
+/* Hero carousel: below desktop the controls sit inside the navy block, so give it room. */
+@media (max-width: 63.99em) {{
+  .hero-banner.--carousel .hero-banner__contents {{ padding-bottom: 88px; }}
+}}
 .site-footer {{ background-color: #001e3c; }}
 </style>
 </head>
