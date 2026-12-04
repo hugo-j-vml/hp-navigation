@@ -17,6 +17,7 @@ export const audienceHeaderProps: AudienceHeaderProps = {
   login: { title: 'Log in', href: '/login' },
   support: { title: 'Support', href: '/support' },
   search: { title: 'Search', href: '/search' },
+  region: { prompt: 'Select your region: ', value: 'Esperance', href: '/region' },
   // Placeholder card copied from the Figma frame.
   featured: {
     image: { src: featuredPhoto, alt: '' },

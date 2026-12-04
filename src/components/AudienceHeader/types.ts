@@ -19,13 +19,22 @@ export interface FeaturedCard {
   cta: { label: string; href: string }
 }
 
+/** The "Select your region: Esperance" line (tablet and mobile menus). */
+export interface Region {
+  /** Fixed text before the value, for example "Select your region: ". */
+  prompt: string
+  /** The visitor's current region. */
+  value: string
+  href: string
+}
+
 export interface AudienceHeaderProps {
   logo: Logo
 
   /**
-   * The audience switcher (top row). Each audience's `children` are the main
-   * menu items shown while that audience is selected, and each menu item's
-   * `children` fill its panel.
+   * The audience switcher. Each audience's `children` are the main menu items
+   * shown while that audience is selected, and each menu item's `children`
+   * fill its panel (desktop) or its drill-in list (tablet and mobile).
    */
   audiences: NavNode[]
 
@@ -45,6 +54,16 @@ export interface AudienceHeaderProps {
   support: UtilityLink
   search: UtilityLink
 
-  /** Promo card shown beside every panel. Omit to hide it. */
+  /** Desktop only: promo card shown beside every panel. Omit to hide it. */
   featured?: FeaturedCard
+
+  /** Tablet and mobile only: the region line at the foot of the menu. */
+  region?: Region
+}
+
+/** What each layout (desktop, compact) receives from the AudienceHeader wrapper. */
+export interface LayoutProps extends Omit<AudienceHeaderProps, 'defaultAudienceHref'> {
+  /** The currently selected audience. */
+  audience: NavNode | undefined
+  onAudienceChange: (href: string) => void
 }

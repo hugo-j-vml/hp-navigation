@@ -3,7 +3,7 @@
  * (1420px wide). Colours, type and spacing use the tokens in tokens.css.
  */
 
-.audience-header {
+.desktop-header {
   position: relative;
   z-index: 10;
   background: var(--color-neutral-white);
@@ -13,25 +13,25 @@
 }
 
 /* Reset list and link defaults used throughout the component. */
-:where(.audience-header) ul {
+:where(.desktop-header) ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-:where(.audience-header) a {
+:where(.desktop-header) a {
   color: inherit;
   text-decoration: none;
 }
 
-.audience-header :is(a, button):focus-visible {
+.desktop-header :is(a, button):focus-visible {
   outline: 2px solid var(--color-focus);
   outline-offset: 2px;
 }
 
 /* ---- Primary bar ---------------------------------------------------- */
 
-.audience-header__bar {
+.desktop-header__bar {
   display: flex;
   align-items: center;
   gap: var(--space-5);
@@ -41,7 +41,7 @@
   padding: 0 var(--space-5);
 }
 
-.audience-header__logo {
+.desktop-header__logo {
   display: flex;
   flex: none;
   align-items: center;
@@ -49,11 +49,11 @@
   padding: var(--space-4) 0;
 }
 
-.audience-header__logo img {
+.desktop-header__logo img {
   display: block;
 }
 
-.audience-header__main {
+.desktop-header__main {
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -64,7 +64,7 @@
 
 /* ---- Utility row: audiences + login, support, search ---------------- */
 
-.audience-header__utility {
+.desktop-header__utility {
   display: flex;
   align-items: center;
   gap: var(--space-4);
@@ -73,13 +73,13 @@
   border-bottom: 1px solid var(--color-neutral-black-20);
 }
 
-.audience-header__audiences {
+.desktop-header__audiences {
   display: flex;
   align-items: center;
   gap: var(--space-4);
 }
 
-.audience-header__audience {
+.desktop-header__audience {
   display: block;
   padding: 6px var(--space-2);
   border-radius: var(--radius-sm);
@@ -91,25 +91,25 @@
   white-space: nowrap;
 }
 
-.audience-header__audience[aria-current='true'] {
+.desktop-header__audience[aria-current='true'] {
   padding: var(--space-3) var(--space-2);
   border-radius: var(--radius-md);
   background: var(--color-sky-light-50);
   font-weight: var(--font-weight-semibold);
 }
 
-.audience-header__audience:hover {
+.desktop-header__audience:hover {
   text-decoration: underline;
 }
 
-.audience-header__actions {
+.desktop-header__actions {
   display: flex;
   align-items: center;
   height: 100%;
   margin-left: auto;
 }
 
-.audience-header__login {
+.desktop-header__login {
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -124,16 +124,16 @@
   white-space: nowrap;
 }
 
-.audience-header__login img {
+.desktop-header__login img {
   display: block;
   flex: none;
 }
 
-.audience-header__login:hover {
+.desktop-header__login:hover {
   text-decoration: underline;
 }
 
-.audience-header__action {
+.desktop-header__action {
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -147,16 +147,16 @@
   white-space: nowrap;
 }
 
-.audience-header__action--divided {
+.desktop-header__action--divided {
   border-left: 1px solid var(--color-neutral-black-20);
 }
 
-.audience-header__action:hover {
+.desktop-header__action:hover {
   text-decoration: underline;
 }
 
 /* Icons sit in a 32px box; the glyphs are offset inside it as designed. */
-.audience-header__icon {
+.desktop-header__icon {
   position: relative;
   flex: none;
   width: 32px;
@@ -164,18 +164,18 @@
   overflow: hidden;
 }
 
-.audience-header__icon img {
+.desktop-header__icon img {
   position: absolute;
   display: block;
   max-width: none;
 }
 
-.audience-header__icon-support {
+.desktop-header__icon-support {
   top: 3px;
   left: 3px;
 }
 
-.audience-header__icon-search {
+.desktop-header__icon-search {
   top: 3.36px;
   left: 3px;
 }
@@ -186,7 +186,7 @@
  * The design shows five items. When an audience has more than fit on one line
  * the row wraps onto a second line rather than overflowing or hiding items.
  */
-.audience-header__menu-list {
+.desktop-header__menu-list {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -194,8 +194,8 @@
   padding: 0 var(--space-1);
 }
 
-.audience-header__menu-trigger,
-.audience-header__menu-link {
+.desktop-header__menu-trigger,
+.desktop-header__menu-link {
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -213,22 +213,22 @@
   cursor: pointer;
 }
 
-.audience-header__menu-trigger img {
+.desktop-header__menu-trigger img {
   display: block;
   flex: none;
   transition: transform var(--duration-base) var(--ease-standard);
 }
 
-.audience-header__menu-trigger[aria-expanded='true'] {
+.desktop-header__menu-trigger[aria-expanded='true'] {
   box-shadow: inset 0 -2px 0 var(--color-core-blue);
 }
 
-.audience-header__menu-trigger[aria-expanded='true'] img {
+.desktop-header__menu-trigger[aria-expanded='true'] img {
   transform: rotate(180deg);
 }
 
-.audience-header__menu-trigger:hover span,
-.audience-header__menu-link:hover {
+.desktop-header__menu-trigger:hover span,
+.desktop-header__menu-link:hover {
   text-decoration: underline;
 }
 
@@ -239,7 +239,7 @@
  * ancestor), so it spans the full width of the page under the bar.
  * Hidden by default; revealed with a short fade and slide.
  */
-.audience-header__panel {
+.desktop-header__panel {
   position: absolute;
   top: 100%;
   right: 0;
@@ -256,14 +256,14 @@
     visibility 0s linear var(--duration-base);
 }
 
-.audience-header__panel[data-open='true'] {
+.desktop-header__panel[data-open='true'] {
   opacity: 1;
   visibility: visible;
   transform: none;
   transition-delay: 0s;
 }
 
-.audience-header__panel-inner {
+.desktop-header__panel-inner {
   display: flex;
   align-items: stretch;
   max-width: var(--nav-container-max);
@@ -274,7 +274,7 @@
  * Links fill two columns, top to bottom then across. --rows is set from the
  * number of entries so the columns balance (4 entries gives 2 + 2).
  */
-.audience-header__links {
+.desktop-header__links {
   display: grid;
   flex: 1;
   grid-auto-flow: column;
@@ -285,33 +285,33 @@
   padding: var(--space-8);
 }
 
-.audience-header__link {
+.desktop-header__link {
   display: flex;
   flex-direction: column;
   color: var(--color-core-navy);
 }
 
-.audience-header__link-title {
+.desktop-header__link-title {
   font-size: var(--text-body-lg-size);
   font-weight: var(--font-weight-semibold);
   line-height: var(--text-body-lg-line);
   letter-spacing: var(--text-body-lg-tracking);
 }
 
-.audience-header__link-description {
+.desktop-header__link-description {
   font-size: var(--text-body-size);
   font-weight: var(--font-weight-regular);
   line-height: var(--text-body-line);
   letter-spacing: var(--text-body-tracking);
 }
 
-.audience-header__link:hover .audience-header__link-title {
+.desktop-header__link:hover .desktop-header__link-title {
   text-decoration: underline;
 }
 
 /* ---- Featured card -------------------------------------------------- */
 
-.audience-header__featured {
+.desktop-header__featured {
   display: flex;
   flex: none;
   flex-direction: column;
@@ -320,13 +320,13 @@
   border-left: 1px solid var(--color-neutral-black-20);
 }
 
-.audience-header__featured-image {
+.desktop-header__featured-image {
   height: 182px;
   overflow: hidden;
 }
 
 /* The designed photo is 206px tall, cropped to its top 182px. */
-.audience-header__featured-image img {
+.desktop-header__featured-image img {
   display: block;
   width: 100%;
   height: 206px;
@@ -334,7 +334,7 @@
   object-position: top;
 }
 
-.audience-header__featured-body {
+.desktop-header__featured-body {
   min-height: 238px;
   display: flex;
   flex-direction: column;
@@ -344,13 +344,13 @@
   color: var(--color-core-navy);
 }
 
-.audience-header__featured-text {
+.desktop-header__featured-text {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
 }
 
-.audience-header__featured-title {
+.desktop-header__featured-title {
   margin: 0;
   font-size: var(--text-body-lg-size);
   font-weight: var(--font-weight-semibold);
@@ -358,7 +358,7 @@
   letter-spacing: var(--text-body-lg-tracking);
 }
 
-.audience-header__featured-summary {
+.desktop-header__featured-summary {
   margin: 0;
   font-size: var(--text-body-size);
   font-weight: var(--font-weight-regular);
@@ -366,7 +366,7 @@
   letter-spacing: var(--text-body-tracking);
 }
 
-.audience-header__featured-cta {
+.desktop-header__featured-cta {
   padding: var(--space-3) var(--space-5);
   border-radius: var(--radius-sm);
   background: var(--color-core-orange);
@@ -378,6 +378,6 @@
   white-space: nowrap;
 }
 
-.audience-header__featured-cta:hover {
+.desktop-header__featured-cta:hover {
   text-decoration: underline;
 }

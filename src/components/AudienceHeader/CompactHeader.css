@@ -1,0 +1,309 @@
+/*
+ * Compact layout (tablet and mobile). Measurements come from the Figma frames
+ * "nav | menu | medium" (768px) and "nav | menu | small" (390px).
+ * Colours, type and spacing use the tokens in tokens.css.
+ *
+ * Note: these frames use core/navy for text, icons and the logo where the
+ * desktop frame uses core/blue. Each layout follows its own frame.
+ */
+
+:where(.compact-header) ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.compact-header) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.compact-header {
+  position: relative;
+  z-index: 10;
+  background: var(--color-neutral-white);
+  font-family: var(--font-family);
+  color: var(--color-core-navy);
+}
+
+.compact-header :is(a, button):focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+}
+
+/* ---- Bar ------------------------------------------------------------- */
+
+.compact-header__bar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  height: 64px;
+  padding-left: var(--space-4);
+  border-bottom: 1px solid var(--color-neutral-black-20);
+  background: var(--color-neutral-white);
+  box-shadow: var(--shadow-nav);
+}
+
+.compact-header[data-layout='tablet'] .compact-header__bar {
+  gap: var(--space-4);
+  padding-left: var(--space-5);
+}
+
+.compact-header__logo {
+  display: block;
+  flex: none;
+  margin-right: auto;
+}
+
+.compact-header__logo img {
+  display: block;
+}
+
+.compact-header__actions {
+  display: flex;
+  align-items: stretch;
+  align-self: stretch;
+}
+
+.compact-header__action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0 var(--space-4);
+  border: 0;
+  border-left: 1px solid var(--color-neutral-black-20);
+  background: none;
+  color: var(--color-core-navy);
+  font: inherit;
+  font-size: var(--text-body-size);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--text-body-line-tight);
+  letter-spacing: var(--text-body-tracking);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* Icons sit in a 32px box; the glyphs are placed inside it as designed. */
+.compact-header__icon {
+  position: relative;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  overflow: hidden;
+}
+
+.compact-header__icon img {
+  position: absolute;
+  display: block;
+  max-width: none;
+}
+
+.compact-header__icon-support {
+  top: 3px;
+  left: 3px;
+}
+
+.compact-header__icon-search {
+  top: 3.36px;
+  left: 3px;
+}
+
+.compact-header__icon-centred {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Orange arrow: placed as in the frame (just right of centre of its box). */
+.compact-header__icon-arrow {
+  top: 8.375px;
+  left: 5.125px;
+}
+
+/* ---- Log in button --------------------------------------------------- */
+
+.compact-header__login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--color-core-blue);
+  color: var(--color-neutral-white);
+  font-size: var(--text-body-size);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--text-body-tracking);
+  white-space: nowrap;
+}
+
+.compact-header__login img {
+  display: block;
+  flex: none;
+}
+
+/* Tablet: sits in the bar. */
+.compact-header__login--bar {
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-2);
+  line-height: var(--text-body-line-tight);
+}
+
+/* Mobile: full-width block at the foot of the menu. */
+.compact-header__login--block {
+  width: 100%;
+  padding: var(--space-3) var(--space-4) var(--space-3) var(--space-3);
+  line-height: var(--text-body-line);
+}
+
+.compact-header__login:hover span {
+  text-decoration: underline;
+}
+
+/* ---- Menu ------------------------------------------------------------ */
+
+/*
+ * Fixed under the bar and filling the rest of the screen. The bar's height is
+ * measured in code and written to `top` while the menu is open.
+ */
+.compact-header__menu {
+  position: fixed;
+  top: 64px;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background: var(--color-neutral-white);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--duration-base) var(--ease-standard),
+    visibility 0s linear var(--duration-base);
+}
+
+.compact-header__menu[data-open='true'] {
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+/* Audience switcher. Tablet: three equal columns. Mobile: content width. */
+.compact-header__audiences {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-neutral-black-20);
+}
+
+.compact-header[data-layout='tablet'] .compact-header__audiences li {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.compact-header__audience {
+  display: block;
+  padding: 6px var(--space-1);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-caption-size);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--text-caption-line);
+  letter-spacing: var(--text-caption-tracking);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.compact-header[data-layout='tablet'] .compact-header__audience {
+  line-height: var(--text-caption-line-tight);
+}
+
+.compact-header__audience[aria-current='true'] {
+  padding: 6px var(--space-2);
+  background: var(--color-sky-light-50);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Grows to fill the screen, pushing log in and region to the bottom. */
+.compact-header__items {
+  flex: 1 0 auto;
+}
+
+/* One 48px row: 16px above, then a 32px line holding the label and icon. */
+.compact-header__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  width: 100%;
+  height: 48px;
+  padding: var(--space-4) var(--space-4) 0;
+  border: 0;
+  background: none;
+  color: var(--color-core-navy);
+  font: inherit;
+  font-size: var(--text-body-size);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--text-body-line);
+  letter-spacing: var(--text-body-tracking);
+  text-align: left;
+  cursor: pointer;
+}
+
+.compact-header__row img {
+  display: block;
+  flex: none;
+}
+
+.compact-header__row--back {
+  justify-content: flex-start;
+}
+
+.compact-header__row--explore {
+  justify-content: flex-start;
+  gap: var(--space-3);
+  color: var(--color-core-orange);
+}
+
+.compact-header__row:hover span:first-child {
+  text-decoration: underline;
+}
+
+.compact-header__login-row {
+  padding: var(--space-4);
+}
+
+/* Region line. Tablet: left aligned. Mobile: centred. */
+.compact-header__region {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  font-size: var(--text-body-size);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--text-body-line-tight);
+  letter-spacing: var(--text-body-tracking);
+}
+
+.compact-header[data-layout='mobile'] .compact-header__region {
+  justify-content: center;
+  line-height: var(--text-body-line);
+}
+
+.compact-header__region img {
+  display: block;
+  flex: none;
+}
+
+.compact-header__region p {
+  margin: 0;
+}
+
+.compact-header__region a {
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  text-underline-position: from-font;
+}
