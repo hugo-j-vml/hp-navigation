@@ -1,32 +1,62 @@
 /*
  * Design tokens.
  *
- * Every colour, spacing value, duration and easing curve used by the prototype
- * lives here, so a developer can lift this file (or just the values) into any
- * stack. These are placeholders until the Figma variables are defined.
+ * Every colour, spacing value, type style, duration and easing curve used by
+ * the prototype lives here, so a developer can lift this file (or just the
+ * values) into any stack. Names mirror the Figma variables where they exist
+ * (for example core/blue becomes --color-core-blue).
  */
 :root {
-  /* Colour */
-  --color-text: #1a1a1a;
+  /* Colour: palette (Figma variables) */
+  --color-core-blue: #0e3782;
+  --color-core-navy: #001e3c;
+  --color-core-orange: #c54630;
+  --color-sky-light-50: #dfedff;
+  --color-neutral-white: #ffffff;
+  --color-neutral-black-20: #cccccc;
+
+  /* Colour: roles */
+  --color-text: var(--color-core-navy);
   --color-text-muted: #5c5c5c;
-  --color-surface: #ffffff;
+  --color-link: var(--color-core-blue);
+  --color-surface: var(--color-neutral-white);
   --color-surface-alt: #f4f6f8;
-  --color-border: #d9dee3;
-  --color-accent: #00344f;
+  --color-border: var(--color-neutral-black-20);
+  --color-accent: var(--color-core-blue);
   --color-focus: #1a73e8;
 
-  /* Spacing */
+  /* Spacing (Figma: 4, 8, 12, 16, 20, 24) */
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
   --space-4: 1rem;
+  --space-5: 1.25rem;
   --space-6: 1.5rem;
   --space-8: 2rem;
 
-  /* Type */
-  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-size-base: 1rem;
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  /* Type: family and weights */
+  --font-family: 'Beausite Classic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-weight-regular: 400;
   --font-weight-semibold: 600;
+
+  /* Type: styles (Figma: website/large/...). Size, line height, tracking. */
+  --font-size-base: 1rem;
+  --text-caption-size: 0.875rem; /* 14 */
+  --text-caption-line: 1.25rem; /* 20 */
+  --text-caption-tracking: 0.0003em;
+  --text-body-size: 1rem; /* 16 */
+  --text-body-line: 1.375rem; /* 22 */
+  --text-body-tracking: 0.0002em;
+  --text-body-lg-size: 1.125rem; /* 18 */
+  --text-body-lg-line: 1.5rem; /* 24 */
+  --text-body-lg-tracking: 0.0001em;
+
+  /* Elevation (Figma: box-shadow) */
+  --shadow-nav: 0 4px 20px rgba(0, 52, 79, 0.08);
 
   /* Motion */
   --duration-fast: 120ms;
@@ -36,6 +66,7 @@
   /* Layout */
   --header-height: 4.5rem;
   --container-max: 80rem;
+  --nav-container-max: 1420px;
 }
 
 /* Honour the user's OS-level "reduce motion" setting everywhere. */

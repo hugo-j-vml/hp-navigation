@@ -1,24 +1,10 @@
 /**
- * DRAFT props contract for the Header component.
- *
- * This is the shape the CMS would need to supply. It is a starting point and
- * will change once the Figma designs are settled. See docs/SPEC.md.
+ * DRAFT props contract for the simple placeholder Header (used for the IA
+ * variants that do not have a design yet). See docs/SPEC.md.
  */
+import type { NavNode, UtilityLink } from '../../types/navigation'
 
-/**
- * One item in the navigation tree. The tree can nest to any depth: level 1
- * items are the top-level nav buttons, and their children fill the panel.
- */
-export interface NavNode {
-  title: string
-  href: string
-  children?: NavNode[]
-}
-
-export interface UtilityLink {
-  title: string
-  href: string
-}
+export type { NavNode, UtilityLink }
 
 export interface HeaderProps {
   siteName: string
