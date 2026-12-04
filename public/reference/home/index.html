@@ -8,6 +8,36 @@
 <style>
 /* Static snapshot: nothing in here is interactive. */
 html { pointer-events: none; }
+/* Quick links on narrow screens: rows with a chevron, as on the live site. */
+@media (max-width: 47.99em) {
+  .hero-banner-utility-bar { padding: 0; }
+  .hero-banner-utility-bar > .o-container { padding: 0; }
+  .hero-banner-utility-bar .u-flex.u-flex-space-between { flex-direction: column; }
+  .hero-banner-utility-bar__control {
+    flex-direction: row; justify-content: flex-start; align-items: center; gap: 16px;
+    padding: 20px 16px; border-bottom: 1px solid rgba(255,255,255,.6); text-align: left;
+  }
+  .hero-banner-utility-bar__control .icon { width: 28px; height: 28px; flex: none; }
+  .hero-banner-utility-bar__control .icon svg { width: 28px; height: 28px; }
+  .hero-banner-utility-bar__control span:last-child { flex: 1; margin: 0; text-align: left; }
+  .hero-banner-utility-bar__control::before { display: none; }
+  .hero-banner-utility-bar__control::after {
+    position: static; transform: none; flex: none; width: 12px; height: 12px;
+    border: 0; border-right: 2px solid #fff; border-bottom: 2px solid #fff;
+    transform: rotate(45deg); content: "";
+  }
+}
+/* Card photos: the live site serves a 140px-wide crop to narrow screens. */
+.card__image img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 47.99em) {
+  .card-grid-links__items .card__image { flex: none; width: clamp(80px, 26vw, 140px); min-width: 0; aspect-ratio: auto; }
+}
+/* Regional carousel: cards at a fixed width, scrolling sideways. */
+.swiper-wrapper { display: flex; }
+.swiper-slide { flex: none; width: 100%; }
+@media (min-width: 48em) {
+  .swiper-slide:not(:only-child) { width: 360px; margin-right: 24px; }
+}
 .site-footer { background-color: #001e3c; }
 </style>
 </head>
@@ -20,77 +50,11 @@ html { pointer-events: none; }
 <div class="themed-block has-theme theme-core-light tint -core-dark no-padding" data-js-inject="hero-banner">
 <div class="hero-banner --carousel height-large u-relative utility-active" data-js-inject="swiper">
 <div class="swiper js-swiper-header-banner swiper-fade swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden">
-<div class="swiper-wrapper" style="transition-duration: 0ms; transition-delay: 0ms;">
-<div class="swiper-slide" style="width: 1920px; opacity: 1; transform: translate3d(0px, 0px, 0px); transition-duration: 0ms;">
-<div class="hero-banner --card u-relative">
-<div class="hero-banner__image">
-<img class="u-absolute u-height-100 u-full-width" src="assets/new-myaccount-banner.png"/>
-</div>
-<div class="hero-banner__contents tint -core-dark">
-<div class="o-container">
-<div class="hero-banner__card">
-<h2>Tap into the benefits of the new MyAccount</h2>
-<p>If you're still using the old MyAccount or app, now's the time to make the switch - we’ll be retiring the old version very soon.</p>
-<div class="hero-banner__ctas u-flex u-flex-wrap u-spacer-gap-xs">
-<a class="btn -primary-btn theme-core-light" href="https://login.horizonpower.com.au/register-for-myaccount/">
-                                                                    Register now
-                                                                </a>
-<a class="btn -secondary theme-core-light" href="https://login.horizonpower.com.au/log-in/">
-                                                                    Log in
-                                                                </a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="swiper-slide" style="width: 1920px; opacity: 1; transform: translate3d(-1920px, 0px, 0px); transition-duration: 0ms;">
-<div class="hero-banner --card u-relative">
-<div class="hero-banner__image">
-<img class="u-absolute u-height-100 u-full-width" src="assets/concession-home-banner.jpg"/>
-</div>
-<div class="hero-banner__contents tint -core-dark">
-<div class="o-container">
-<div class="hero-banner__card">
-<h2>Concessions &amp; rebates. <span class="NormalTextRun SCXW79222430 BCX8">It all adds up.</span></h2>
-<div class="hero-banner__desc wysiwyg-block u-text-navy">
-<div class="wysiwyg-block">
-<p>If you have a valid concession card, you may be eligible for one or more rebates that we offer on behalf of the State Government.</p>
-</div>
-</div>
-<div class="hero-banner__ctas u-flex u-flex-wrap u-spacer-gap-xs">
-<a class="btn -primary-btn theme-core-light" href="https://www.horizonpower.com.au/for-home/managing-your-account/concessions-and-rebates/">
-                                                                    Find out more
-                                                                </a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="swiper-slide swiper-slide-prev" style="width: 1920px; opacity: 1; transform: translate3d(-3840px, 0px, 0px); transition-duration: 0ms;">
-<div class="hero-banner --card u-relative">
-<div class="hero-banner__image">
-<img class="u-absolute u-height-100 u-full-width" src="assets/hp-seasons-greetings-sml2.jpg"/>
-</div>
-<div class="hero-banner__contents tint -core-dark">
-<div class="o-container">
-<div class="hero-banner__card">
-<h2>Season's greetings from Horizon Power</h2>
-<div class="hero-banner__desc wysiwyg-block u-text-navy">
-<p>Our office opening hours have been updated for the holiday period. </p>
-</div>
-<div class="hero-banner__ctas u-flex u-flex-wrap u-spacer-gap-xs">
-<a class="btn -primary-btn theme-core-light" href="https://www.horizonpower.com.au/utilities/contact-us/#visit-us">
-                                                                    Find out more
-                                                                </a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active" style="width: 1920px; opacity: 1; transform: translate3d(-5760px, 0px, 0px); transition-duration: 0ms;">
+<div class="swiper-wrapper">
+
+
+
+<div class="swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active">
 <div class="hero-banner --card u-relative">
 <div class="hero-banner__image">
 <img class="u-absolute u-height-100 u-full-width" src="assets/hrz0054---stay-10m-2025-esperance-1920x900px_andrew-riches.jpg"/>
@@ -332,7 +296,7 @@ html { pointer-events: none; }
 </div>
 <div aria-label="Empowering regional WA" aria-roledescription="carousel" class="swiper image-carousel__slides js-image-carousel swiper-initialized swiper-horizontal swiper-backface-hidden" role="region">
 <div class="swiper-wrapper">
-<div class="swiper-slide swiper-slide-active" style="width: 415.714px; margin-right: 20px;">
+<div class="swiper-slide swiper-slide-active">
 <div class="image-carousel__card themed-block theme-core-light tint -core-dark tint-vertical">
 <a class="image-carousel__card-link" href="https://www.horizonpower.com.au/your-community/getting-future-ready/#goldfields">
 <span class="u-sr-only">Goldfields Esperance</span>
@@ -351,7 +315,7 @@ html { pointer-events: none; }
 </div>
 </div>
 </div>
-<div class="swiper-slide swiper-slide-next" style="width: 415.714px; margin-right: 20px;">
+<div class="swiper-slide swiper-slide-next">
 <div class="image-carousel__card themed-block tint -core-dark tint-vertical">
 <a class="image-carousel__card-link" href="https://www.horizonpower.com.au/your-community/getting-future-ready/#gascoyne">
 <span class="u-sr-only">Gascoyne Mid West</span>
@@ -370,7 +334,7 @@ html { pointer-events: none; }
 </div>
 </div>
 </div>
-<div class="swiper-slide" style="width: 415.714px; margin-right: 20px;">
+<div class="swiper-slide">
 <div class="image-carousel__card themed-block tint -core-dark tint-vertical">
 <a class="image-carousel__card-link" href="https://www.horizonpower.com.au/your-community/getting-future-ready/#kimberley">
 <span class="u-sr-only">Kimberley</span>
@@ -389,7 +353,7 @@ html { pointer-events: none; }
 </div>
 </div>
 </div>
-<div class="swiper-slide" style="width: 415.714px; margin-right: 20px;">
+<div class="swiper-slide">
 <div class="image-carousel__card themed-block tint -core-dark tint-vertical">
 <a class="image-carousel__card-link" href="https://www.horizonpower.com.au/your-community/getting-future-ready/#pilbara">
 <span class="u-sr-only">Pilbara</span>
@@ -408,7 +372,7 @@ html { pointer-events: none; }
 </div>
 </div>
 </div>
-<div class="swiper-slide" style="width: 415.714px; margin-right: 20px;">
+<div class="swiper-slide">
 <div class="image-carousel__card themed-block tint -core-dark tint-vertical">
 <a class="image-carousel__card-link" href="https://remotecommunities.horizonpower.com.au/">
 <span class="u-sr-only">Remote Communities</span>
