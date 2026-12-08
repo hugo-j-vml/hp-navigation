@@ -11,7 +11,7 @@ import './PasswordGate.css'
  *   printf %s 'new password' | sha256sum
  * and paste the result below.
  */
-const PASSWORD_SHA256 = '3e1843551fc7ea9a1789c712fd97afbe4cfc0f8eecac7b77ce16ecf0f075f82e'
+const PASSWORD_SHA256 = '8ac0cdff1cf6ee3edd86c515fcb79b6fffe5e06c18aa45800927b13ae312f613'
 const STORAGE_KEY = 'hp-nav-unlocked'
 
 async function sha256(text: string) {
