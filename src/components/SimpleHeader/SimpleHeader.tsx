@@ -141,7 +141,7 @@ export function SimpleHeader({ logo, sections, menuLabel, login, search, outages
                 <img src={iconMenu} alt="" width={21} height={12} />
               )}
             </span>
-            <span className="simple-header__label">{menuLabel}</span>
+            <span className="simple-header__label simple-header__label--menu">{menuLabel}</span>
           </button>
           <a className="simple-header__action" href={login.href}>
             <span className="simple-header__icon">
@@ -159,7 +159,9 @@ export function SimpleHeader({ logo, sections, menuLabel, login, search, outages
             <span className="simple-header__icon">
               <img src={iconOutage} alt="" width={32} height={32} />
             </span>
-            <span className="simple-header__label">{outages.title}</span>
+            {/* Full text on desktop, short text on tablet, icon only on mobile (see the CSS). */}
+            <span className="simple-header__label simple-header__label--full">{outages.title}</span>
+            <span className="simple-header__label simple-header__label--short">{outages.shortTitle}</span>
           </a>
         </div>
       </div>

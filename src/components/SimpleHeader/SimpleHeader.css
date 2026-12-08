@@ -269,9 +269,23 @@
 
 /* ---- Tablet and mobile ----------------------------------------------- */
 
+/* The short fault line label only shows on tablet. */
+.simple-header__label--short {
+  display: none;
+}
+
 @media (max-width: 1023px) {
-  .simple-header__action--small .simple-header__label {
+  .simple-header__label--full {
     display: none;
+  }
+
+  .simple-header__label--short {
+    display: inline;
+  }
+
+  .simple-header__action--small {
+    font-size: var(--text-body-size);
+    line-height: 22px;
   }
 }
 
@@ -282,14 +296,11 @@
   }
 
   .simple-header__logo img {
-    width: 120px;
+    width: 104px;
   }
 
-  .simple-header__action {
-    padding: 0 var(--space-2);
-  }
-
-  /* Icon only; the text stays available to screen readers. */
+  /* Icon only; the text stays available to screen readers. The Menu label is
+     the exception and comes back below. */
   .simple-header__label {
     position: absolute;
     width: 1px;
@@ -297,6 +308,23 @@
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+
+  .simple-header__action {
+    padding: 0 var(--space-1);
+  }
+
+  .simple-header__action:first-child {
+    padding: 0 var(--space-2);
+  }
+
+  /* Menu sits next to its icon whenever the bar has room (about 360px and up). */
+  .simple-header__label--menu {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
   }
 
   .simple-header__columns {
@@ -310,5 +338,20 @@
   .simple-header__column[data-level='root']:last-child {
     padding: var(--space-3) var(--space-2) var(--space-5);
     border-right: 0;
+  }
+}
+
+/* Too narrow for the Menu label: icon only. */
+@media (max-width: 359px) {
+  .simple-header__label--menu {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .simple-header__action:first-child {
+    padding: 0 var(--space-1);
   }
 }

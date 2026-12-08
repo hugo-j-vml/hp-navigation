@@ -250,8 +250,11 @@ one column at a time:
 Columns visible: 4 from 1024px, 2 from 768px, 1 below that. When the chosen path
 is deeper than the visible columns, the earlier ones are hidden and a Back
 button appears, so mobile works as a drill-in list without a separate design.
-On narrow screens the bar shows icons only (labels stay for screen readers) and
-the fault line text is hidden below 1024px.
+In the bar: from 1024px all four items show their text. On tablet (768 to
+1023px) the fault line shortens to "Outages" (the `outages.shortTitle` prop).
+Below 768px, Log in, Search and the fault line are icon only (their text stays
+for screen readers), and Menu keeps its label next to the hamburger down to
+360px wide; below that it is icon only too. The bar never overflows or wraps.
 
 Keyboard: Enter or Space on Menu toggles. Up and Down move within a column,
 Right opens the item's children and moves into them, Left returns to the

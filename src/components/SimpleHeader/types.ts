@@ -15,6 +15,6 @@ export interface SimpleHeaderProps {
   menuLabel: string
   login: UtilityLink
   search: UtilityLink
-  /** Emergency fault line, always visible in the bar. */
-  outages: UtilityLink
+  /** Emergency fault line, always visible in the bar. `shortTitle` is used on tablet. */
+  outages: UtilityLink & { shortTitle: string }
 }

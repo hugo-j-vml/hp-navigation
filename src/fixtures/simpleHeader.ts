@@ -7,5 +7,5 @@ export const simpleHeaderBase: Omit<SimpleHeaderProps, 'sections'> = {
   menuLabel: 'Menu',
   login: { title: 'Log in', href: '/login' },
   search: { title: 'Search', href: '/search' },
-  outages: { title: 'Faults & outages: 13 23 51', href: '/faults-outages' },
+  outages: { title: 'Faults & outages: 13 23 51', shortTitle: 'Outages', href: '/faults-outages' },
 }
