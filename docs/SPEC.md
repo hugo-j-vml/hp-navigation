@@ -266,6 +266,47 @@ Open design questions for this variant: whether the root column should show the 
 or problem items with a different weight, a featured card in the empty space on
 the right, and how the fault line should look on mobile.
 
+## 1f. Tiles header (tile grid menu)
+
+Source: Figma "Option 1 · Card grid" on the Exploration page of the Navigation
+QA file, built on the simple header's bar. Component: `TilesHeader`
+(`src/components/TilesHeader/types.ts`). It reuses the simple header's bar,
+panel and scrim styles, so the bar is identical (section 1e).
+
+Menu: opens under the bar on click of Menu, content no wider than 1200px. Only
+two levels are shown:
+
+- A switcher chooses which level 1 item's children to show. Choosing is by
+  click or arrow keys, never hover. The chosen item has a pale blue fill and
+  semibold text.
+- The tiles are the chosen item's children (level 2), in a grid: 3 columns on
+  desktop, 2 on tablet, 1 on mobile. Each tile is a link with an icon, a title
+  (18px semibold) and a one-line summary (14px, two lines at most). Hover is
+  only a cue: grey fill and a dark red title.
+- Level 3 and deeper are not in the menu; they live on each level 2 page.
+- Tile summary: the item's `description` from the CMS, otherwise the first two
+  titles beneath it ("Pay my bill, Understand my bill and 5 more"). Items with
+  no children and no description show no summary. Icons are chosen by keyword
+  in the prototype; production would take them from the CMS.
+
+Switcher by IA (the `tabStyle` prop):
+
+- Audience-led: `pills`. The three audiences (Home, Business, Contractors &
+  installers) are a row of pills. The other level 1 items (Our community,
+  Outages & safety) sit under the tiles as "Also for everyone" links.
+- Problem-led: `rail`. Seven topics are too many for a row without wrapping, so
+  they are a vertical list on the left (280px) and the tiles are two columns on
+  the right. Below 1024px the rail becomes a row that scrolls sideways.
+
+Keyboard: the switcher is a tab list (Left, Right, Up and Down move between
+tabs); Tab moves on to the tiles. Esc closes and returns focus to Menu, and
+moving focus out of the header closes it. The closed panel is `inert`.
+
+Open design questions: whether the chosen audience or topic needs its own
+heading link to its page (the switcher is a button, so the parent page is not
+reachable from the menu), whether the descriptions should be written copy, and
+whether tiles should show a second level on hover or press.
+
 ## 2. Accessibility
 
 - Menu triggers are `<button>` elements with `aria-expanded` and `aria-controls`.

@@ -135,3 +135,14 @@ on touch screens, so every interaction works by click or tap (and keyboard).
 Hover is only a visual cue: text turns brand dark red. Panels in the audience-led,
 control and placeholder headers already worked this way; the simple header's
 hover-to-reveal columns were removed.
+
+## 23. "Tiles" design type
+
+The second new design, from the Figma mock "Option 1 · Card grid": the simple
+bar with a mega menu showing two levels only, as a grid of tiles. The aim is
+less clutter by showing fewer levels, not by restyling the same amount of
+links. It runs with both IAs (`?ia=audience-tiles`, `?ia=problem-led-tiles`).
+The audience-led IA uses pills for its three audiences. The problem-led IA has
+seven topics, which cannot fit a row of pills without wrapping (the thing this
+redesign avoids), so it uses a left rail instead. Tile summaries come from the
+CMS description, or fall back to the first titles beneath the item.

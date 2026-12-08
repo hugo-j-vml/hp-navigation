@@ -1,7 +1,7 @@
 # Status and next steps
 
 Live preview: https://hugo-j-vml.github.io/hp-navigation/ (pick a variant
-with `?ia=control`, `?ia=audience`, `?ia=problem-led`, `?ia=audience-simple` or `?ia=problem-led-simple`).
+with `?ia=control`, `?ia=audience`, `?ia=problem-led`, `?ia=audience-simple` or `?ia=problem-led-simple`, `?ia=audience-tiles` or `?ia=problem-led-tiles`).
 
 ## Built
 
@@ -12,6 +12,8 @@ with `?ia=control`, `?ia=audience`, `?ia=problem-led`, `?ia=audience-simple` or 
 | Problem-led | Placeholder | Placeholder | Placeholder |
 | Simple design, audience-led IA | Built (first pass) | Built (first pass) | Built (first pass) |
 | Simple design, problem-led IA | Built (first pass) | Built (first pass) | Built (first pass) |
+| Tiles design, audience-led IA | Built (first pass) | Built (first pass) | Built (first pass) |
+| Tiles design, problem-led IA | Built (first pass) | Built (first pass) | Built (first pass) |
 
 Also built: the demo bar (variant picker), the
 static homepage snapshot under the headers, and the GitHub Pages workflow.

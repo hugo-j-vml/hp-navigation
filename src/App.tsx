@@ -4,12 +4,14 @@ import { AudienceHeader } from './components/AudienceHeader/AudienceHeader'
 import { DESKTOP_QUERY } from './components/AudienceHeader/breakpoints'
 import { ControlHeader } from './components/ControlHeader/ControlHeader'
 import { Header } from './components/Header/Header'
+import { TilesHeader } from './components/TilesHeader/TilesHeader'
 import { SimpleHeader } from './components/SimpleHeader/SimpleHeader'
 import { ReferencePage } from './components/ReferencePage/ReferencePage'
 import { useMediaQuery } from './hooks/useMediaQuery'
 import { baseProps } from './fixtures/base'
 import { audienceHeaderProps } from './fixtures/audienceHeader'
 import { controlHeaderProps } from './fixtures/controlHeader'
+import { tilesAudienceProps, tilesProblemLedProps } from './fixtures/tilesHeader'
 import { simpleHeaderBase } from './fixtures/simpleHeader'
 import { iaVariants } from './fixtures/ia'
 
@@ -24,9 +26,16 @@ const simpleVariants: Record<string, { label: string; ia: string }> = {
   'problem-led-simple': { label: 'Variant: problem-led, simple design', ia: 'problem-led' },
 }
 
+/** Variants that use the "tiles" design (simple bar, tile grid menu). */
+const tilesVariants: Record<string, { label: string; props: typeof tilesAudienceProps }> = {
+  'audience-tiles': { label: 'Variant: audience-led, tiles design', props: tilesAudienceProps },
+  'problem-led-tiles': { label: 'Variant: problem-led, tiles design', props: tilesProblemLedProps },
+}
+
 const variantLabels: Record<string, string> = {
   ...Object.fromEntries(Object.entries(iaVariants).map(([key, v]) => [key, v.label])),
   ...Object.fromEntries(Object.entries(simpleVariants).map(([key, v]) => [key, v.label])),
+  ...Object.fromEntries(Object.entries(tilesVariants).map(([key, v]) => [key, v.label])),
 }
 
 /** Reads ?ia=audience etc. so a specific variant can be shared as a link. */
@@ -72,7 +81,9 @@ export default function App() {
 
       {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
       <div onClickCapture={showLinkTarget}>
-        {variant in simpleVariants ? (
+        {variant in tilesVariants ? (
+          <TilesHeader {...tilesVariants[variant].props} />
+        ) : variant in simpleVariants ? (
           <SimpleHeader
             {...simpleHeaderBase}
             sections={iaVariants[simpleVariants[variant].ia].sections}

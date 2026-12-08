@@ -1,0 +1,215 @@
+/*
+ * Tiles header: tile grid inside the simple header's bar, panel and scrim
+ * (see SimpleHeader.css, which this file builds on). Measurements come from
+ * the Figma mock "Option 1 · Card grid". Colours, type and spacing use the
+ * tokens in tokens.css.
+ */
+
+.tiles-header__inner {
+  box-sizing: border-box;
+  max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
+  margin: 0 auto;
+  padding: var(--space-8) var(--nav-gutter);
+}
+
+/* ---- Switcher --------------------------------------------------------- */
+
+.tiles-header__tabs {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+
+.tiles-header__tab {
+  flex: none;
+  padding: 10px var(--space-4);
+  border-radius: 8px;
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--color-core-navy);
+  white-space: nowrap;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.tiles-header__tab[aria-selected='true'] {
+  background: #e0ecff;
+  font-weight: var(--font-weight-semibold);
+}
+
+.tiles-header__tab:hover,
+.tiles-header__shared-link:hover {
+  color: var(--color-core-dark-red);
+}
+
+/* ---- Tiles ------------------------------------------------------------ */
+
+.tiles-header__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.tiles-header__tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  box-sizing: border-box;
+  height: 100%;
+  padding: var(--space-6);
+  border: 1px solid var(--color-neutral-black-20);
+  border-radius: 8px;
+  color: var(--color-core-navy);
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.tiles-header__tile svg {
+  flex: none;
+}
+
+.tiles-header__title {
+  font-size: var(--text-body-lg-size);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--text-body-lg-line);
+  letter-spacing: var(--text-body-lg-tracking);
+}
+
+.tiles-header__summary {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #4d6075;
+}
+
+/* Hover is a visual cue only (the tile is a plain link): grey fill, dark red title. */
+.tiles-header__tile:hover {
+  background: var(--color-surface-alt);
+}
+
+.tiles-header__tile:hover .tiles-header__title {
+  color: var(--color-core-dark-red);
+}
+
+/* ---- Shared links ----------------------------------------------------- */
+
+.tiles-header__shared {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8) calc(var(--space-8) + var(--space-2));
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-neutral-black-20);
+}
+
+.tiles-header__shared-label {
+  font-size: 0.875rem;
+  color: #4d6075;
+}
+
+.tiles-header__shared-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* ---- Rail switcher (many topics): list on the left, tiles on the right -- */
+
+.tiles-header__inner[data-tab-style='rail'] {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  column-gap: var(--space-8);
+}
+
+.tiles-header__inner[data-tab-style='rail'] .tiles-header__tabs {
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: 0;
+}
+
+.tiles-header__inner[data-tab-style='rail'] .tiles-header__tab {
+  width: 100%;
+  text-align: left;
+  font-size: var(--text-body-lg-size);
+  line-height: var(--text-body-lg-line);
+  font-weight: var(--font-weight-semibold);
+  white-space: normal;
+}
+
+.tiles-header__inner[data-tab-style='rail'] .tiles-header__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* ---- Tablet and mobile ------------------------------------------------ */
+
+@media (max-width: 1023px) {
+  .tiles-header__grid,
+  .tiles-header__inner[data-tab-style='rail'] .tiles-header__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* The rail becomes a row (no wrapping, so it scrolls sideways if needed). */
+  .tiles-header__inner[data-tab-style='rail'] {
+    display: block;
+  }
+
+  .tiles-header__inner[data-tab-style='rail'] .tiles-header__tabs {
+    flex-direction: row;
+    margin-bottom: var(--space-8);
+  }
+
+  .tiles-header__inner[data-tab-style='rail'] .tiles-header__tab {
+    width: auto;
+    font-size: var(--text-body-size);
+    line-height: var(--text-body-line);
+    font-weight: var(--font-weight-regular);
+    white-space: nowrap;
+  }
+
+  .tiles-header__inner[data-tab-style='rail'] .tiles-header__tab[aria-selected='true'] {
+    font-weight: var(--font-weight-semibold);
+  }
+
+  .tiles-header__tabs {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .simple-header__panel:has(.tiles-header__inner) {
+    max-height: calc(100vh - 88px);
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .tiles-header__inner {
+    padding: var(--space-4) var(--space-4) var(--space-6);
+  }
+
+  .tiles-header__tabs {
+    margin-bottom: var(--space-4);
+  }
+
+  .tiles-header__grid,
+  .tiles-header__inner[data-tab-style='rail'] .tiles-header__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  .tiles-header__tile {
+    padding: var(--space-4);
+    gap: var(--space-2);
+  }
+
+  .tiles-header__shared {
+    flex-wrap: wrap;
+    gap: var(--space-3) var(--space-6);
+    margin-top: var(--space-6);
+  }
+
+  .simple-header__panel:has(.tiles-header__inner) {
+    max-height: calc(100vh - 72px);
+  }
+}
