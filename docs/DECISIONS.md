@@ -126,5 +126,12 @@ Principles: no navigation should ever wrap (a bar that needs to wrap is the
 flaw this redesign set out to fix), and deeper levels are revealed as the
 visitor interacts rather than shown all at once. One column model covers all
 screen sizes: 4, 2 or 1 columns visible, with a Back button once the path is
-deeper than that. Hover reveals after 100ms, and click, tap and arrow keys do
-the same.
+deeper than that. Columns open on click, tap or arrow key only.
+
+## 22. Click for function, hover for flourish, in every variant
+
+Nothing is revealed or opened by hover. Hover is unreliable and does not exist
+on touch screens, so every interaction works by click or tap (and keyboard).
+Hover is only a visual cue: text turns brand dark red. Panels in the audience-led,
+control and placeholder headers already worked this way; the simple header's
+hover-to-reveal columns were removed.

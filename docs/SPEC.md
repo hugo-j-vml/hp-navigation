@@ -236,10 +236,10 @@ one column at a time:
 - Column 1 is level 1. The first item is already chosen when the menu opens
   (desktop and tablet), so the second column is never empty.
 - Choosing an item that has children shows them in the next column. This
-  works to any depth. By mouse, a short hover (100ms) is enough; by touch or
-  click, tap it; by keyboard, press Right arrow.
-- Items without children are plain links. Hovering one collapses the columns to
-  its right.
+  works to any depth. Click or tap it, or press Right arrow. Hover never
+  reveals a column, because hover is unreliable (and does not exist on touch
+  screens); it is only a visual cue (the text turns dark red).
+- Items without children are plain links.
 - Every column after the first starts with "View all {parent}", a link to the
   parent page, because choosing a parent only reveals its children.
 - The chosen item has a pale grey background. Chevrons mark items that open.
@@ -255,8 +255,7 @@ Right opens the item's children and moves into them, Left returns to the
 parent. Esc closes and returns focus to Menu. Moving focus out of the header
 closes it. The closed panel is `inert`.
 
-Open design questions for this variant: whether hover should reveal columns
-at all (click only is calmer), whether the root column should show the audience
+Open design questions for this variant: whether the root column should show the audience
 or problem items with a different weight, a featured card in the empty space on
 the right, and how the fault line should look on mobile.
 

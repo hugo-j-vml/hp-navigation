@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react'
-import type { KeyboardEvent, PointerEvent } from 'react'
+import type { KeyboardEvent } from 'react'
 import { useMediaQuery } from '../../hooks/useMediaQuery'
 import { DESKTOP_QUERY, TABLET_QUERY } from '../AudienceHeader/breakpoints'
 import type { NavNode } from '../../types/navigation'
@@ -12,13 +12,10 @@ import iconSearch from '../../assets/simple/icon-search.svg'
 import type { SimpleHeaderProps } from './types'
 import './SimpleHeader.css'
 
-/** Wait this long (ms) before a hover reveals the next column, so a diagonal mouse move does not flip columns. */
-const HOVER_INTENT_MS = 100
-
 /**
  * Simple header: a slim bar and a mega menu that reveals the IA one column at
- * a time. Level 1 is always shown; choosing an item with children (by hover,
- * click, or the right arrow key) opens its children in the next column, and so
+ * a time. Level 1 is always shown; choosing an item with children (by click,
+ * tap, or the right arrow key) opens its children in the next column, and so
  * on to any depth. Items without children are plain links.
  *
  * How many columns are visible depends on the screen: 4 on desktop, 2 on
@@ -38,7 +35,6 @@ export function SimpleHeader({ logo, sections, menuLabel, login, search, outages
   const [path, setPath] = useState<number[]>([])
   const rootRef = useRef<HTMLElement>(null)
   const menuButtonRef = useRef<HTMLButtonElement>(null)
-  const hoverTimer = useRef<number | undefined>(undefined)
   const pendingFocus = useRef<{ column: number; index: number } | null>(null)
   const panelId = useId()
 
@@ -61,23 +57,12 @@ export function SimpleHeader({ logo, sections, menuLabel, login, search, outages
   }
 
   function close() {
-    window.clearTimeout(hoverTimer.current)
     setOpen(false)
   }
 
   /** Make `index` the chosen item of `column`, dropping any deeper choices. */
   function choose(column: number, index: number) {
     setPath((current) => [...current.slice(0, column), index])
-  }
-
-  function onItemPointerEnter(event: PointerEvent, column: number, index: number, hasChildren: boolean) {
-    if (event.pointerType !== 'mouse') return
-    window.clearTimeout(hoverTimer.current)
-    hoverTimer.current = window.setTimeout(() => {
-      // Hovering a plain link collapses the columns to its right.
-      if (hasChildren) choose(column, index)
-      else setPath((current) => current.slice(0, column))
-    }, HOVER_INTENT_MS)
   }
 
   function onItemKeyDown(event: KeyboardEvent<HTMLElement>, column: number, index: number, hasChildren: boolean) {
@@ -216,7 +201,6 @@ export function SimpleHeader({ logo, sections, menuLabel, login, search, outages
                       'data-index': index,
                       className: 'simple-header__item',
                       'data-active': active,
-                      onPointerEnter: (e: PointerEvent) => onItemPointerEnter(e, column, index, hasChildren),
                       onKeyDown: (e: KeyboardEvent<HTMLElement>) => onItemKeyDown(e, column, index, hasChildren),
                     }
                     return (
