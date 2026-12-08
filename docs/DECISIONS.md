@@ -150,3 +150,5 @@ CMS description, or fall back to the first titles beneath the item.
 **24. Icons come only from the design system.** The tiles menu icons are exported from the design system `icons` component set (32px), not hand-drawn. The earlier hand-drawn set was removed. Icon-to-tile matching is a keyword placeholder pending CMS data.
 
 **25. Tiles menu has a fixed height.** The panel keeps one height when switching tabs so the page does not jump. Desktop uses a minimum height; tablet and mobile fill the screen below the bar.
+
+**26. Temporary password screen.** The prototype opens on a password screen (`PasswordGate`). It is a stopgap that keeps casual visitors out, not security: the check runs in the browser and the content is still in the page bundle. Only a SHA-256 hash of the password is stored. It will be removed when the prototype moves to private hosting with real access control. To change the password, replace the hash (instructions are in the component).
