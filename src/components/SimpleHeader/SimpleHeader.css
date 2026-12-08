@@ -188,19 +188,9 @@
 .simple-header__heading a {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
   box-sizing: border-box;
   height: var(--heading-height);
   padding: 0 var(--space-3);
-}
-
-.simple-header__heading img {
-  flex: none;
-  transition: transform var(--duration-fast) var(--ease-standard);
-}
-
-.simple-header__heading a:hover img {
-  transform: translateX(4px);
 }
 
 .simple-header__back {
