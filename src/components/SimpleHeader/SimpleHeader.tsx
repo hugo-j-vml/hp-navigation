@@ -3,6 +3,7 @@ import type { KeyboardEvent } from 'react'
 import { useMediaQuery } from '../../hooks/useMediaQuery'
 import { DESKTOP_QUERY, TABLET_QUERY } from '../AudienceHeader/breakpoints'
 import type { NavNode } from '../../types/navigation'
+import arrowRight from '../../assets/nav/arrow-right-orange.svg'
 import chevronRight from '../../assets/nav/chevron-right.svg'
 import iconClose from '../../assets/nav/icon-close.svg'
 import iconLogin from '../../assets/simple/icon-login.svg'
@@ -188,9 +189,14 @@ export function SimpleHeader({ logo, sections, menuLabel, login, search, outages
                   </button>
                 )}
                 {parent && (
-                  <a className="simple-header__overview" href={parent.href}>
-                    View all {parent.title}
-                  </a>
+                  // The parent's own page: choosing a parent only reveals its children,
+                  // so the heading is how a visitor reaches the parent page itself.
+                  <h2 className="simple-header__heading">
+                    <a href={parent.href}>
+                      <span>{parent.title}</span>
+                      <img src={arrowRight} alt="" width={22} height={14} />
+                    </a>
+                  </h2>
                 )}
                 <ul className="simple-header__list">
                   {items.map((item, index) => {

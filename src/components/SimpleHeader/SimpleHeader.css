@@ -26,6 +26,7 @@
 }
 
 .simple-header {
+  --heading-height: 3rem;
   position: relative;
   z-index: 10;
   background: var(--color-neutral-white);
@@ -96,7 +97,7 @@
 
 .simple-header__action:hover,
 .simple-header__item:hover,
-.simple-header__overview:hover,
+.simple-header__heading a:hover,
 .simple-header__back:hover {
   color: var(--color-core-dark-red);
 }
@@ -158,9 +159,9 @@
   border-right: 0;
 }
 
-/* Line the root list up with the lists beside it, which sit under a "View all" link. */
+/* Line the root list up with the lists beside it, which sit under a heading. */
 .simple-header__column[data-level='root'] {
-  padding-top: calc(var(--space-5) + var(--space-2) * 2 + var(--text-body-line));
+  padding-top: calc(var(--space-5) + var(--heading-height));
 }
 
 /* Only the root column keeps its right border once nothing is revealed beside it. */
@@ -175,7 +176,33 @@
   }
 }
 
-.simple-header__overview,
+/* Column heading: the parent's name, a link to its own page. */
+.simple-header__heading {
+  margin: 0;
+  font-size: 1.375rem; /* 22: a step above the 18px items */
+  font-weight: var(--font-weight-semibold);
+  line-height: 1.75rem;
+  letter-spacing: 0.0001em;
+}
+
+.simple-header__heading a {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  box-sizing: border-box;
+  height: var(--heading-height);
+  padding: 0 var(--space-3);
+}
+
+.simple-header__heading img {
+  flex: none;
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.simple-header__heading a:hover img {
+  transform: translateX(4px);
+}
+
 .simple-header__back {
   display: flex;
   align-items: center;

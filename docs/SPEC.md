@@ -240,8 +240,11 @@ one column at a time:
   reveals a column, because hover is unreliable (and does not exist on touch
   screens); it is only a visual cue (the text turns dark red).
 - Items without children are plain links.
-- Every column after the first starts with "View all {parent}", a link to the
-  parent page, because choosing a parent only reveals its children.
+- Every column after the first starts with a heading: the parent's name (22px
+  semibold, a step above the 18px items) followed by an orange arrow. It links
+  to the parent page, because choosing a parent only reveals its children. The
+  arrow nudges right on hover. The root column is padded down to line up with
+  the lists beside it.
 - The chosen item has a pale grey background. Chevrons mark items that open.
 
 Columns visible: 4 from 1024px, 2 from 768px, 1 below that. When the chosen path
