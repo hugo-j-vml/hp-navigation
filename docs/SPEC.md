@@ -244,7 +244,8 @@ one column at a time:
   semibold, a step above the 18px items), with no arrow. It links to the parent
   page, because choosing a parent only reveals its children. The root column is padded down to line up with
   the lists beside it.
-- The chosen item has a pale grey background. Chevrons mark items that open.
+- The chosen item has a pale grey background. Chevrons mark items that open, and
+  nudge 4px to the right on hover.
 
 Columns visible: 4 from 1024px, 2 from 768px, 1 below that. When the chosen path
 is deeper than the visible columns, the earlier ones are hidden and a Back

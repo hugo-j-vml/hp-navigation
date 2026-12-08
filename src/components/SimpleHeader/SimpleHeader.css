@@ -226,6 +226,12 @@
 
 .simple-header__item img {
   flex: none;
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+/* A small nudge on hover shows the chevron items open something. */
+.simple-header__item:hover img {
+  transform: translateX(4px);
 }
 
 .simple-header__item[data-active='true'] {
