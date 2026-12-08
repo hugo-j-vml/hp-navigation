@@ -148,3 +148,5 @@ redesign avoids), so it uses a left rail instead. Tile summaries come from the
 CMS description, or fall back to the first titles beneath the item.
 
 **24. Icons come only from the design system.** The tiles menu icons are exported from the design system `icons` component set (32px), not hand-drawn. The earlier hand-drawn set was removed. Icon-to-tile matching is a keyword placeholder pending CMS data.
+
+**25. Tiles menu has a fixed height.** The panel keeps one height when switching tabs so the page does not jump. Desktop uses a minimum height; tablet and mobile fill the screen below the bar.

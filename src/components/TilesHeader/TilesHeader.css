@@ -10,6 +10,9 @@
   max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
   margin: 0 auto;
   padding: var(--space-8) var(--nav-gutter);
+  /* Fixed minimum height so the menu does not jump when a tab or tile text
+     changes the content height. Sized to the tallest tab (audience-led). */
+  min-height: 36.5rem;
 }
 
 /* ---- Switcher --------------------------------------------------------- */
@@ -121,6 +124,7 @@
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr);
   column-gap: var(--space-8);
+  min-height: 31rem; /* tallest topic in the rail layout */
 }
 
 .tiles-header__inner[data-tab-style='rail'] .tiles-header__tabs {
@@ -177,8 +181,15 @@
     scrollbar-width: none;
   }
 
+  /* The panel always fills the screen below the bar, so its height never
+     changes between tabs. Taller content scrolls. */
+  .tiles-header__inner,
+  .tiles-header__inner[data-tab-style='rail'] {
+    min-height: 0;
+  }
+
   .simple-header__panel:has(.tiles-header__inner) {
-    max-height: calc(100vh - 88px);
+    height: calc(100vh - 88px);
     overflow-y: auto;
   }
 }
@@ -210,6 +221,6 @@
   }
 
   .simple-header__panel:has(.tiles-header__inner) {
-    max-height: calc(100vh - 72px);
+    height: calc(100vh - 72px);
   }
 }
