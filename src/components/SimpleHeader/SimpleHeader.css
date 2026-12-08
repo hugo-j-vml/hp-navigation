@@ -314,6 +314,11 @@
     padding: 0 var(--space-1);
   }
 
+  /* Spread the icons as the screen widens: tight at 360px, 14px apart from about 416px. */
+  .simple-header__actions {
+    gap: clamp(0px, calc((100vw - 360px) / 4), 14px);
+  }
+
   .simple-header__action:first-child {
     padding: 0 var(--space-2);
   }
