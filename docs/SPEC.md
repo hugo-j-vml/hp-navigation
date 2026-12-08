@@ -18,8 +18,8 @@ Design source: Figma file "Website | Project Phoenix", frame `nav.update`
 
 1. **Primary bar** (min height 142px): logo on the left; on the right a utility
    row above the main menu row.
-2. **Utility row** (72px): audience switcher on the left (For home, For
-   business, For contractors & installers); Log in button, Support and Search
+2. **Utility row** (72px): audience switcher on the left (Home, Business,
+   Contractors & installers); Log in button, Support and Search
    on the right.
 3. **Main menu row**: the selected audience's menu items, followed by the shared
    items (see the data contract).
@@ -32,7 +32,7 @@ See `src/components/AudienceHeader/types.ts`. How the IA maps onto the design:
 
 | IA level | Shown as |
 |---|---|
-| Level 1 (audience items: For home, For business, For contractors & installers) | Audience switcher pills |
+| Level 1 (audience items: Home, Business, Contractors & installers) | Audience switcher pills |
 | Level 2 under the selected audience | Main menu items |
 | Level 1 items that are not audiences (Our community, Outages & safety) | Shared menu items, appended for every audience; their level 2 children fill the panel |
 | Children of a menu item | The panel links (title, plus an optional description) |

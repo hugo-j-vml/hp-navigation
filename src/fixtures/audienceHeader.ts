@@ -8,7 +8,7 @@ import { audience } from './ia/audience'
  * in the top row). Any other level 1 item is a shared menu item that appears
  * whichever audience is selected.
  */
-const AUDIENCE_TITLES = ['For home', 'For business', 'For contractors & installers']
+const AUDIENCE_TITLES = ['Home', 'Business', 'Contractors & installers']
 
 export const audienceHeaderProps: AudienceHeaderProps = {
   logo: { src: logoUrl, alt: 'Horizon Power', href: '/' },

@@ -4,218 +4,218 @@ import type { NavNode } from '../../components/Header/types'
 
 export const audience: NavNode[] = [
   {
-    "title": "For home",
-    "href": "/for-home",
+    "title": "Home",
+    "href": "/home",
     "children": [
       {
         "title": "My bill & usage",
-        "href": "/for-home/my-bill-and-usage",
+        "href": "/home/my-bill-and-usage",
         "children": [
           {
             "title": "Pay my bill",
-            "href": "/for-home/my-bill-and-usage/pay-my-bill"
+            "href": "/home/my-bill-and-usage/pay-my-bill"
           },
           {
             "title": "Understand my bill",
-            "href": "/for-home/my-bill-and-usage/understand-my-bill"
+            "href": "/home/my-bill-and-usage/understand-my-bill"
           },
           {
             "title": "Help with your bill & costs",
-            "href": "/for-home/my-bill-and-usage/help-with-your-bill-and-costs"
+            "href": "/home/my-bill-and-usage/help-with-your-bill-and-costs"
           },
           {
             "title": "Manage my prepaid meter",
-            "href": "/for-home/my-bill-and-usage/manage-my-prepaid-meter"
+            "href": "/home/my-bill-and-usage/manage-my-prepaid-meter"
           },
           {
             "title": "My account & app",
-            "href": "/for-home/my-bill-and-usage/my-account-and-app"
+            "href": "/home/my-bill-and-usage/my-account-and-app"
           },
           {
             "title": "Tariffs & pricing plans",
-            "href": "/for-home/my-bill-and-usage/tariffs-and-pricing-plans"
+            "href": "/home/my-bill-and-usage/tariffs-and-pricing-plans"
           },
           {
             "title": "How to read my meter",
-            "href": "/for-home/my-bill-and-usage/how-to-read-my-meter"
+            "href": "/home/my-bill-and-usage/how-to-read-my-meter"
           }
         ]
       },
       {
         "title": "Moving home",
-        "href": "/for-home/moving-home",
+        "href": "/home/moving-home",
         "children": [
           {
             "title": "Moving home",
-            "href": "/for-home/moving-home/moving-home"
+            "href": "/home/moving-home/moving-home"
           },
           {
             "title": "Building or renovating?",
-            "href": "/for-home/moving-home/building-or-renovating"
+            "href": "/home/moving-home/building-or-renovating"
           },
           {
             "title": "Medical priority register",
-            "href": "/for-home/moving-home/medical-priority-register"
+            "href": "/home/moving-home/medical-priority-register"
           }
         ]
       },
       {
         "title": "Rural & regional properties",
-        "href": "/for-home/rural-and-regional-properties"
+        "href": "/home/rural-and-regional-properties"
       },
       {
         "title": "Save energy & money",
-        "href": "/for-home/save-energy-and-money",
+        "href": "/home/save-energy-and-money",
         "children": [
           {
             "title": "Energy saving tips",
-            "href": "/for-home/save-energy-and-money/energy-saving-tips"
+            "href": "/home/save-energy-and-money/energy-saving-tips"
           },
           {
             "title": "Appliance running costs",
-            "href": "/for-home/save-energy-and-money/appliance-running-costs"
+            "href": "/home/save-energy-and-money/appliance-running-costs"
           },
           {
             "title": "Solution for renters",
-            "href": "/for-home/save-energy-and-money/solution-for-renters"
+            "href": "/home/save-energy-and-money/solution-for-renters"
           },
           {
             "title": "Solutions for prepaid customers",
-            "href": "/for-home/save-energy-and-money/solutions-for-prepaid-customers"
+            "href": "/home/save-energy-and-money/solutions-for-prepaid-customers"
           },
           {
             "title": "Help with your bill & costs",
-            "href": "/for-home/save-energy-and-money/help-with-your-bill-and-costs"
+            "href": "/home/save-energy-and-money/help-with-your-bill-and-costs"
           }
         ]
       },
       {
         "title": "Solar & renewables",
-        "href": "/for-home/solar-and-renewables",
+        "href": "/home/solar-and-renewables",
         "children": [
           {
             "title": "Solar",
-            "href": "/for-home/solar-and-renewables/solar",
+            "href": "/home/solar-and-renewables/solar",
             "children": [
               {
                 "title": "A beginner's guide to solar",
-                "href": "/for-home/solar-and-renewables/solar/a-beginners-guide-to-solar"
+                "href": "/home/solar-and-renewables/solar/a-beginners-guide-to-solar"
               },
               {
                 "title": "Find an approved installer",
-                "href": "/for-home/solar-and-renewables/solar/find-an-approved-installer"
+                "href": "/home/solar-and-renewables/solar/find-an-approved-installer"
               },
               {
                 "title": "Get the most from your solar",
-                "href": "/for-home/solar-and-renewables/solar/get-the-most-from-your-solar"
+                "href": "/home/solar-and-renewables/solar/get-the-most-from-your-solar"
               },
               {
                 "title": "Apply to connect your solar system",
-                "href": "/for-home/solar-and-renewables/solar/apply-to-connect-your-solar-system"
+                "href": "/home/solar-and-renewables/solar/apply-to-connect-your-solar-system"
               }
             ]
           },
           {
             "title": "Batteries",
-            "href": "/for-home/solar-and-renewables/batteries",
+            "href": "/home/solar-and-renewables/batteries",
             "children": [
               {
                 "title": "A beginner's guide to home batteries",
-                "href": "/for-home/solar-and-renewables/batteries/a-beginners-guide-to-home-batteries"
+                "href": "/home/solar-and-renewables/batteries/a-beginners-guide-to-home-batteries"
               },
               {
                 "title": "Is a battery right for me?",
-                "href": "/for-home/solar-and-renewables/batteries/is-a-battery-right-for-me"
+                "href": "/home/solar-and-renewables/batteries/is-a-battery-right-for-me"
               },
               {
                 "title": "Battery programs & trials",
-                "href": "/for-home/solar-and-renewables/batteries/battery-programs-and-trials"
+                "href": "/home/solar-and-renewables/batteries/battery-programs-and-trials"
               },
               {
                 "title": "Apply to connect your home battery",
-                "href": "/for-home/solar-and-renewables/batteries/apply-to-connect-your-home-battery"
+                "href": "/home/solar-and-renewables/batteries/apply-to-connect-your-home-battery"
               }
             ]
           },
           {
             "title": "Electric Vehicles (EVs)",
-            "href": "/for-home/solar-and-renewables/electric-vehicles-evs",
+            "href": "/home/solar-and-renewables/electric-vehicles-evs",
             "children": [
               {
                 "title": "EV basics for your home",
-                "href": "/for-home/solar-and-renewables/electric-vehicles-evs/ev-basics-for-your-home"
+                "href": "/home/solar-and-renewables/electric-vehicles-evs/ev-basics-for-your-home"
               },
               {
                 "title": "Installing an EV charger at home",
-                "href": "/for-home/solar-and-renewables/electric-vehicles-evs/installing-an-ev-charger-at-home"
+                "href": "/home/solar-and-renewables/electric-vehicles-evs/installing-an-ev-charger-at-home"
               },
               {
                 "title": "WA's EV charging network",
-                "href": "/for-home/solar-and-renewables/electric-vehicles-evs/was-ev-charging-network"
+                "href": "/home/solar-and-renewables/electric-vehicles-evs/was-ev-charging-network"
               }
             ]
           },
           {
             "title": "Off-grid power",
-            "href": "/for-home/solar-and-renewables/off-grid-power"
+            "href": "/home/solar-and-renewables/off-grid-power"
           },
           {
             "title": "See if you could save",
-            "href": "/for-home/solar-and-renewables/see-if-you-could-save"
+            "href": "/home/solar-and-renewables/see-if-you-could-save"
           }
         ]
       },
       {
         "title": "Help & support",
-        "href": "/for-home/help-and-support",
+        "href": "/home/help-and-support",
         "children": [
           {
             "title": "Help with your bill & costs",
-            "href": "/for-home/help-and-support/help-with-your-bill-and-costs",
+            "href": "/home/help-and-support/help-with-your-bill-and-costs",
             "children": [
               {
                 "title": "Understand & manage my bill",
-                "href": "/for-home/help-and-support/help-with-your-bill-and-costs/understand-and-manage-my-bill",
+                "href": "/home/help-and-support/help-with-your-bill-and-costs/understand-and-manage-my-bill",
                 "children": [
                   {
                     "title": "Understand my bill",
-                    "href": "/for-home/help-and-support/help-with-your-bill-and-costs/understand-and-manage-my-bill/understand-my-bill"
+                    "href": "/home/help-and-support/help-with-your-bill-and-costs/understand-and-manage-my-bill/understand-my-bill"
                   },
                   {
                     "title": "Request a payment extension",
-                    "href": "/for-home/help-and-support/help-with-your-bill-and-costs/understand-and-manage-my-bill/request-a-payment-extension"
+                    "href": "/home/help-and-support/help-with-your-bill-and-costs/understand-and-manage-my-bill/request-a-payment-extension"
                   }
                 ]
               },
               {
                 "title": "Concessions & rebates",
-                "href": "/for-home/help-and-support/help-with-your-bill-and-costs/concessions-and-rebates",
+                "href": "/home/help-and-support/help-with-your-bill-and-costs/concessions-and-rebates",
                 "children": [
                   {
                     "title": "Concessions & rebates",
-                    "href": "/for-home/help-and-support/help-with-your-bill-and-costs/concessions-and-rebates/concessions-and-rebates"
+                    "href": "/home/help-and-support/help-with-your-bill-and-costs/concessions-and-rebates/concessions-and-rebates"
                   },
                   {
                     "title": "Set up Centrepay",
-                    "href": "/for-home/help-and-support/help-with-your-bill-and-costs/concessions-and-rebates/set-up-centrepay"
+                    "href": "/home/help-and-support/help-with-your-bill-and-costs/concessions-and-rebates/set-up-centrepay"
                   }
                 ]
               },
               {
                 "title": "Financial support options",
-                "href": "/for-home/help-and-support/help-with-your-bill-and-costs/financial-support-options",
+                "href": "/home/help-and-support/help-with-your-bill-and-costs/financial-support-options",
                 "children": [
                   {
                     "title": "Get financial help",
-                    "href": "/for-home/help-and-support/help-with-your-bill-and-costs/financial-support-options/get-financial-help"
+                    "href": "/home/help-and-support/help-with-your-bill-and-costs/financial-support-options/get-financial-help"
                   },
                   {
                     "title": "Payment plans",
-                    "href": "/for-home/help-and-support/help-with-your-bill-and-costs/financial-support-options/payment-plans"
+                    "href": "/home/help-and-support/help-with-your-bill-and-costs/financial-support-options/payment-plans"
                   },
                   {
                     "title": "Grants & hardship",
-                    "href": "/for-home/help-and-support/help-with-your-bill-and-costs/financial-support-options/grants-and-hardship"
+                    "href": "/home/help-and-support/help-with-your-bill-and-costs/financial-support-options/grants-and-hardship"
                   }
                 ]
               }
@@ -223,179 +223,179 @@ export const audience: NavNode[] = [
           },
           {
             "title": "Prepaid power",
-            "href": "/for-home/help-and-support/prepaid-power",
+            "href": "/home/help-and-support/prepaid-power",
             "children": [
               {
                 "title": "Understanding your prepaid power",
-                "href": "/for-home/help-and-support/prepaid-power/understanding-your-prepaid-power"
+                "href": "/home/help-and-support/prepaid-power/understanding-your-prepaid-power"
               },
               {
                 "title": "Top up your power",
-                "href": "/for-home/help-and-support/prepaid-power/top-up-your-power"
+                "href": "/home/help-and-support/prepaid-power/top-up-your-power"
               },
               {
                 "title": "Emergency credit",
-                "href": "/for-home/help-and-support/prepaid-power/emergency-credit"
+                "href": "/home/help-and-support/prepaid-power/emergency-credit"
               }
             ]
           },
           {
             "title": "Service issues & claims",
-            "href": "/for-home/help-and-support/service-issues-and-claims",
+            "href": "/home/help-and-support/service-issues-and-claims",
             "children": [
               {
                 "title": "Make a claim",
-                "href": "/for-home/help-and-support/service-issues-and-claims/make-a-claim"
+                "href": "/home/help-and-support/service-issues-and-claims/make-a-claim"
               },
               {
                 "title": "Technical & service issues",
-                "href": "/for-home/help-and-support/service-issues-and-claims/technical-and-service-issues"
+                "href": "/home/help-and-support/service-issues-and-claims/technical-and-service-issues"
               }
             ]
           },
           {
             "title": "Priority & medical support",
-            "href": "/for-home/help-and-support/priority-and-medical-support",
+            "href": "/home/help-and-support/priority-and-medical-support",
             "children": [
               {
                 "title": "Medical & life support customers",
-                "href": "/for-home/help-and-support/priority-and-medical-support/medical-and-life-support-customers"
+                "href": "/home/help-and-support/priority-and-medical-support/medical-and-life-support-customers"
               },
               {
                 "title": "Medical backup power",
-                "href": "/for-home/help-and-support/priority-and-medical-support/medical-backup-power"
+                "href": "/home/help-and-support/priority-and-medical-support/medical-backup-power"
               },
               {
                 "title": "Safe & confidential support",
-                "href": "/for-home/help-and-support/priority-and-medical-support/safe-and-confidential-support"
+                "href": "/home/help-and-support/priority-and-medical-support/safe-and-confidential-support"
               },
               {
                 "title": "Support for diverse cultures & languages",
-                "href": "/for-home/help-and-support/priority-and-medical-support/support-for-diverse-cultures-and-languages"
+                "href": "/home/help-and-support/priority-and-medical-support/support-for-diverse-cultures-and-languages"
               }
             ]
           },
           {
             "title": "Online account help",
-            "href": "/for-home/help-and-support/online-account-help"
+            "href": "/home/help-and-support/online-account-help"
           }
         ]
       }
     ]
   },
   {
-    "title": "For business",
-    "href": "/for-business",
+    "title": "Business",
+    "href": "/business",
     "children": [
       {
         "title": "Business owners",
-        "href": "/for-business/business-owners",
+        "href": "/business/business-owners",
         "children": [
           {
             "title": "Account & billing",
-            "href": "/for-business/business-owners/account-and-billing",
+            "href": "/business/business-owners/account-and-billing",
             "children": [
               {
                 "title": "Pay my bill",
-                "href": "/for-business/business-owners/account-and-billing/pay-my-bill"
+                "href": "/business/business-owners/account-and-billing/pay-my-bill"
               },
               {
                 "title": "Understand my bill",
-                "href": "/for-business/business-owners/account-and-billing/understand-my-bill"
+                "href": "/business/business-owners/account-and-billing/understand-my-bill"
               },
               {
                 "title": "Help with your bill & costs",
-                "href": "/for-business/business-owners/account-and-billing/help-with-your-bill-and-costs"
+                "href": "/business/business-owners/account-and-billing/help-with-your-bill-and-costs"
               },
               {
                 "title": "My account & app",
-                "href": "/for-business/business-owners/account-and-billing/my-account-and-app"
+                "href": "/business/business-owners/account-and-billing/my-account-and-app"
               },
               {
                 "title": "How to read my meter",
-                "href": "/for-business/business-owners/account-and-billing/how-to-read-my-meter"
+                "href": "/business/business-owners/account-and-billing/how-to-read-my-meter"
               }
             ]
           },
           {
             "title": "Moving business",
-            "href": "/for-business/business-owners/moving-business",
+            "href": "/business/business-owners/moving-business",
             "children": [
               {
                 "title": "Connect your property",
-                "href": "/for-business/business-owners/moving-business/connect-your-property"
+                "href": "/business/business-owners/moving-business/connect-your-property"
               },
               {
                 "title": "New connections & upgrades",
-                "href": "/for-business/business-owners/moving-business/new-connections-and-upgrades"
+                "href": "/business/business-owners/moving-business/new-connections-and-upgrades"
               },
               {
                 "title": "Can my location handle an upgrade?",
-                "href": "/for-business/business-owners/moving-business/can-my-location-handle-an-upgrade"
+                "href": "/business/business-owners/moving-business/can-my-location-handle-an-upgrade"
               },
               {
                 "title": "Disconnect or move out",
-                "href": "/for-business/business-owners/moving-business/disconnect-or-move-out"
+                "href": "/business/business-owners/moving-business/disconnect-or-move-out"
               }
             ]
           },
           {
             "title": "Save energy & money",
-            "href": "/for-business/business-owners/save-energy-and-money",
+            "href": "/business/business-owners/save-energy-and-money",
             "children": [
               {
                 "title": "Energy saving for your business",
-                "href": "/for-business/business-owners/save-energy-and-money/energy-saving-for-your-business"
+                "href": "/business/business-owners/save-energy-and-money/energy-saving-for-your-business"
               },
               {
                 "title": "DIY Business Energy Audit tool",
-                "href": "/for-business/business-owners/save-energy-and-money/diy-business-energy-audit-tool"
+                "href": "/business/business-owners/save-energy-and-money/diy-business-energy-audit-tool"
               }
             ]
           },
           {
             "title": "Energy solutions",
-            "href": "/for-business/business-owners/energy-solutions",
+            "href": "/business/business-owners/energy-solutions",
             "children": [
               {
                 "title": "Solar",
-                "href": "/for-business/business-owners/energy-solutions/solar",
+                "href": "/business/business-owners/energy-solutions/solar",
                 "children": [
                   {
                     "title": "Is solar right for your business?",
-                    "href": "/for-business/business-owners/energy-solutions/solar/is-solar-right-for-your-business"
+                    "href": "/business/business-owners/energy-solutions/solar/is-solar-right-for-your-business"
                   },
                   {
                     "title": "Apply to connect solar",
-                    "href": "/for-business/business-owners/energy-solutions/solar/apply-to-connect-solar"
+                    "href": "/business/business-owners/energy-solutions/solar/apply-to-connect-solar"
                   },
                   {
                     "title": "Find an approved installer",
-                    "href": "/for-business/business-owners/energy-solutions/solar/find-an-approved-installer"
+                    "href": "/business/business-owners/energy-solutions/solar/find-an-approved-installer"
                   }
                 ]
               },
               {
                 "title": "Batteries",
-                "href": "/for-business/business-owners/energy-solutions/batteries",
+                "href": "/business/business-owners/energy-solutions/batteries",
                 "children": [
                   {
                     "title": "Understanding battery storage",
-                    "href": "/for-business/business-owners/energy-solutions/batteries/understanding-battery-storage"
+                    "href": "/business/business-owners/energy-solutions/batteries/understanding-battery-storage"
                   }
                 ]
               },
               {
                 "title": "Electric Vehicles (EVs)",
-                "href": "/for-business/business-owners/energy-solutions/electric-vehicles-evs",
+                "href": "/business/business-owners/energy-solutions/electric-vehicles-evs",
                 "children": [
                   {
                     "title": "Switching to an EV fleet",
-                    "href": "/for-business/business-owners/energy-solutions/electric-vehicles-evs/switching-to-an-ev-fleet"
+                    "href": "/business/business-owners/energy-solutions/electric-vehicles-evs/switching-to-an-ev-fleet"
                   },
                   {
                     "title": "Charging solutions",
-                    "href": "/for-business/business-owners/energy-solutions/electric-vehicles-evs/charging-solutions"
+                    "href": "/business/business-owners/energy-solutions/electric-vehicles-evs/charging-solutions"
                   }
                 ]
               }
@@ -405,85 +405,85 @@ export const audience: NavNode[] = [
       },
       {
         "title": "Business renters",
-        "href": "/for-business/business-renters",
+        "href": "/business/business-renters",
         "children": [
           {
             "title": "Account & billing",
-            "href": "/for-business/business-renters/account-and-billing",
+            "href": "/business/business-renters/account-and-billing",
             "children": [
               {
                 "title": "Pay my bill",
-                "href": "/for-business/business-renters/account-and-billing/pay-my-bill"
+                "href": "/business/business-renters/account-and-billing/pay-my-bill"
               },
               {
                 "title": "Understand my bill",
-                "href": "/for-business/business-renters/account-and-billing/understand-my-bill"
+                "href": "/business/business-renters/account-and-billing/understand-my-bill"
               },
               {
                 "title": "Help with your bill & costs",
-                "href": "/for-business/business-renters/account-and-billing/help-with-your-bill-and-costs"
+                "href": "/business/business-renters/account-and-billing/help-with-your-bill-and-costs"
               },
               {
                 "title": "My account & app",
-                "href": "/for-business/business-renters/account-and-billing/my-account-and-app"
+                "href": "/business/business-renters/account-and-billing/my-account-and-app"
               },
               {
                 "title": "Business plans & pricing",
-                "href": "/for-business/business-renters/account-and-billing/business-plans-and-pricing"
+                "href": "/business/business-renters/account-and-billing/business-plans-and-pricing"
               },
               {
                 "title": "How to read my meter",
-                "href": "/for-business/business-renters/account-and-billing/how-to-read-my-meter"
+                "href": "/business/business-renters/account-and-billing/how-to-read-my-meter"
               }
             ]
           },
           {
             "title": "Connect my business",
-            "href": "/for-business/business-renters/connect-my-business",
+            "href": "/business/business-renters/connect-my-business",
             "children": [
               {
                 "title": "Can my location handle an upgrade?",
-                "href": "/for-business/business-renters/connect-my-business/can-my-location-handle-an-upgrade"
+                "href": "/business/business-renters/connect-my-business/can-my-location-handle-an-upgrade"
               }
             ]
           },
           {
             "title": "Save energy & money",
-            "href": "/for-business/business-renters/save-energy-and-money",
+            "href": "/business/business-renters/save-energy-and-money",
             "children": [
               {
                 "title": "Energy saving tips",
-                "href": "/for-business/business-renters/save-energy-and-money/energy-saving-tips"
+                "href": "/business/business-renters/save-energy-and-money/energy-saving-tips"
               },
               {
                 "title": "Get a free energy audit",
-                "href": "/for-business/business-renters/save-energy-and-money/get-a-free-energy-audit"
+                "href": "/business/business-renters/save-energy-and-money/get-a-free-energy-audit"
               },
               {
                 "title": "Help with your bill & costs",
-                "href": "/for-business/business-renters/save-energy-and-money/help-with-your-bill-and-costs"
+                "href": "/business/business-renters/save-energy-and-money/help-with-your-bill-and-costs"
               }
             ]
           },
           {
             "title": "Energy solutions",
-            "href": "/for-business/business-renters/energy-solutions",
+            "href": "/business/business-renters/energy-solutions",
             "children": [
               {
                 "title": "Solar & green options",
-                "href": "/for-business/business-renters/energy-solutions/solar-and-green-options"
+                "href": "/business/business-renters/energy-solutions/solar-and-green-options"
               },
               {
                 "title": "Community batteries & shared storage",
-                "href": "/for-business/business-renters/energy-solutions/community-batteries-and-shared-storage"
+                "href": "/business/business-renters/energy-solutions/community-batteries-and-shared-storage"
               },
               {
                 "title": "Rebates & grants for renters",
-                "href": "/for-business/business-renters/energy-solutions/rebates-and-grants-for-renters"
+                "href": "/business/business-renters/energy-solutions/rebates-and-grants-for-renters"
               },
               {
                 "title": "Get landlord support",
-                "href": "/for-business/business-renters/energy-solutions/get-landlord-support"
+                "href": "/business/business-renters/energy-solutions/get-landlord-support"
               }
             ]
           }
@@ -491,53 +491,53 @@ export const audience: NavNode[] = [
       },
       {
         "title": "Enterprise & projects",
-        "href": "/for-business/enterprise-and-projects",
+        "href": "/business/enterprise-and-projects",
         "children": [
           {
             "title": "Our partnership approach",
-            "href": "/for-business/enterprise-and-projects/our-partnership-approach"
+            "href": "/business/enterprise-and-projects/our-partnership-approach"
           },
           {
             "title": "Decarbonisation & ESG solutions",
-            "href": "/for-business/enterprise-and-projects/decarbonisation-and-esg-solutions",
+            "href": "/business/enterprise-and-projects/decarbonisation-and-esg-solutions",
             "children": [
               {
                 "title": "Data access for emissions reporting",
-                "href": "/for-business/enterprise-and-projects/decarbonisation-and-esg-solutions/data-access-for-emissions-reporting"
+                "href": "/business/enterprise-and-projects/decarbonisation-and-esg-solutions/data-access-for-emissions-reporting"
               },
               {
                 "title": "Large-scale renewables",
-                "href": "/for-business/enterprise-and-projects/decarbonisation-and-esg-solutions/large-scale-renewables"
+                "href": "/business/enterprise-and-projects/decarbonisation-and-esg-solutions/large-scale-renewables"
               },
               {
                 "title": "Fleet electricification planning",
-                "href": "/for-business/enterprise-and-projects/decarbonisation-and-esg-solutions/fleet-electricification-planning"
+                "href": "/business/enterprise-and-projects/decarbonisation-and-esg-solutions/fleet-electricification-planning"
               },
               {
                 "title": "Check upgrade feasibility & costs calculator",
-                "href": "/for-business/enterprise-and-projects/decarbonisation-and-esg-solutions/check-upgrade-feasibility-and-costs-calculator"
+                "href": "/business/enterprise-and-projects/decarbonisation-and-esg-solutions/check-upgrade-feasibility-and-costs-calculator"
               },
               {
                 "title": "Find an approved installer",
-                "href": "/for-business/enterprise-and-projects/decarbonisation-and-esg-solutions/find-an-approved-installer"
+                "href": "/business/enterprise-and-projects/decarbonisation-and-esg-solutions/find-an-approved-installer"
               }
             ]
           },
           {
             "title": "Major projects & enterprise",
-            "href": "/for-business/enterprise-and-projects/major-projects-and-enterprise",
+            "href": "/business/enterprise-and-projects/major-projects-and-enterprise",
             "children": [
               {
                 "title": "Infrastructure growth & connections",
-                "href": "/for-business/enterprise-and-projects/major-projects-and-enterprise/infrastructure-growth-and-connections"
+                "href": "/business/enterprise-and-projects/major-projects-and-enterprise/infrastructure-growth-and-connections"
               },
               {
                 "title": "Decarbonisation & sustainability strategy",
-                "href": "/for-business/enterprise-and-projects/major-projects-and-enterprise/decarbonisation-and-sustainability-strategy"
+                "href": "/business/enterprise-and-projects/major-projects-and-enterprise/decarbonisation-and-sustainability-strategy"
               },
               {
                 "title": "Case studies & success stories",
-                "href": "/for-business/enterprise-and-projects/major-projects-and-enterprise/case-studies-and-success-stories"
+                "href": "/business/enterprise-and-projects/major-projects-and-enterprise/case-studies-and-success-stories"
               }
             ]
           }
@@ -545,165 +545,165 @@ export const audience: NavNode[] = [
       },
       {
         "title": "Help & support",
-        "href": "/for-business/help-and-support",
+        "href": "/business/help-and-support",
         "children": [
           {
             "title": "Payment & financial support",
-            "href": "/for-business/help-and-support/payment-and-financial-support",
+            "href": "/business/help-and-support/payment-and-financial-support",
             "children": [
               {
                 "title": "Understand my bill",
-                "href": "/for-business/help-and-support/payment-and-financial-support/understand-my-bill"
+                "href": "/business/help-and-support/payment-and-financial-support/understand-my-bill"
               },
               {
                 "title": "Request a payment extension",
-                "href": "/for-business/help-and-support/payment-and-financial-support/request-a-payment-extension"
+                "href": "/business/help-and-support/payment-and-financial-support/request-a-payment-extension"
               },
               {
                 "title": "Set up a payment plan",
-                "href": "/for-business/help-and-support/payment-and-financial-support/set-up-a-payment-plan"
+                "href": "/business/help-and-support/payment-and-financial-support/set-up-a-payment-plan"
               },
               {
                 "title": "Find grants & rebates",
-                "href": "/for-business/help-and-support/payment-and-financial-support/find-grants-and-rebates"
+                "href": "/business/help-and-support/payment-and-financial-support/find-grants-and-rebates"
               },
               {
                 "title": "Specialist financial support",
-                "href": "/for-business/help-and-support/payment-and-financial-support/specialist-financial-support"
+                "href": "/business/help-and-support/payment-and-financial-support/specialist-financial-support"
               }
             ]
           },
           {
             "title": "Service issues & claims",
-            "href": "/for-business/help-and-support/service-issues-and-claims",
+            "href": "/business/help-and-support/service-issues-and-claims",
             "children": [
               {
                 "title": "Make a claim",
-                "href": "/for-business/help-and-support/service-issues-and-claims/make-a-claim"
+                "href": "/business/help-and-support/service-issues-and-claims/make-a-claim"
               },
               {
                 "title": "Technical & service issues",
-                "href": "/for-business/help-and-support/service-issues-and-claims/technical-and-service-issues"
+                "href": "/business/help-and-support/service-issues-and-claims/technical-and-service-issues"
               }
             ]
           },
           {
             "title": "Priority & medical support",
-            "href": "/for-business/help-and-support/priority-and-medical-support",
+            "href": "/business/help-and-support/priority-and-medical-support",
             "children": [
               {
                 "title": "Life support & critical load",
-                "href": "/for-business/help-and-support/priority-and-medical-support/life-support-and-critical-load"
+                "href": "/business/help-and-support/priority-and-medical-support/life-support-and-critical-load"
               },
               {
                 "title": "Support for diverse cultures & languages",
-                "href": "/for-business/help-and-support/priority-and-medical-support/support-for-diverse-cultures-and-languages"
+                "href": "/business/help-and-support/priority-and-medical-support/support-for-diverse-cultures-and-languages"
               }
             ]
           },
           {
             "title": "Online account help",
-            "href": "/for-business/help-and-support/online-account-help"
+            "href": "/business/help-and-support/online-account-help"
           }
         ]
       }
     ]
   },
   {
-    "title": "For contractors & installers",
-    "href": "/for-contractors-and-installers",
+    "title": "Contractors & installers",
+    "href": "/contractors-and-installers",
     "children": [
       {
         "title": "Safety & standards",
-        "href": "/for-contractors-and-installers/safety-and-standards",
+        "href": "/contractors-and-installers/safety-and-standards",
         "children": [
           {
             "title": "Technical document library",
-            "href": "/for-contractors-and-installers/safety-and-standards/technical-document-library"
+            "href": "/contractors-and-installers/safety-and-standards/technical-document-library"
           },
           {
             "title": "New equipment requirements",
-            "href": "/for-contractors-and-installers/safety-and-standards/new-equipment-requirements"
+            "href": "/contractors-and-installers/safety-and-standards/new-equipment-requirements"
           },
           {
             "title": "Approved equipment & materials",
-            "href": "/for-contractors-and-installers/safety-and-standards/approved-equipment-and-materials"
+            "href": "/contractors-and-installers/safety-and-standards/approved-equipment-and-materials"
           },
           {
             "title": "Safety rules & requirements",
-            "href": "/for-contractors-and-installers/safety-and-standards/safety-rules-and-requirements"
+            "href": "/contractors-and-installers/safety-and-standards/safety-rules-and-requirements"
           }
         ]
       },
       {
         "title": "Rebates & schemes",
-        "href": "/for-contractors-and-installers/rebates-and-schemes",
+        "href": "/contractors-and-installers/rebates-and-schemes",
         "children": [
           {
             "title": "Solar buyback & feed-in rates",
-            "href": "/for-contractors-and-installers/rebates-and-schemes/solar-buyback-and-feed-in-rates"
+            "href": "/contractors-and-installers/rebates-and-schemes/solar-buyback-and-feed-in-rates"
           }
         ]
       },
       {
         "title": "Applications & connections",
-        "href": "/for-contractors-and-installers/applications-and-connections",
+        "href": "/contractors-and-installers/applications-and-connections",
         "children": [
           {
             "title": "Pre-application checklist",
-            "href": "/for-contractors-and-installers/applications-and-connections/pre-application-checklist"
+            "href": "/contractors-and-installers/applications-and-connections/pre-application-checklist"
           },
           {
             "title": "Forms & checklists library",
-            "href": "/for-contractors-and-installers/applications-and-connections/forms-and-checklists-library",
+            "href": "/contractors-and-installers/applications-and-connections/forms-and-checklists-library",
             "children": [
               {
                 "title": "Submit a RESA application",
-                "href": "/for-contractors-and-installers/applications-and-connections/forms-and-checklists-library/submit-a-resa-application"
+                "href": "/contractors-and-installers/applications-and-connections/forms-and-checklists-library/submit-a-resa-application"
               }
             ]
           },
           {
             "title": "Application status tracker",
-            "href": "/for-contractors-and-installers/applications-and-connections/application-status-tracker"
+            "href": "/contractors-and-installers/applications-and-connections/application-status-tracker"
           }
         ]
       },
       {
         "title": "Network planning",
-        "href": "/for-contractors-and-installers/network-planning",
+        "href": "/contractors-and-installers/network-planning",
         "children": [
           {
             "title": "Network maps & capacity",
-            "href": "/for-contractors-and-installers/network-planning/network-maps-and-capacity"
+            "href": "/contractors-and-installers/network-planning/network-maps-and-capacity"
           },
           {
             "title": "Upcoming changes & forward schedule",
-            "href": "/for-contractors-and-installers/network-planning/upcoming-changes-and-forward-schedule"
+            "href": "/contractors-and-installers/network-planning/upcoming-changes-and-forward-schedule"
           }
         ]
       },
       {
         "title": "Work with us",
-        "href": "/for-contractors-and-installers/work-with-us",
+        "href": "/contractors-and-installers/work-with-us",
         "children": [
           {
             "title": "Become an Authorised Provider",
-            "href": "/for-contractors-and-installers/work-with-us/become-an-authorised-provider"
+            "href": "/contractors-and-installers/work-with-us/become-an-authorised-provider"
           },
           {
             "title": "Required training & inductions",
-            "href": "/for-contractors-and-installers/work-with-us/required-training-and-inductions"
+            "href": "/contractors-and-installers/work-with-us/required-training-and-inductions"
           }
         ]
       },
       {
         "title": "Support",
-        "href": "/for-contractors-and-installers/support",
+        "href": "/contractors-and-installers/support",
         "children": [
           {
             "title": "Contact support",
-            "href": "/for-contractors-and-installers/support/contact-support"
+            "href": "/contractors-and-installers/support/contact-support"
           }
         ]
       }
