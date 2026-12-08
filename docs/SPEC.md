@@ -268,6 +268,8 @@ the right, and how the fault line should look on mobile.
 
 ## 1f. Tiles header (tile grid menu)
 
+**Icons.** Every tile icon is exported from the design system's `icons` component set (32px, navy), stored in `src/assets/tiles/` and named after the design system icon. No icon is drawn for the prototype. Which icon a tile gets is a keyword placeholder (`ICON_RULES` in `src/fixtures/tilesHeader.ts`); in production the CMS would supply it.
+
 Source: Figma "Option 1 · Card grid" on the Exploration page of the Navigation
 QA file, built on the simple header's bar. Component: `TilesHeader`
 (`src/components/TilesHeader/types.ts`). It reuses the simple header's bar,

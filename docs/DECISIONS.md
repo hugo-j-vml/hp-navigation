@@ -146,3 +146,5 @@ The audience-led IA uses pills for its three audiences. The problem-led IA has
 seven topics, which cannot fit a row of pills without wrapping (the thing this
 redesign avoids), so it uses a left rail instead. Tile summaries come from the
 CMS description, or fall back to the first titles beneath the item.
+
+**24. Icons come only from the design system.** The tiles menu icons are exported from the design system `icons` component set (32px), not hand-drawn. The earlier hand-drawn set was removed. Icon-to-tile matching is a keyword placeholder pending CMS data.

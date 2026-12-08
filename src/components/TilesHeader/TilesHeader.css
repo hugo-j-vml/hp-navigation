@@ -62,7 +62,7 @@
   transition: background-color var(--duration-fast) var(--ease-standard);
 }
 
-.tiles-header__tile svg {
+.tiles-header__tile img {
   flex: none;
 }
 
