@@ -14,8 +14,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
 const VARIANTS = [
   { key: 'control', label: 'Control (current production IA)', file: 'control' },
-  { key: 'audience', label: 'Variant: audience-led', file: 'audience' },
-  { key: 'problemLed', label: 'Variant: problem-led', file: 'problem-led' },
+  { key: 'audience', label: 'Audience-led', file: 'audience' },
+  { key: 'problemLed', label: 'Problem-led', file: 'problem-led' },
 ]
 
 /** Minimal CSV parser: handles quoted fields, escaped quotes and CRLF. */

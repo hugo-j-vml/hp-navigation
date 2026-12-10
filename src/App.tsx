@@ -22,14 +22,14 @@ const DEFAULT_VARIANT = 'control'
  * the IAs. The key goes in ?ia=; `ia` names the IA tree it shows.
  */
 const simpleVariants: Record<string, { label: string; ia: string }> = {
-  'audience-simple': { label: 'Variant: audience-led, simple design', ia: 'audience' },
-  'problem-led-simple': { label: 'Variant: problem-led, simple design', ia: 'problem-led' },
+  'audience-simple': { label: 'Audience-led, simple design', ia: 'audience' },
+  'problem-led-simple': { label: 'Problem-led, simple design', ia: 'problem-led' },
 }
 
 /** Variants that use the "tiles" design (simple bar, tile grid menu). */
 const tilesVariants: Record<string, { label: string; props: typeof tilesAudienceProps }> = {
-  'audience-tiles': { label: 'Variant: audience-led, tiles design', props: tilesAudienceProps },
-  'problem-led-tiles': { label: 'Variant: problem-led, tiles design', props: tilesProblemLedProps },
+  'audience-tiles': { label: 'Audience-led, tiles design', props: tilesAudienceProps },
+  'problem-led-tiles': { label: 'Problem-led, tiles design', props: tilesProblemLedProps },
 }
 
 const variantLabels: Record<string, string> = {
@@ -67,6 +67,7 @@ export default function App() {
     <>
       {/* Demo controls only: not part of the header components. */}
       <div className="demo-bar">
+        <p className="demo-bar__title">Horizon Power navigation prototypes</p>
         <label>
           Variant
           <select value={variant} onChange={(e) => choose(e.target.value)}>

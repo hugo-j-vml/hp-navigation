@@ -6,6 +6,6 @@ import { problemLed } from './problem-led'
 
 export const iaVariants: Record<string, { label: string; sections: NavNode[] }> = {
   "control": { label: "Control (current production IA)", sections: control },
-  "audience": { label: "Variant: audience-led", sections: audience },
-  "problem-led": { label: "Variant: problem-led", sections: problemLed },
+  "audience": { label: "Audience-led", sections: audience },
+  "problem-led": { label: "Problem-led", sections: problemLed },
 }
