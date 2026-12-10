@@ -68,7 +68,7 @@ export default function App() {
       {/* Demo controls only: not part of the header components. */}
       <div className="demo-bar">
         <label>
-          IA variant{' '}
+          Variant
           <select value={variant} onChange={(e) => choose(e.target.value)}>
             {Object.entries(variantLabels).map(([key, label]) => (
               <option key={key} value={key}>
