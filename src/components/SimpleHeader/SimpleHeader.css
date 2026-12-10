@@ -146,7 +146,8 @@
 }
 
 .simple-header__column {
-  padding: var(--space-5) var(--space-4) var(--space-6);
+  /* Bottom space matches the top space (padding above plus the heading row). */
+  padding: var(--space-5) var(--space-4) calc(var(--space-5) + var(--heading-height));
   border-right: 1px solid var(--color-neutral-black-20);
   animation: simple-header-reveal var(--duration-base) var(--ease-standard);
 }
