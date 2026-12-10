@@ -3,6 +3,7 @@ import type { MouseEvent } from 'react'
 import { AudienceHeader } from './components/AudienceHeader/AudienceHeader'
 import { DESKTOP_QUERY } from './components/AudienceHeader/breakpoints'
 import { ControlHeader } from './components/ControlHeader/ControlHeader'
+import { DemoSwitcher } from './components/DemoSwitcher/DemoSwitcher'
 import { Header } from './components/Header/Header'
 import { TilesHeader } from './components/TilesHeader/TilesHeader'
 import { SimpleHeader } from './components/SimpleHeader/SimpleHeader'
@@ -66,19 +67,12 @@ export default function App() {
   return (
     <>
       {/* Demo controls only: not part of the header components. */}
-      <div className="demo-bar">
-        <p className="demo-bar__title">Horizon Power navigation prototypes</p>
-        <label>
-          Variant
-          <select value={variant} onChange={(e) => choose(e.target.value)}>
-            {Object.entries(variantLabels).map(([key, label]) => (
-              <option key={key} value={key}>
-                {label}
-              </option>
-            ))}
-          </select>
-        </label>
-      </div>
+      <DemoSwitcher
+        title="Horizon Power navigation prototypes"
+        options={Object.entries(variantLabels).map(([value, label]) => ({ value, label }))}
+        value={variant}
+        onChange={choose}
+      />
 
       {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
       <div onClickCapture={showLinkTarget}>

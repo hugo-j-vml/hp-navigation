@@ -1,0 +1,90 @@
+/* Demo only: floating variant chooser, bottom right. Not part of the headers. */
+.demo-switcher {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: min(24rem, calc(100vw - 2rem));
+  padding: 1.25rem 1.5rem;
+  background: #000;
+  color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.3);
+  font-size: 1rem;
+}
+
+.demo-switcher__title {
+  margin: 0 0 0.25rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.demo-switcher__button {
+  font: inherit;
+  color: #fff;
+  background: #000;
+  border: 1px solid #fff;
+  border-radius: 0.25rem;
+  padding: 0.625rem 2.25rem 0.625rem 0.75rem;
+  text-align: left;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Chevron, drawn with borders so it needs no icon asset. */
+.demo-switcher__button::after {
+  content: '';
+  position: absolute;
+  right: 0.875rem;
+  top: 50%;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: translateY(-75%) rotate(45deg);
+}
+
+.demo-switcher__button[aria-expanded='true']::after {
+  transform: translateY(-25%) rotate(-135deg);
+}
+
+.demo-switcher__button:focus-visible,
+.demo-switcher__list:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Opens upwards: the panel sits at the bottom of the screen. */
+.demo-switcher__list {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% + 0.5rem);
+  margin: 0;
+  padding: 0.375rem;
+  list-style: none;
+  background: #000;
+  border: 1px solid #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.3);
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.demo-switcher__list li {
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.demo-switcher__list li[data-active='true'] {
+  background: #fff;
+  color: #000;
+}
+
+.demo-switcher__list li[aria-selected='true'] {
+  font-weight: 700;
+}
