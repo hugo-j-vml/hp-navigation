@@ -125,6 +125,7 @@
   box-sizing: border-box;
   width: 6.5rem;
   max-width: 100%;
+  overflow: hidden;
   height: 48px;
   margin: 0;
   border: 1px solid transparent;
@@ -165,11 +166,11 @@
 }
 
 .centred-header__search-label {
-  transition: opacity var(--duration-fast) var(--ease-standard);
+  transition: opacity 80ms linear;
 }
 
 .centred-header__search[data-open='true'] .centred-header__search-label {
-  position: absolute;
+  /* Stays in place and only fades: taking it out of flow made it jump left over the icon. */
   opacity: 0;
   pointer-events: none;
 }
@@ -186,12 +187,15 @@
   color: var(--color-text);
   opacity: 0;
   pointer-events: none;
-  transition: opacity var(--duration-base) var(--ease-standard);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: opacity 120ms linear;
 }
 
 .centred-header__search[data-open='true'] .centred-header__search-input {
   opacity: 1;
   pointer-events: auto;
+  transition: opacity 120ms linear 80ms; /* after the label has faded */
 }
 
 .centred-header__search-input:focus {
