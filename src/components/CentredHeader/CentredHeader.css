@@ -98,8 +98,7 @@
   gap: 28px;
 }
 
-.centred-header__item,
-.centred-header__search {
+.centred-header__item {
   display: block;
   font-size: var(--text-body-size);
   font-weight: var(--font-weight-medium);
@@ -111,16 +110,100 @@
 
 /* Hover, and held while the panel is open: dark red. */
 .centred-header__item:hover,
-.centred-header__item[aria-expanded='true'],
-.centred-header__search:hover {
+.centred-header__item[aria-expanded='true'] {
   color: var(--color-core-dark-red);
 }
 
+/*
+ * Search: a button that morphs into a field. Closed, the box is as wide as the
+ * button and has no border; open, it grows to the width of its cell (the free
+ * space beside the items) and shows a border. The label fades out as the
+ * placeholder fades in. Width is the only property that animates layout.
+ */
 .centred-header__search {
+  position: relative;
+  box-sizing: border-box;
+  width: 6.5rem;
+  max-width: 100%;
+  height: 48px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  transition:
+    width var(--duration-base) var(--ease-standard),
+    border-color var(--duration-base) var(--ease-standard);
+}
+
+.centred-header__search[data-open='true'] {
+  width: calc(100% - var(--space-6));
+  border-color: var(--color-core-navy);
+}
+
+.centred-header__search:focus-within {
+  border-color: var(--color-core-blue);
+}
+
+.centred-header__search-button {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  font-weight: var(--font-weight-regular);
+  padding: 0 0 0 var(--space-3);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  white-space: nowrap;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.centred-header__search:not([data-open='true']) .centred-header__search-button:hover {
+  color: var(--color-core-dark-red);
+}
+
+.centred-header__search-label {
+  transition: opacity var(--duration-fast) var(--ease-standard);
+}
+
+.centred-header__search[data-open='true'] .centred-header__search-label {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.centred-header__search-input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 0 var(--space-3) 0 calc(var(--space-3) + 24px + var(--space-2));
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: var(--text-body-size);
+  color: var(--color-text);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--duration-base) var(--ease-standard);
+}
+
+.centred-header__search[data-open='true'] .centred-header__search-input {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.centred-header__search-input:focus {
+  outline: none; /* the box shows focus with its border; the ring is on the box */
+}
+
+.centred-header__search:focus-within {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.centred-header__search-input::placeholder {
+  color: var(--color-text-muted);
 }
 
 .centred-header__glyph {

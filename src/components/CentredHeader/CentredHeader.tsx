@@ -50,6 +50,9 @@ export function CentredHeader({
   minHeight,
 }: CentredHeaderProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
+  const [searching, setSearching] = useState(false)
+  const searchInput = useRef<HTMLInputElement>(null)
+  const searchButton = useRef<HTMLButtonElement>(null)
   const rootRef = useRef<HTMLElement>(null)
   const buttonRefs = useRef<(HTMLButtonElement | null)[]>([])
   const panelId = useId()
@@ -77,11 +80,60 @@ export function CentredHeader({
     }
   }, [openIndex])
 
+  function openSearch() {
+    setOpenIndex(null)
+    setSearching(true)
+    // The field is inert until it is open, so focus it once the state has applied.
+    requestAnimationFrame(() => searchInput.current?.focus())
+  }
+
+  function closeSearch(returnFocus: boolean) {
+    setSearching(false)
+    if (returnFocus) searchButton.current?.focus()
+  }
+
+  // The Search button morphs into a field: the label becomes the placeholder and the box grows.
   const searchLink = (
-    <a className="centred-header__search" href={search.href}>
-      <Glyph className="centred-header__glyph" src={iconSearch} width={24} height={23} />
-      {search.title}
-    </a>
+    <form
+      className="centred-header__search"
+      role="search"
+      action={search.href}
+      data-open={searching}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          event.stopPropagation()
+          closeSearch(true)
+        }
+      }}
+      onBlur={(event) => {
+        // Leaving an empty field puts the button back.
+        if (!event.currentTarget.contains(event.relatedTarget) && !searchInput.current?.value) closeSearch(false)
+      }}
+    >
+      <button
+        type={searching ? 'submit' : 'button'}
+        ref={searchButton}
+        className="centred-header__search-button"
+        aria-label={searching ? `${search.title} the site` : undefined}
+        aria-expanded={searching ? undefined : false}
+        onClick={searching ? undefined : openSearch}
+      >
+        <Glyph className="centred-header__glyph" src={iconSearch} width={24} height={23} />
+        <span className="centred-header__search-label" aria-hidden={searching}>
+          {search.title}
+        </span>
+      </button>
+      <input
+        ref={searchInput}
+        className="centred-header__search-input"
+        type="search"
+        name="q"
+        placeholder={`${search.title} Horizon Power`}
+        aria-label={search.title}
+        autoComplete="off"
+        tabIndex={searching ? 0 : -1}
+      />
+    </form>
   )
   const loginLink = (
     <a className="centred-header__login" href={login.href}>
@@ -131,7 +183,10 @@ export function CentredHeader({
                   className="centred-header__item"
                   aria-expanded={openIndex === index}
                   aria-controls={panelId}
-                  onClick={() => setOpenIndex(openIndex === index ? null : index)}
+                  onClick={() => {
+                    setSearching(false)
+                    setOpenIndex(openIndex === index ? null : index)
+                  }}
                 >
                   {item.title}
                 </button>

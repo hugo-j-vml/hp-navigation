@@ -121,7 +121,7 @@ export default function App() {
       />
 
       {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
-      <div onClickCapture={showLinkTarget}>
+      <div onClickCapture={showLinkTarget} onSubmitCapture={(event) => event.preventDefault()}>
         {variant in centredVariants && isDesktop ? (
           <CentredHeader
             {...centredHeaderBase}
