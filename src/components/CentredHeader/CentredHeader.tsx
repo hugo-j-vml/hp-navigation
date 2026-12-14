@@ -191,7 +191,8 @@ export function CentredHeader({
                   {emergency.cta.title}
                 </a>
               </div>
-              <div className="centred-header__emergency-block centred-header__emergency-block--danger">
+              <hr className="centred-header__rule" />
+              <div className="centred-header__emergency-block">
                 <h3>{emergency.danger.title}</h3>
                 <p>{emergency.danger.text}</p>
                 <a className="centred-header__phone" href={emergency.danger.phoneHref}>

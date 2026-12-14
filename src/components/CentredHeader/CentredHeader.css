@@ -300,10 +300,9 @@
 
 /* The fault line: half the content width, so it is the first thing seen and one click from the bar. */
 .centred-header__emergency {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: var(--space-4);
+  display: grid;
+  /* the middle row takes any spare height and the divider sits in the middle of it */
+  grid-template-rows: auto minmax(var(--space-8), 1fr) auto;
   box-sizing: border-box;
   padding: var(--space-6);
   background: var(--color-core-navy);
@@ -338,9 +337,12 @@
   white-space: nowrap;
 }
 
-/* Second block, under a divider: same type as the first. */
-.centred-header__emergency-block--danger {
-  padding-top: var(--space-4);
+.centred-header__rule {
+  align-self: center;
+  width: 100%;
+  height: 0;
+  margin: 0;
+  border: 0;
   border-top: 1px solid rgba(255, 255, 255, 0.3);
 }
 
