@@ -144,7 +144,7 @@ export function CentredHeader({
       </div>
 
       <div id={panelId} className="centred-header__panel" data-open={open} inert={!open}>
-        <div className="centred-header__content">
+        <div className="centred-header__content" data-emergency={showEmergency}>
           {flat ? (
             <ul className="centred-header__flat">
               {groups.map((g) => (
@@ -180,15 +180,23 @@ export function CentredHeader({
 
           {showEmergency ? (
             <aside className="centred-header__emergency" aria-label={emergency.title}>
-              <Glyph className="centred-header__glyph" src={iconOutage} width={28} height={28} />
-              <h3>{emergency.title}</h3>
-              <p>{emergency.text}</p>
-              <a className="centred-header__phone" href={emergency.phoneHref}>
-                {emergency.phone}
-              </a>
-              <a className="centred-header__emergency-cta" href={emergency.cta.href}>
-                {emergency.cta.title}
-              </a>
+              <div className="centred-header__emergency-main">
+                <Glyph className="centred-header__glyph" src={iconOutage} width={32} height={32} />
+                <h3>{emergency.title}</h3>
+                <p>{emergency.text}</p>
+                <a className="centred-header__phone" href={emergency.phoneHref}>
+                  {emergency.phone}
+                </a>
+              </div>
+              <div className="centred-header__emergency-foot">
+                <p className="centred-header__danger">
+                  {emergency.danger.text}{' '}
+                  <a href={emergency.danger.phoneHref}>{emergency.danger.phone}</a>.
+                </p>
+                <a className="centred-header__emergency-cta" href={emergency.cta.href}>
+                  {emergency.cta.title}
+                </a>
+              </div>
             </aside>
           ) : (
             <a className="centred-header__featured" href={card.cta.href}>

@@ -29,6 +29,7 @@ export const centredHeaderBase: Omit<CentredHeaderProps, 'items' | 'utilities' |
     text: 'Call our faults and emergencies line.',
     phone: '13 23 51',
     phoneHref: 'tel:132351',
+    danger: { text: 'If anyone is injured or in danger, call', phone: '000', phoneHref: 'tel:000' },
     cta: { title: 'Report a fault online', href: '/outages-and-safety/report-a-fault' },
   },
 }

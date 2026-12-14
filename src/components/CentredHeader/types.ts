@@ -34,7 +34,8 @@ export interface CentredHeaderProps {
   featuredByHref?: Record<string, FeaturedCard>
   /**
    * Replaces the featured card in the panel of one item (the faults and
-   * outages item), so the fault line is one click from the bar.
+   * outages item), so the fault line is one click from the bar. It takes half
+   * of the content width, with the item's links in the other half.
    */
   emergency: {
     /** `href` of the level 1 item whose panel shows this module. */
@@ -45,6 +46,8 @@ export interface CentredHeaderProps {
     phone: string
     phoneHref: string
     cta: UtilityLink
+    /** Safety note shown under the phone number: `text`, then `phone` as a link, then a full stop. */
+    danger: { text: string; phone: string; phoneHref: string }
   }
   /**
    * Minimum panel height (any CSS length). Size it to the tallest panel in the

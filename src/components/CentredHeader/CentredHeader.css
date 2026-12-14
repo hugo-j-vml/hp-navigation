@@ -170,7 +170,7 @@
   transition-delay: 0s;
 }
 
-/* Columns on the left, one 300px module on the right. */
+/* Columns on the left, one 300px module on the right. The emergency module takes half. */
 .centred-header__content {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 300px;
@@ -181,6 +181,10 @@
   max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
   margin: 0 auto;
   padding: 48px var(--nav-gutter) 56px;
+}
+
+.centred-header__content[data-emergency='true'] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .centred-header__columns {
@@ -238,6 +242,16 @@
   align-self: start;
 }
 
+.centred-header__content[data-emergency='true'] .centred-header__flat {
+  gap: 24px 40px;
+}
+
+@media (max-width: 1199px) {
+  .centred-header__content[data-emergency='true'] .centred-header__flat {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .centred-header__flat a {
   display: block;
   font-size: var(--text-body-size);
@@ -284,44 +298,65 @@
   font-weight: var(--font-weight-semibold);
 }
 
-/* The fault line: big and easy to see, so it is one click from the bar. */
+/* The fault line: half the content width, so it is the first thing seen and one click from the bar. */
 .centred-header__emergency {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-3);
+  justify-content: space-between;
+  gap: var(--space-6);
   box-sizing: border-box;
-  padding: var(--space-6);
+  padding: var(--space-8);
   background: var(--color-core-navy);
   color: var(--color-neutral-white);
 }
 
+.centred-header__emergency-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
 .centred-header__emergency h3 {
   margin: 0;
-  font-size: var(--text-body-lg-size);
+  font-size: 1.5rem; /* 24 */
   font-weight: var(--font-weight-semibold);
-  line-height: var(--text-body-lg-line);
+  line-height: 2rem;
 }
 
 .centred-header__emergency p {
   margin: 0;
-  font-size: var(--text-body-size);
-  line-height: var(--text-body-line);
+  font-size: var(--text-body-lg-size);
+  line-height: var(--text-body-lg-line);
 }
 
 .centred-header__phone {
-  font-size: 2.5rem;
+  margin-top: var(--space-2);
+  font-size: 4rem;
   font-weight: var(--font-weight-semibold);
   line-height: 1.1;
   letter-spacing: 0.01em;
   white-space: nowrap;
 }
 
+.centred-header__emergency-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Safety note: the 000 number is bold and underlined-free like other links, but stands out. */
+.centred-header__danger a {
+  font-weight: var(--font-weight-semibold);
+}
+
 .centred-header__emergency-cta {
   display: inline-flex;
   align-items: center;
   height: 48px;
-  margin-top: var(--space-2);
   padding: 0 var(--space-4);
   border-radius: 4px;
   background: var(--color-core-orange);

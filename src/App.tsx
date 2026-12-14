@@ -33,7 +33,7 @@ const simpleVariants: Record<string, { label: string; ia: string; desktopColumns
 /** Variants that use the "centred" design (desktop only so far). */
 const centredVariants: Record<string, { label: string; ia: string; utilities: 'with-items' | 'with-logo'; minHeight: string }> = {
   'audience-centred': { label: 'Audience-led, centred design', ia: 'audience', utilities: 'with-items', minHeight: '33.5rem' },
-  'problem-led-centred': { label: 'Problem-led, centred design', ia: 'problem-led', utilities: 'with-logo', minHeight: '31rem' },
+  'problem-led-centred': { label: 'Problem-led, centred design', ia: 'problem-led', utilities: 'with-logo', minHeight: '32rem' },
 }
 
 /** Variants that use the "tiles" design (simple bar, tile grid menu). */
