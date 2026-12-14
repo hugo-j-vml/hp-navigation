@@ -102,27 +102,23 @@
   color: var(--color-core-dark-red);
 }
 
-/* ---- Shared links (sit in the switcher row, after a divider) ---------- */
+/* ---- Shared links (same look as the tabs, in the same row) ------------- */
 
 .tiles-header__shared {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  margin-left: var(--space-4);
-  padding-left: var(--space-6);
-  border-left: 1px solid var(--color-neutral-black-20);
 }
 
 .tiles-header__shared-link {
-  display: flex;
   flex: none;
-  align-items: center;
-  gap: var(--space-1);
   padding: 10px var(--space-4);
+  border-radius: 8px;
   font-size: var(--text-body-size);
   line-height: var(--text-body-line);
-  font-weight: var(--font-weight-semibold);
+  color: var(--color-core-navy);
   white-space: nowrap;
+  transition: background-color var(--duration-fast) var(--ease-standard);
 }
 
 /* ---- Rail switcher (many topics): list on the left, tiles on the right -- */

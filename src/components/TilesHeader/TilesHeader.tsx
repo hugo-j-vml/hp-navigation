@@ -1,7 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import type { KeyboardEvent } from 'react'
 import type { NavNode } from '../../types/navigation'
-import chevronRight from '../../assets/nav/chevron-right.svg'
 import iconClose from '../../assets/nav/icon-close.svg'
 import iconLogin from '../../assets/simple/icon-login.svg'
 import iconMenu from '../../assets/simple/icon-menu.svg'
@@ -157,7 +156,6 @@ export function TilesHeader({
                 {shared.map((item) => (
                   <a key={item.href} className="tiles-header__shared-link" href={item.href}>
                     {item.title}
-                    <img src={chevronRight} alt="" width={20} height={20} />
                   </a>
                 ))}
               </div>

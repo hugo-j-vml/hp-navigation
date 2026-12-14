@@ -297,8 +297,8 @@ Switcher by IA (the `tabStyle` prop):
 
 - Audience-led: `pills`. The three audiences (Home, Business, Contractors &
   installers) are a row of pills. The other level 1 items (Our community,
-  Outages & safety) sit in the same row after a thin vertical divider, as links
-  with a chevron (they navigate; they are not tabs). On tablet and mobile the
+  Outages & safety) sit in the same row, styled exactly like the pills (no divider,
+  no chevron). They are plain links that navigate, not tabs. On tablet and mobile the
   row scrolls sideways and nothing wraps.
 - Problem-led: `rail`. Seven topics are too many for a row without wrapping, so
   they are a vertical list on the left (280px) and the tiles are two columns on
