@@ -35,7 +35,7 @@
   color: var(--color-text);
 }
 
-.centred-header :is(a, button):focus-visible {
+.centred-header :is(a, button):not(.centred-header__search-button):focus-visible {
   outline: 2px solid var(--color-focus);
   outline-offset: 2px;
 }
@@ -140,7 +140,8 @@
 }
 
 .centred-header__search:focus-within {
-  border-color: var(--color-core-blue);
+  border-color: var(--color-focus);
+  box-shadow: inset 0 0 0 1px var(--color-focus); /* thickens the one border, no second ring */
 }
 
 .centred-header__search-button {
@@ -195,11 +196,6 @@
 
 .centred-header__search-input:focus {
   outline: none; /* the box shows focus with its border; the ring is on the box */
-}
-
-.centred-header__search:focus-within {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
 }
 
 .centred-header__search-input::placeholder {
@@ -452,4 +448,10 @@
   opacity: 1;
   visibility: visible;
   transition-delay: 0s;
+}
+
+/* Closed Search button: normal focus ring. Open, the field's own border shows focus. */
+.centred-header__search:not([data-open='true']) .centred-header__search-button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
 }
