@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import type { KeyboardEvent } from 'react'
 import type { NavNode } from '../../types/navigation'
+import { Glyph } from '../SimpleHeader/Glyph'
 import iconClose from '../../assets/nav/icon-close.svg'
 import iconLogin from '../../assets/simple/icon-login.svg'
 import iconMenu from '../../assets/simple/icon-menu.svg'
@@ -101,28 +102,28 @@ export function TilesHeader({
           >
             <span className="simple-header__icon">
               {open ? (
-                <img src={iconClose} alt="" width={18} height={18} />
+                <Glyph src={iconClose} width={18} height={18} />
               ) : (
-                <img className="simple-header__menu-icon" src={iconMenu} alt="" width={21} height={12} />
+                <Glyph className="simple-header__menu-icon" src={iconMenu} width={21} height={12} />
               )}
             </span>
             <span className="simple-header__label simple-header__label--menu">{menuLabel}</span>
           </button>
           <a className="simple-header__action" href={login.href}>
-            <span className="simple-header__icon">
-              <img src={iconLogin} alt="" width={32} height={32} />
+            <span className="simple-header__icon simple-header__icon--small">
+              <Glyph src={iconLogin} width={28} height={28} />
             </span>
             <span className="simple-header__label">{login.title}</span>
           </a>
           <a className="simple-header__action" href={search.href}>
-            <span className="simple-header__icon">
-              <img src={iconSearch} alt="" width={26} height={25} />
+            <span className="simple-header__icon simple-header__icon--small">
+              <Glyph src={iconSearch} width={23} height={22} />
             </span>
             <span className="simple-header__label">{search.title}</span>
           </a>
           <a className="simple-header__action" href={outages.href}>
-            <span className="simple-header__icon">
-              <img src={iconOutage} alt="" width={32} height={32} />
+            <span className="simple-header__icon simple-header__icon--small">
+              <Glyph src={iconOutage} width={28} height={28} />
             </span>
             <span className="simple-header__label simple-header__label--full">{outages.title}</span>
             <span className="simple-header__label simple-header__label--short">{outages.shortTitle}</span>

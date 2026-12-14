@@ -228,6 +228,10 @@ four items with an icon, 8px gap and 20px side padding: Menu (button), Log in,
 Search, and the fault line "Outages: 13 23 51" (all four labels 16px). The Menu icon is
 nudged up 1px so it lines up with its label. Nothing wraps. Text goes navy to dark red on hover, with no underline.
 While the menu is open the Menu icon becomes a close icon.
+Icons take the label's colour (CSS mask filled with `currentColor`), so on hover
+the icon and label both go dark red, and the Menu item stays dark red while the
+menu is open. Login, Search and Outages icons are 28px (Search 23x22), a touch
+smaller than the 32px box before; the hamburger and close icons keep their size.
 
 Mega menu: opens under the bar on click of Menu, full width, with the page
 dimmed and blurred behind it. Content is limited to 1200px. It reveals the IA
