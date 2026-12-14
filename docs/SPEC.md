@@ -225,8 +225,8 @@ The same component shows the audience-led or the problem-led IA.
 
 Bar: 88px high, content no wider than 1200px. Logo on the left. On the right,
 four items with an icon, 8px gap and 20px side padding: Menu (button), Log in,
-Search, and the fault line "Faults & outages: 13 23 51" (14px text; the rest
-16px). Nothing wraps. Text goes navy to dark red on hover, with no underline.
+Search, and the fault line "Outages: 13 23 51" (all four labels 16px). The Menu icon is
+nudged up 1px so it lines up with its label. Nothing wraps. Text goes navy to dark red on hover, with no underline.
 While the menu is open the Menu icon becomes a close icon.
 
 Mega menu: opens under the bar on click of Menu, full width, with the page

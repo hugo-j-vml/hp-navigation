@@ -77,9 +77,9 @@
   white-space: nowrap;
 }
 
-.simple-header__action--small {
-  font-size: 0.875rem;
-  line-height: 20px;
+/* Optical alignment: the menu icon sits 1px high against its label. */
+.simple-header__icon img.simple-header__menu-icon {
+  transform: translateY(-1px);
 }
 
 .simple-header__icon {
@@ -282,11 +282,6 @@
 
   .simple-header__label--short {
     display: inline;
-  }
-
-  .simple-header__action--small {
-    font-size: var(--text-body-size);
-    line-height: 22px;
   }
 }
 

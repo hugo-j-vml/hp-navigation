@@ -103,7 +103,7 @@ export function TilesHeader({
               {open ? (
                 <img src={iconClose} alt="" width={18} height={18} />
               ) : (
-                <img src={iconMenu} alt="" width={21} height={12} />
+                <img className="simple-header__menu-icon" src={iconMenu} alt="" width={21} height={12} />
               )}
             </span>
             <span className="simple-header__label simple-header__label--menu">{menuLabel}</span>
@@ -120,7 +120,7 @@ export function TilesHeader({
             </span>
             <span className="simple-header__label">{search.title}</span>
           </a>
-          <a className="simple-header__action simple-header__action--small" href={outages.href}>
+          <a className="simple-header__action" href={outages.href}>
             <span className="simple-header__icon">
               <img src={iconOutage} alt="" width={32} height={32} />
             </span>
