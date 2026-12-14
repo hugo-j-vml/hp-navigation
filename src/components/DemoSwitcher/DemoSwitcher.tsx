@@ -2,19 +2,40 @@ import { useEffect, useId, useRef, useState } from 'react'
 import type { KeyboardEvent } from 'react'
 import './DemoSwitcher.css'
 
-interface Props {
-  title: string
-  options: { value: string; label: string }[]
+interface Option {
+  value: string
+  label: string
+}
+
+interface Field {
+  label: string
+  options: Option[]
   value: string
   onChange: (value: string) => void
+  /** Greyed out and not openable (e.g. the control has only one IA). */
+  disabled?: boolean
 }
 
 /**
- * Demo only: floating variant chooser. A custom listbox rather than a native
- * <select>, because browsers draw native pickers at a fixed small size in
- * device emulation. Not part of the header components.
+ * Demo only: floating variant chooser with one dropdown per field (layout,
+ * IA type). Custom listboxes rather than native <select>s, because browsers
+ * draw native pickers at a fixed small size in device emulation. Not part of
+ * the header components.
  */
-export function DemoSwitcher({ title, options, value, onChange }: Props) {
+export function DemoSwitcher({ title, fields }: { title: string; fields: Field[] }) {
+  return (
+    <div className="demo-switcher">
+      <p className="demo-switcher__title">{title}</p>
+      <div className="demo-switcher__fields">
+        {fields.map((field) => (
+          <Dropdown key={field.label} {...field} />
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function Dropdown({ label, options, value, onChange, disabled }: Field) {
   const id = useId()
   const root = useRef<HTMLDivElement>(null)
   const list = useRef<HTMLUListElement>(null)
@@ -65,10 +86,9 @@ export function DemoSwitcher({ title, options, value, onChange }: Props) {
   }
 
   return (
-    <div className="demo-switcher" ref={root}>
-      <p className="demo-switcher__title">{title}</p>
+    <div className="demo-switcher__field" ref={root}>
       <span className="demo-switcher__label" id={`${id}-label`}>
-        Variant
+        {label}
       </span>
       <button
         type="button"
@@ -77,6 +97,7 @@ export function DemoSwitcher({ title, options, value, onChange }: Props) {
         aria-expanded={open}
         aria-labelledby={`${id}-label ${id}-button`}
         id={`${id}-button`}
+        disabled={disabled}
         onClick={() => (open ? setOpen(false) : show())}
       >
         {current.label}

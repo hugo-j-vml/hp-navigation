@@ -42,38 +42,46 @@ const tilesVariants: Record<string, { label: string; props: typeof tilesAudience
   'problem-led-tiles': { label: 'Problem-led, tiles design', props: tilesProblemLedProps },
 }
 
-const allLabels: Record<string, string> = {
-  ...Object.fromEntries(Object.entries(iaVariants).map(([key, v]) => [key, v.label])),
-  ...Object.fromEntries(Object.entries(simpleVariants).map(([key, v]) => [key, v.label])),
-  ...Object.fromEntries(Object.entries(centredVariants).map(([key, v]) => [key, v.label])),
-  ...Object.fromEntries(Object.entries(tilesVariants).map(([key, v]) => [key, v.label])),
+/** The two dropdowns in the chooser. A variant key is the IA plus the layout. */
+const layouts = [
+  { value: 'control', label: 'Control (current site)' },
+  { value: 'simple', label: 'Simple' },
+  { value: 'centred', label: 'Centred' },
+  { value: 'tiles', label: 'Tiles' },
+  { value: 'legacy', label: 'Legacy design' },
+]
+const iaTypes = [
+  { value: 'audience', label: 'Audience-led' },
+  { value: 'problem-led', label: 'Problem-led' },
+]
+
+/** Variant key (also the ?ia= value) for a layout and IA. The legacy designs use the bare IA name. */
+function variantKey(layout: string, ia: string): string {
+  if (layout === 'control') return 'control'
+  return layout === 'legacy' ? ia : `${ia}-${layout}`
 }
 
-/** Order in the chooser: control first, the designed variants, then the plain audience-led and problem-led. */
-const variantOrder = [
-  'control',
-  'audience-simple',
-  'problem-led-simple',
-  'audience-centred',
-  'problem-led-centred',
-  'audience-tiles',
-  'problem-led-tiles',
-  'audience',
-  'problem-led',
-]
-const variantLabels: Record<string, string> = Object.fromEntries(
-  variantOrder.filter((key) => key in allLabels).map((key) => [key, allLabels[key]]),
-)
+/** The layout and IA a variant key stands for. */
+function splitKey(key: string): { layout: string; ia: string } {
+  if (key === 'control') return { layout: 'control', ia: 'audience' }
+  for (const layout of ['simple', 'centred', 'tiles']) {
+    if (key.endsWith(`-${layout}`)) return { layout, ia: key.slice(0, -layout.length - 1) }
+  }
+  return { layout: 'legacy', ia: key }
+}
+
+const validKeys = new Set(layouts.flatMap((l) => iaTypes.map((i) => variantKey(l.value, i.value))))
 
 /** Reads ?ia=audience etc. so a specific variant can be shared as a link. */
 function initialVariant(): string {
   const requested = new URLSearchParams(window.location.search).get('ia')
-  return requested && requested in variantLabels ? requested : DEFAULT_VARIANT
+  return requested && validKeys.has(requested) ? requested : DEFAULT_VARIANT
 }
 
 export default function App() {
   const [variant, setVariant] = useState(initialVariant)
   const isDesktop = useMediaQuery(DESKTOP_QUERY)
+  const { layout, ia } = splitKey(variant)
 
   function choose(next: string) {
     setVariant(next)
@@ -95,9 +103,21 @@ export default function App() {
       {/* Demo controls only: not part of the header components. */}
       <DemoSwitcher
         title="Horizon Power navigation prototypes"
-        options={Object.entries(variantLabels).map(([value, label]) => ({ value, label }))}
-        value={variant}
-        onChange={choose}
+        fields={[
+          {
+            label: 'Layout',
+            options: layouts,
+            value: layout,
+            onChange: (next) => choose(variantKey(next, ia)),
+          },
+          {
+            label: 'IA type',
+            options: layout === 'control' ? [{ value: 'control', label: 'Current site IA' }] : iaTypes,
+            value: layout === 'control' ? 'control' : ia,
+            onChange: (next) => choose(variantKey(layout, next)),
+            disabled: layout === 'control',
+          },
+        ]}
       />
 
       {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
