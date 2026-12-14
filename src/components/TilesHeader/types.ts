@@ -11,12 +11,10 @@ export type TileIcon =
 
 export interface TilesHeaderProps extends Omit<SimpleHeaderProps, 'sections'> {
   /**
-   * The switcher at the top of the menu (for the audience-led IA, the
-   * audiences). Each one's `children` become the tiles.
+   * The switcher at the top of the menu (for the audience-led IA, every
+   * level 1 item). Each one's `children` become the tiles.
    */
   tabs: NavNode[]
-  /** Extra level 1 links shown under the tiles whichever tab is chosen. */
-  shared?: NavNode[]
   /**
    * How the switcher looks. "pills" is a row, suited to a few short labels.
    * "rail" is a vertical list beside the tiles, suited to many.

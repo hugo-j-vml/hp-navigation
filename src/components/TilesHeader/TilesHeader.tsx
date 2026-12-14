@@ -37,7 +37,6 @@ function summary(node: NavNode): string | undefined {
 export function TilesHeader({
   logo,
   tabs,
-  shared = [],
   tabStyle,
   iconFor,
   menuLabel,
@@ -153,15 +152,6 @@ export function TilesHeader({
                 </button>
               ))}
             </div>
-            {shared.length > 0 && (
-              <div className="tiles-header__shared">
-                {shared.map((item) => (
-                  <a key={item.href} className="tiles-header__shared-link" href={item.href}>
-                    {item.title}
-                  </a>
-                ))}
-              </div>
-            )}
           </div>
 
           <div

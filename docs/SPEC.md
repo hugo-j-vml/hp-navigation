@@ -282,7 +282,7 @@ the right, and how the fault line should look on mobile.
 
 ## 1f. Tiles header (tile grid menu)
 
-**Fixed height.** The panel never changes height between tabs. Desktop has a minimum height (31.5rem for pills, 31rem for the rail, sized to the tallest tab). Below 1024px the panel always fills the screen under the bar and scrolls if the content is taller.
+**Fixed height.** The panel never changes height between tabs. Desktop has a minimum height (34rem for pills, 31rem for the rail, sized to the tallest tab). Below 1024px the panel always fills the screen under the bar and scrolls if the content is taller.
 
 **Icons.** Every tile icon is exported from the design system's `icons` component set (32px, navy), stored in `src/assets/tiles/` and named after the design system icon. No icon is drawn for the prototype. Which icon a tile gets is a keyword placeholder (`ICON_RULES` in `src/fixtures/tilesHeader.ts`); in production the CMS would supply it.
 
@@ -313,11 +313,10 @@ CMS label changes still fit.
 
 Switcher by IA (the `tabStyle` prop):
 
-- Audience-led: `pills`. The three audiences (Home, Business, Contractors &
-  installers) are a row of pills. The other level 1 items (Our community,
-  Outages & safety) sit in the same row, styled exactly like the pills (no divider,
-  no chevron). They are plain links that navigate, not tabs. On tablet and mobile the
-  row scrolls sideways and nothing wraps.
+- Audience-led: `pills`. All five level 1 items (Home, Business, Contractors &
+  installers, Our community, Outages & safety) are tabs in one row, styled
+  alike; each shows its own children as tiles. On tablet and mobile the row
+  scrolls sideways and nothing wraps.
 - Problem-led: `rail`. Seven topics are too many for a row without wrapping, so
   they are a vertical list on the left (280px) and the tiles are two columns on
   the right. Below 1024px the rail becomes a row that scrolls sideways.

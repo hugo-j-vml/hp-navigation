@@ -12,12 +12,12 @@
   padding: var(--space-8) var(--nav-gutter);
   /* Fixed minimum height so the menu does not jump when a tab or tile text
      changes the content height. Sized to the tallest tab (audience-led). */
-  min-height: 31.5rem;
+  min-height: 34rem;
 }
 
 /* ---- Switcher --------------------------------------------------------- */
 
-/* One row: the tabs, then (audience-led only) the links shared by everyone. */
+/* One row of tabs (a column list for the rail). */
 .tiles-header__switcher {
   display: flex;
   align-items: center;
@@ -63,8 +63,7 @@
   font-weight: var(--font-weight-semibold);
 }
 
-.tiles-header__tab:hover,
-.tiles-header__shared-link:hover {
+.tiles-header__tab:hover {
   color: var(--color-core-dark-red);
 }
 
@@ -117,25 +116,6 @@
 
 .tiles-header__tile:hover .tiles-header__title {
   color: var(--color-core-dark-red);
-}
-
-/* ---- Shared links (same look as the tabs, in the same row) ------------- */
-
-.tiles-header__shared {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-
-.tiles-header__shared-link {
-  flex: none;
-  padding: 10px var(--space-4);
-  border-radius: 8px;
-  font-size: var(--text-body-size);
-  line-height: var(--text-body-line);
-  color: var(--color-core-navy);
-  white-space: nowrap;
-  transition: background-color var(--duration-fast) var(--ease-standard);
 }
 
 /* ---- Rail switcher (many topics): list on the left, tiles on the right -- */
@@ -205,7 +185,7 @@
     font-weight: var(--font-weight-semibold);
   }
 
-  /* Tabs and shared links scroll sideways together (nothing wraps). */
+  /* The tabs scroll sideways if they do not fit (nothing wraps). */
   .tiles-header__switcher {
     overflow-x: auto;
     scrollbar-width: none;

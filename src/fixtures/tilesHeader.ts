@@ -22,16 +22,13 @@ function iconFor(node: NavNode): TileIcon {
   return ICON_RULES.find(([pattern]) => pattern.test(node.title))?.[1] ?? 'doc'
 }
 
-const AUDIENCE_TITLES = ['Home', 'Business', 'Contractors & installers']
-
-type Base = Omit<TilesHeaderProps, 'tabs' | 'shared' | 'tabStyle' | 'iconFor'>
+type Base = Omit<TilesHeaderProps, 'tabs' | 'tabStyle' | 'iconFor'>
 const { logo, menuLabel, login, search, outages }: Base = simpleHeaderBase
 
-/** Audience-led IA: audiences are the pills; the other level 1 items are shared links. */
+/** Audience-led IA: every level 1 item is a pill (audiences, then Our community and Outages & safety). */
 export const tilesAudienceProps: TilesHeaderProps = {
   logo, menuLabel, login, search, outages, iconFor,
-  tabs: audience.filter((n) => AUDIENCE_TITLES.includes(n.title)),
-  shared: audience.filter((n) => !AUDIENCE_TITLES.includes(n.title)),
+  tabs: audience,
   tabStyle: 'pills',
 }
 
