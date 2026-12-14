@@ -12,15 +12,22 @@
   padding: var(--space-8) var(--nav-gutter);
   /* Fixed minimum height so the menu does not jump when a tab or tile text
      changes the content height. Sized to the tallest tab (audience-led). */
-  min-height: 36.5rem;
+  min-height: 31.5rem;
 }
 
 /* ---- Switcher --------------------------------------------------------- */
 
+/* One row: the tabs, then (audience-led only) the links shared by everyone. */
+.tiles-header__switcher {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+
 .tiles-header__tabs {
   display: flex;
   gap: var(--space-2);
-  margin-bottom: var(--space-8);
 }
 
 .tiles-header__tab {
@@ -95,27 +102,27 @@
   color: var(--color-core-dark-red);
 }
 
-/* ---- Shared links ----------------------------------------------------- */
+/* ---- Shared links (sit in the switcher row, after a divider) ---------- */
 
 .tiles-header__shared {
   display: flex;
   align-items: center;
-  gap: var(--space-8) calc(var(--space-8) + var(--space-2));
-  margin-top: var(--space-8);
-  padding-top: var(--space-6);
-  border-top: 1px solid var(--color-neutral-black-20);
-}
-
-.tiles-header__shared-label {
-  font-size: 0.875rem;
-  color: #4d6075;
+  gap: var(--space-2);
+  margin-left: var(--space-4);
+  padding-left: var(--space-6);
+  border-left: 1px solid var(--color-neutral-black-20);
 }
 
 .tiles-header__shared-link {
   display: flex;
+  flex: none;
   align-items: center;
   gap: var(--space-1);
+  padding: 10px var(--space-4);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
   font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
 }
 
 /* ---- Rail switcher (many topics): list on the left, tiles on the right -- */
@@ -127,10 +134,14 @@
   min-height: 31rem; /* tallest topic in the rail layout */
 }
 
+.tiles-header__inner[data-tab-style='rail'] .tiles-header__switcher {
+  margin-bottom: 0;
+}
+
 .tiles-header__inner[data-tab-style='rail'] .tiles-header__tabs {
   flex-direction: column;
   gap: var(--space-1);
-  margin-bottom: 0;
+  width: 100%;
 }
 
 .tiles-header__inner[data-tab-style='rail'] .tiles-header__tab {
@@ -159,9 +170,13 @@
     display: block;
   }
 
+  .tiles-header__inner[data-tab-style='rail'] .tiles-header__switcher {
+    margin-bottom: var(--space-8);
+  }
+
   .tiles-header__inner[data-tab-style='rail'] .tiles-header__tabs {
     flex-direction: row;
-    margin-bottom: var(--space-8);
+    width: auto;
   }
 
   .tiles-header__inner[data-tab-style='rail'] .tiles-header__tab {
@@ -176,7 +191,8 @@
     font-weight: var(--font-weight-semibold);
   }
 
-  .tiles-header__tabs {
+  /* Tabs and shared links scroll sideways together (nothing wraps). */
+  .tiles-header__switcher {
     overflow-x: auto;
     scrollbar-width: none;
   }
@@ -199,7 +215,7 @@
     padding: var(--space-4) var(--space-4) var(--space-6);
   }
 
-  .tiles-header__tabs {
+  .tiles-header__switcher {
     margin-bottom: var(--space-4);
   }
 
@@ -212,12 +228,6 @@
   .tiles-header__tile {
     padding: var(--space-4);
     gap: var(--space-2);
-  }
-
-  .tiles-header__shared {
-    flex-wrap: wrap;
-    gap: var(--space-3) var(--space-6);
-    margin-top: var(--space-6);
   }
 
   .simple-header__panel:has(.tiles-header__inner) {

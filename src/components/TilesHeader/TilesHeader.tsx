@@ -133,23 +133,35 @@ export function TilesHeader({
 
       <div id={panelId} className="simple-header__panel" data-open={open} inert={!open}>
         <div className="tiles-header__inner" data-tab-style={tabStyle}>
-          <div className="tiles-header__tabs" role="tablist" aria-label="Menu sections">
-            {tabs.map((item, index) => (
-              <button
-                key={item.href}
-                type="button"
-                role="tab"
-                id={`${panelId}-tab-${index}`}
-                aria-selected={index === tabIndex}
-                aria-controls={`${panelId}-tiles`}
-                tabIndex={index === tabIndex ? 0 : -1}
-                className="tiles-header__tab"
-                onClick={() => setTabIndex(index)}
-                onKeyDown={(e) => onTabKeyDown(e, index)}
-              >
-                {item.title}
-              </button>
-            ))}
+          <div className="tiles-header__switcher">
+            <div className="tiles-header__tabs" role="tablist" aria-label="Menu sections">
+              {tabs.map((item, index) => (
+                <button
+                  key={item.href}
+                  type="button"
+                  role="tab"
+                  id={`${panelId}-tab-${index}`}
+                  aria-selected={index === tabIndex}
+                  aria-controls={`${panelId}-tiles`}
+                  tabIndex={index === tabIndex ? 0 : -1}
+                  className="tiles-header__tab"
+                  onClick={() => setTabIndex(index)}
+                  onKeyDown={(e) => onTabKeyDown(e, index)}
+                >
+                  {item.title}
+                </button>
+              ))}
+            </div>
+            {shared.length > 0 && (
+              <div className="tiles-header__shared">
+                {shared.map((item) => (
+                  <a key={item.href} className="tiles-header__shared-link" href={item.href}>
+                    {item.title}
+                    <img src={chevronRight} alt="" width={20} height={20} />
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
 
           <div
@@ -172,18 +184,6 @@ export function TilesHeader({
                 )
               })}
             </ul>
-
-            {shared.length > 0 && (
-              <div className="tiles-header__shared">
-                <span className="tiles-header__shared-label">Also for everyone</span>
-                {shared.map((item) => (
-                  <a key={item.href} className="tiles-header__shared-link" href={item.href}>
-                    {item.title}
-                    <img src={chevronRight} alt="" width={20} height={20} />
-                  </a>
-                ))}
-              </div>
-            )}
           </div>
         </div>
       </div>
