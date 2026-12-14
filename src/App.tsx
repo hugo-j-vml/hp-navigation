@@ -6,6 +6,7 @@ import { ControlHeader } from './components/ControlHeader/ControlHeader'
 import { DemoSwitcher } from './components/DemoSwitcher/DemoSwitcher'
 import { Header } from './components/Header/Header'
 import { TilesHeader } from './components/TilesHeader/TilesHeader'
+import { CentredHeader } from './components/CentredHeader/CentredHeader'
 import { SimpleHeader } from './components/SimpleHeader/SimpleHeader'
 import { ReferencePage } from './components/ReferencePage/ReferencePage'
 import { useMediaQuery } from './hooks/useMediaQuery'
@@ -13,6 +14,7 @@ import { baseProps } from './fixtures/base'
 import { audienceHeaderProps } from './fixtures/audienceHeader'
 import { controlHeaderProps } from './fixtures/controlHeader'
 import { tilesAudienceProps, tilesProblemLedProps } from './fixtures/tilesHeader'
+import { centredHeaderBase } from './fixtures/centredHeader'
 import { simpleHeaderBase } from './fixtures/simpleHeader'
 import { iaVariants } from './fixtures/ia'
 
@@ -28,6 +30,12 @@ const simpleVariants: Record<string, { label: string; ia: string; desktopColumns
   'problem-led-simple': { label: 'Problem-led, simple design', ia: 'problem-led', desktopColumns: 3, minHeight: '29.5rem' },
 }
 
+/** Variants that use the "centred" design (desktop only so far). */
+const centredVariants: Record<string, { label: string; ia: string; utilities: 'with-items' | 'with-logo'; minHeight: string }> = {
+  'audience-centred': { label: 'Audience-led, centred design', ia: 'audience', utilities: 'with-items', minHeight: '33.5rem' },
+  'problem-led-centred': { label: 'Problem-led, centred design', ia: 'problem-led', utilities: 'with-logo', minHeight: '31rem' },
+}
+
 /** Variants that use the "tiles" design (simple bar, tile grid menu). */
 const tilesVariants: Record<string, { label: string; props: typeof tilesAudienceProps }> = {
   'audience-tiles': { label: 'Audience-led, tiles design', props: tilesAudienceProps },
@@ -37,6 +45,7 @@ const tilesVariants: Record<string, { label: string; props: typeof tilesAudience
 const allLabels: Record<string, string> = {
   ...Object.fromEntries(Object.entries(iaVariants).map(([key, v]) => [key, v.label])),
   ...Object.fromEntries(Object.entries(simpleVariants).map(([key, v]) => [key, v.label])),
+  ...Object.fromEntries(Object.entries(centredVariants).map(([key, v]) => [key, v.label])),
   ...Object.fromEntries(Object.entries(tilesVariants).map(([key, v]) => [key, v.label])),
 }
 
@@ -45,6 +54,8 @@ const variantOrder = [
   'control',
   'audience-simple',
   'problem-led-simple',
+  'audience-centred',
+  'problem-led-centred',
   'audience-tiles',
   'problem-led-tiles',
   'audience',
@@ -91,7 +102,21 @@ export default function App() {
 
       {/* The design follows the IA: the audience-led and control IAs have their own designs. */}
       <div onClickCapture={showLinkTarget}>
-        {variant in tilesVariants ? (
+        {variant in centredVariants && isDesktop ? (
+          <CentredHeader
+            {...centredHeaderBase}
+            items={iaVariants[centredVariants[variant].ia].sections}
+            utilities={centredVariants[variant].utilities}
+            minHeight={centredVariants[variant].minHeight}
+          />
+        ) : variant in centredVariants ? (
+          // The centred design is desktop only so far: smaller screens use the simple design.
+          <SimpleHeader
+            {...simpleHeaderBase}
+            sections={iaVariants[centredVariants[variant].ia].sections}
+            desktopColumns={centredVariants[variant].ia === 'problem-led' ? 3 : undefined}
+          />
+        ) : variant in tilesVariants ? (
           <TilesHeader {...tilesVariants[variant].props} />
         ) : variant in simpleVariants ? (
           <SimpleHeader

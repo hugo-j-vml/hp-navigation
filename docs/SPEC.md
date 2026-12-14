@@ -330,6 +330,17 @@ heading link to its page (the switcher is a button, so the parent page is not
 reachable from the menu), whether the descriptions should be written copy, and
 whether tiles should show a second level on hover or press.
 
+## 1g. Centred header (desktop only so far)
+
+Component `CentredHeader` (`src/components/CentredHeader/`), props in `types.ts`. Variants `?ia=audience-centred` and `?ia=problem-led-centred`. From 1024px; below that the simple header is shown until tablet and mobile are designed.
+
+- **Bar.** Row 1 (60px): logo centred, 1px divider under it. Row 2 (72px): Search at the left, level 1 items centred (16px medium, 32px apart), Log in at the right as the orange primary button (48px high, white label and user icon). Nothing wraps; content never wider than 1200px.
+- **`utilities="with-logo"`** (problem-led, seven topics): Search and Log in move up beside the centred logo, and the topics get the full 1200px on row 2 (56px, 28px apart).
+- **Opening.** Click only. Hover shows dark red text, never opens. One panel at a time, Esc closes and returns focus, moving focus out closes, the page dims behind. The open item is dark red.
+- **Panel.** Full width, 48px top padding. Three columns of 260px (40px gap): each child of the item is a 20px medium heading, its children are 16px links (14px type token). Groups fill the shortest column in IA order. If no child has children, the children are shown as a two-column list of links instead of headings.
+- **Right module (300px).** A featured card (image, title, summary, link) in every panel except the faults and outages item, where a navy module shows the phone number 13 23 51 large (a `tel:` link) and a Report a fault online button, so a customer needs one click. There is no separate Outages item in the bar.
+- **Fixed height.** `minHeight` is sized to the tallest panel so the menu never changes height: audience 33.5rem (536px), problem-led 31rem (496px). Re-measure when the IA changes.
+
 ## 2. Accessibility
 
 - Menu triggers are `<button>` elements with `aria-expanded` and `aria-controls`.

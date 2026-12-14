@@ -42,6 +42,7 @@
   /* Type: family and weights */
   --font-family: 'Beausite Classic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-weight-regular: 400;
+  --font-weight-medium: 500;
   --font-weight-semibold: 600;
 
   /* Type: styles (Figma: website/large/...). Size, line height, tracking. */
