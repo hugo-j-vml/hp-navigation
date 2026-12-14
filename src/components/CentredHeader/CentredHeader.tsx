@@ -83,7 +83,6 @@ export function CentredHeader({
   }, [openIndex])
 
   function openSearch() {
-    setOpenIndex(null)
     setSearching(true)
     // The field is inert until it is open, so focus it once the state has applied.
     requestAnimationFrame(() => searchInput.current?.focus())
@@ -102,7 +101,8 @@ export function CentredHeader({
       action={search.href}
       data-open={searching}
       onKeyDown={(event) => {
-        if (event.key === 'Escape') {
+        // Esc closes only the field while it is open; otherwise it falls through to the menu.
+        if (event.key === 'Escape' && searching) {
           event.stopPropagation()
           closeSearch(true)
         }
@@ -120,7 +120,7 @@ export function CentredHeader({
         aria-expanded={searching ? undefined : false}
         onClick={searching ? undefined : openSearch}
       >
-        <Glyph className="centred-header__glyph" src={iconSearch} width={24} height={23} />
+        <Glyph className="centred-header__glyph" src={iconSearch} width={20} height={19} />
         <span className="centred-header__search-label" aria-hidden={searching}>
           {search.title}
         </span>
@@ -147,14 +147,14 @@ export function CentredHeader({
             searchInput.current?.focus()
           }}
         >
-          <Glyph className="centred-header__glyph" src={iconClose} width={20} height={20} />
+          <Glyph className="centred-header__glyph" src={iconClose} width={16} height={16} />
         </button>
       )}
     </form>
   )
   const loginLink = (
     <a className="centred-header__login" href={login.href}>
-      <Glyph className="centred-header__glyph" src={iconLogin} width={24} height={24} />
+      <Glyph className="centred-header__glyph" src={iconLogin} width={20} height={20} />
       {login.title}
     </a>
   )
@@ -201,7 +201,6 @@ export function CentredHeader({
                   aria-expanded={openIndex === index}
                   aria-controls={panelId}
                   onClick={() => {
-                    setSearching(false)
                     setOpenIndex(openIndex === index ? null : index)
                   }}
                 >
@@ -255,7 +254,7 @@ export function CentredHeader({
 
           {showEmergency ? (
             <aside className="centred-header__emergency" aria-label={emergency.title}>
-              <Glyph className="centred-header__glyph" src={iconOutage} width={32} height={32} />
+              <Glyph className="centred-header__glyph" src={iconOutage} width={28} height={28} />
               <h3>{emergency.title}</h3>
               <p>{emergency.text}</p>
               <a className="centred-header__phone" href={emergency.phoneHref}>
