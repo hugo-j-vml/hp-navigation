@@ -282,6 +282,8 @@ the right, and how the fault line should look on mobile.
 
 ## 1f. Tiles header (tile grid menu)
 
+**Bar layout (768px and up).** Menu and Search at the left, the logo centred (166px wide, 88px bar), Outages and Log in at the right (Figma "nav | combo | large"). The left and right columns are equal so the logo is centred whatever the width of each group. Tab order is logo, Menu, Search, Outages, Log in. Below 768px the bar is the simple header's mobile bar (logo left, icons right: Menu, Log in, Search, Outages). The simple layout keeps its own bar.
+
 **Fixed height.** The panel never changes height between tabs. Desktop has a minimum height (34rem for pills, 31rem for the rail, sized to the tallest tab). Below 1024px the panel always fills the screen under the bar and scrolls if the content is taller.
 
 **Icons.** Every tile icon is exported from the design system's `icons` component set (32px, navy), stored in `src/assets/tiles/` and named after the design system icon. No icon is drawn for the prototype. Which icon a tile gets is a keyword placeholder (`ICON_RULES` in `src/fixtures/tilesHeader.ts`); in production the CMS would supply it.

@@ -228,3 +228,77 @@
     height: calc(100vh - 72px);
   }
 }
+
+/* ---- Bar layout ------------------------------------------------------- */
+
+/*
+ * Menu and Search at the left, the logo centred, Outages and Log in at the
+ * right (Figma "nav | combo | large"). The two outer columns are equal, so the
+ * logo is centred whatever the width of each group. From 768px; below that
+ * the groups dissolve and the bar is the same logo-left bar as the simple header.
+ */
+@media (min-width: 768px) {
+  .tiles-header .simple-header__bar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+  }
+
+  .tiles-header .simple-header__logo {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .tiles-header__actions {
+    display: contents;
+  }
+
+  .tiles-header__group {
+    display: flex;
+    height: 60px;
+    grid-row: 1;
+  }
+
+  .tiles-header__group--start {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .tiles-header__group--end {
+    grid-column: 3;
+    justify-self: end;
+  }
+}
+
+/* Mobile: the groups disappear so the actions line up as before (Menu, Log in, Search, Outages). */
+@media (max-width: 767px) {
+  .tiles-header__group {
+    display: contents;
+  }
+
+  .tiles-header .simple-header__actions .simple-header__action {
+    padding: 0 var(--space-1);
+  }
+
+  .tiles-header .simple-header__actions .tiles-header__menu {
+    order: 0;
+    padding: 0 var(--space-2);
+  }
+
+  .tiles-header__login {
+    order: 1;
+  }
+
+  .tiles-header__search {
+    order: 2;
+  }
+
+  .tiles-header__outages {
+    order: 3;
+  }
+}
+
+@media (max-width: 359px) {
+  .tiles-header .simple-header__actions .tiles-header__menu {
+    padding: 0 var(--space-1);
+  }
+}

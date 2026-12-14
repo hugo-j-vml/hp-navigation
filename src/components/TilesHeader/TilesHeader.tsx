@@ -90,43 +90,47 @@ export function TilesHeader({
           <img src={logo.src} alt={logo.alt} width={166} height={62} />
         </a>
 
-        <div className="simple-header__actions">
-          <button
-            ref={menuButtonRef}
-            type="button"
-            className="simple-header__action"
-            aria-expanded={open}
-            aria-controls={panelId}
-            onClick={() => setOpen(!open)}
-          >
-            <span className="simple-header__icon">
-              {open ? (
-                <Glyph src={iconClose} width={18} height={18} />
-              ) : (
-                <Glyph className="simple-header__menu-icon" src={iconMenu} width={21} height={12} />
-              )}
-            </span>
-            <span className="simple-header__label simple-header__label--menu">{menuLabel}</span>
-          </button>
-          <a className="simple-header__action" href={login.href}>
-            <span className="simple-header__icon simple-header__icon--small">
-              <Glyph src={iconLogin} width={28} height={28} />
-            </span>
-            <span className="simple-header__label">{login.title}</span>
-          </a>
-          <a className="simple-header__action" href={search.href}>
-            <span className="simple-header__icon simple-header__icon--small">
-              <Glyph src={iconSearch} width={23} height={22} />
-            </span>
-            <span className="simple-header__label">{search.title}</span>
-          </a>
-          <a className="simple-header__action" href={outages.href}>
-            <span className="simple-header__icon simple-header__icon--small">
-              <Glyph src={iconOutage} width={28} height={28} />
-            </span>
-            <span className="simple-header__label simple-header__label--full">{outages.title}</span>
-            <span className="simple-header__label simple-header__label--short">{outages.shortTitle}</span>
-          </a>
+        <div className="simple-header__actions tiles-header__actions">
+          <div className="tiles-header__group tiles-header__group--start">
+            <button
+              ref={menuButtonRef}
+              type="button"
+              className="simple-header__action tiles-header__menu"
+              aria-expanded={open}
+              aria-controls={panelId}
+              onClick={() => setOpen(!open)}
+            >
+              <span className="simple-header__icon">
+                {open ? (
+                  <Glyph src={iconClose} width={18} height={18} />
+                ) : (
+                  <Glyph className="simple-header__menu-icon" src={iconMenu} width={21} height={12} />
+                )}
+              </span>
+              <span className="simple-header__label simple-header__label--menu">{menuLabel}</span>
+            </button>
+            <a className="simple-header__action tiles-header__search" href={search.href}>
+              <span className="simple-header__icon simple-header__icon--small">
+                <Glyph src={iconSearch} width={23} height={22} />
+              </span>
+              <span className="simple-header__label">{search.title}</span>
+            </a>
+          </div>
+          <div className="tiles-header__group tiles-header__group--end">
+            <a className="simple-header__action tiles-header__outages" href={outages.href}>
+              <span className="simple-header__icon simple-header__icon--small">
+                <Glyph src={iconOutage} width={28} height={28} />
+              </span>
+              <span className="simple-header__label simple-header__label--full">{outages.title}</span>
+              <span className="simple-header__label simple-header__label--short">{outages.shortTitle}</span>
+            </a>
+            <a className="simple-header__action tiles-header__login" href={login.href}>
+              <span className="simple-header__icon simple-header__icon--small">
+                <Glyph src={iconLogin} width={28} height={28} />
+              </span>
+              <span className="simple-header__label">{login.title}</span>
+            </a>
+          </div>
         </div>
       </div>
 
