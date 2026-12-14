@@ -319,20 +319,20 @@
 
 .centred-header__emergency h3 {
   margin: 0;
-  font-size: 1.5rem; /* 24 */
+  font-size: 1.375rem; /* 22 */
   font-weight: var(--font-weight-semibold);
-  line-height: 2rem;
+  line-height: 1.75rem;
 }
 
 .centred-header__emergency p {
   margin: 0;
-  font-size: var(--text-body-lg-size);
-  line-height: var(--text-body-lg-line);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
 }
 
 .centred-header__phone {
   margin-top: var(--space-2);
-  font-size: 4rem;
+  font-size: 2.75rem; /* 44 */
   font-weight: var(--font-weight-semibold);
   line-height: 1.1;
   letter-spacing: 0.01em;
