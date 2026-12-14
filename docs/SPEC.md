@@ -332,6 +332,16 @@ heading link to its page (the switcher is a button, so the parent page is not
 reachable from the menu), whether the descriptions should be written copy, and
 whether tiles should show a second level on hover or press.
 
+## 1h. Search field (Centred, Simple and Tiles)
+
+Shared component `SearchField` (`src/components/SearchField/`). The Search action is a button that morphs into a field in place; the Control and the legacy designs keep a plain Search link.
+
+- **Behaviour.** Click opens the field (200ms) and moves focus into it. Enter submits (`GET` to the search page, field `q`). Esc closes only the field and returns focus to the button (a second Esc then closes an open menu). Leaving an empty field closes it. A clear button (design-system close icon, 16px) appears once there is text. Search and the menus never affect each other.
+- **Centred (`inline`).** The box grows from 104px to the free space beside it, less 24px.
+- **Simple and Tiles, desktop (`bar`, from 1024px).** The closed button is the same as the other bar actions (122px: 20 padding, 28px icon, 8 gap, label, 20 padding). It grows to 280px: in Simple the row grows toward the logo and Menu and Log in move left; in Tiles it grows toward the centred logo.
+- **Simple and Tiles, below 1024px.** There is no room beside the bar items, so the open field covers the whole bar (white, blue underline), with a close button (20px close icon, 44px target) at the right. Mobile closed state is icon only, as before.
+- **One border.** Navy 1px when open, blue and slightly thicker on focus, no separate focus ring.
+
 ## 1g. Centred header (desktop only so far)
 
 Component `CentredHeader` (`src/components/CentredHeader/`), props in `types.ts`. Variants `?ia=audience-centred` and `?ia=problem-led-centred`. From 1024px; below that the simple header is shown until tablet and mobile are designed.

@@ -35,7 +35,7 @@
   color: var(--color-text);
 }
 
-.centred-header :is(a, button):not(.centred-header__search-button):focus-visible {
+.centred-header :is(a, button):focus-visible {
   outline: 2px solid var(--color-focus);
   outline-offset: 2px;
 }
@@ -112,98 +112,6 @@
 .centred-header__item:hover,
 .centred-header__item[aria-expanded='true'] {
   color: var(--color-core-dark-red);
-}
-
-/*
- * Search: a button that morphs into a field. Closed, the box is as wide as the
- * button and has no border; open, it grows to the width of its cell (the free
- * space beside the items) and shows a border. The label fades out as the
- * placeholder fades in. Width is the only property that animates layout.
- */
-.centred-header__search {
-  position: relative;
-  box-sizing: border-box;
-  width: 6.5rem;
-  max-width: 100%;
-  overflow: hidden;
-  height: 48px;
-  margin: 0;
-  border: 1px solid transparent;
-  border-radius: 4px;
-  transition:
-    width var(--duration-base) var(--ease-standard),
-    border-color var(--duration-base) var(--ease-standard);
-}
-
-.centred-header__search[data-open='true'] {
-  width: calc(100% - var(--space-6));
-  border-color: var(--color-core-navy);
-}
-
-.centred-header__search:focus-within {
-  border-color: var(--color-focus);
-  box-shadow: inset 0 0 0 1px var(--color-focus); /* thickens the one border, no second ring */
-}
-
-.centred-header__search-button {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  padding: 0 0 0 var(--space-3);
-  font-size: var(--text-body-size);
-  line-height: var(--text-body-line);
-  white-space: nowrap;
-  transition: color var(--duration-fast) var(--ease-standard);
-}
-
-.centred-header__search:not([data-open='true']) .centred-header__search-button:hover {
-  color: var(--color-core-dark-red);
-}
-
-.centred-header__search-label {
-  transition: opacity 80ms linear;
-}
-
-.centred-header__search[data-open='true'] .centred-header__search-label {
-  /* Stays in place and only fades: taking it out of flow made it jump left over the icon. */
-  opacity: 0;
-  pointer-events: none;
-}
-
-.centred-header__search-input {
-  box-sizing: border-box;
-  width: 100%;
-  height: 100%;
-  padding: 0 var(--space-3) 0 calc(var(--space-3) + 20px + var(--space-2));
-  border: 0;
-  background: none;
-  font: inherit;
-  font-size: var(--text-body-size);
-  color: var(--color-text);
-  opacity: 0;
-  pointer-events: none;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  transition: opacity 120ms linear;
-}
-
-.centred-header__search[data-open='true'] .centred-header__search-input {
-  opacity: 1;
-  pointer-events: auto;
-  transition: opacity 120ms linear 80ms; /* after the label has faded */
-}
-
-.centred-header__search-input:focus {
-  outline: none; /* the box shows focus with its border; the ring is on the box */
-}
-
-.centred-header__search-input::placeholder {
-  color: var(--color-text-muted);
 }
 
 .centred-header__glyph {
@@ -452,45 +360,4 @@
   opacity: 1;
   visibility: visible;
   transition-delay: 0s;
-}
-
-/* Closed Search button: normal focus ring. Open, the field's own border shows focus. */
-.centred-header__search:not([data-open='true']) .centred-header__search-button:focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
-}
-
-/* Clear button: the design-system close icon, replacing the browser's own cross. */
-.centred-header__search-input::-webkit-search-cancel-button,
-.centred-header__search-input::-webkit-search-decoration {
-  display: none;
-  -webkit-appearance: none;
-}
-
-.centred-header__search-clear {
-  position: absolute;
-  top: 50%;
-  right: var(--space-2);
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  transform: translateY(-50%);
-  transition: color var(--duration-fast) var(--ease-standard);
-}
-
-.centred-header__search-clear:hover {
-  color: var(--color-core-dark-red);
-}
-
-.centred-header__search-clear:focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: -2px;
-}
-
-/* Room for the clear button only once there is text to clear. */
-.centred-header__search-input:not(:placeholder-shown) {
-  padding-right: calc(var(--space-2) + 32px);
 }

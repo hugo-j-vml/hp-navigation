@@ -1,10 +1,9 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import type { NavNode } from '../../types/navigation'
-import iconClose from '../../assets/nav/icon-close.svg'
 import iconLogin from '../../assets/simple/icon-login.svg'
 import iconOutage from '../../assets/simple/icon-outage.svg'
-import iconSearch from '../../assets/simple/icon-search.svg'
+import { SearchField } from '../SearchField/SearchField'
 import { Glyph } from '../SimpleHeader/Glyph'
 import type { CentredHeaderProps } from './types'
 import './CentredHeader.css'
@@ -51,10 +50,6 @@ export function CentredHeader({
   minHeight,
 }: CentredHeaderProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
-  const [searching, setSearching] = useState(false)
-  const [query, setQuery] = useState('')
-  const searchInput = useRef<HTMLInputElement>(null)
-  const searchButton = useRef<HTMLButtonElement>(null)
   const rootRef = useRef<HTMLElement>(null)
   const buttonRefs = useRef<(HTMLButtonElement | null)[]>([])
   const panelId = useId()
@@ -82,76 +77,7 @@ export function CentredHeader({
     }
   }, [openIndex])
 
-  function openSearch() {
-    setSearching(true)
-    // The field is inert until it is open, so focus it once the state has applied.
-    requestAnimationFrame(() => searchInput.current?.focus())
-  }
-
-  function closeSearch(returnFocus: boolean) {
-    setSearching(false)
-    if (returnFocus) searchButton.current?.focus()
-  }
-
-  // The Search button morphs into a field: the label becomes the placeholder and the box grows.
-  const searchLink = (
-    <form
-      className="centred-header__search"
-      role="search"
-      action={search.href}
-      data-open={searching}
-      onKeyDown={(event) => {
-        // Esc closes only the field while it is open; otherwise it falls through to the menu.
-        if (event.key === 'Escape' && searching) {
-          event.stopPropagation()
-          closeSearch(true)
-        }
-      }}
-      onBlur={(event) => {
-        // Leaving an empty field puts the button back.
-        if (!event.currentTarget.contains(event.relatedTarget) && !searchInput.current?.value) closeSearch(false)
-      }}
-    >
-      <button
-        type={searching ? 'submit' : 'button'}
-        ref={searchButton}
-        className="centred-header__search-button"
-        aria-label={searching ? `${search.title} the site` : undefined}
-        aria-expanded={searching ? undefined : false}
-        onClick={searching ? undefined : openSearch}
-      >
-        <Glyph className="centred-header__glyph" src={iconSearch} width={20} height={19} />
-        <span className="centred-header__search-label" aria-hidden={searching}>
-          {search.title}
-        </span>
-      </button>
-      <input
-        ref={searchInput}
-        className="centred-header__search-input"
-        type="search"
-        name="q"
-        placeholder={search.title}
-        aria-label={search.title}
-        autoComplete="off"
-        tabIndex={searching ? 0 : -1}
-        value={query}
-        onChange={(event) => setQuery(event.target.value)}
-      />
-      {searching && query && (
-        <button
-          type="button"
-          className="centred-header__search-clear"
-          aria-label="Clear search"
-          onClick={() => {
-            setQuery('')
-            searchInput.current?.focus()
-          }}
-        >
-          <Glyph className="centred-header__glyph" src={iconClose} width={16} height={16} />
-        </button>
-      )}
-    </form>
-  )
+  const searchLink = <SearchField variant="inline" label={search.title} action={search.href} />
   const loginLink = (
     <a className="centred-header__login" href={login.href}>
       <Glyph className="centred-header__glyph" src={iconLogin} width={20} height={20} />

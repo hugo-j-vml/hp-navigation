@@ -1,0 +1,243 @@
+/*
+ * Search: a button that morphs into a field. Closed, the box is as wide as the
+ * button and has no border; open, it grows and shows one border (navy; blue
+ * and slightly thicker on focus, no separate focus ring). The label fades out
+ * as the placeholder fades in. Only width animates layout.
+ *
+ * Sizes come from custom properties, set per variant below:
+ *   --closed  width of the button
+ *   --open    width of the open field
+ *   --pad     space before the icon (inside the box)
+ */
+
+.search-field {
+  --closed: 104px;
+  --open: calc(100% - var(--space-6));
+  --pad: var(--space-3);
+  --icon: 20px;
+  position: relative;
+  align-self: center;
+  box-sizing: border-box;
+  width: var(--closed);
+  max-width: 100%;
+  height: 48px;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  color: var(--color-text);
+  font-family: var(--font-family);
+  transition:
+    width var(--duration-base) var(--ease-standard),
+    border-color var(--duration-base) var(--ease-standard);
+}
+
+/* Simple and Tiles bars: the closed button looks like the other bar actions. */
+.search-field[data-variant='bar'] {
+  --closed: 122px; /* 20 padding + 28 icon box + 8 gap + 46 label + 20 padding */
+  --open: 280px;
+  --pad: 20px;
+  --icon: 28px;
+}
+
+.search-field[data-open='true'] {
+  --pad: var(--space-3);
+  width: var(--open);
+  border-color: var(--color-core-navy);
+}
+
+.search-field:focus-within {
+  border-color: var(--color-focus);
+  box-shadow: inset 0 0 0 1px var(--color-focus); /* thickens the one border, no second ring */
+}
+
+.search-field__button {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0 0 0 var(--pad);
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    padding var(--duration-base) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+.search-field:not([data-open='true']) .search-field__button:hover {
+  color: var(--color-core-dark-red);
+}
+
+/* Closed button: normal focus ring. Open, the field's own border shows focus. */
+.search-field:not([data-open='true']) .search-field__button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px; /* inside: the box clips anything outside it */
+}
+
+.search-field__icon {
+  display: grid;
+  flex: none;
+  width: var(--icon);
+  height: var(--icon);
+  place-items: center;
+}
+
+.search-field__glyph {
+  display: block;
+  flex: none;
+  background-color: currentColor;
+  mask: var(--glyph) center / 100% 100% no-repeat;
+  -webkit-mask: var(--glyph) center / 100% 100% no-repeat;
+}
+
+/* The label stays put and only fades: taking it out of flow made it jump over the icon. */
+.search-field__label {
+  transition: opacity 80ms linear;
+}
+
+.search-field[data-open='true'] .search-field__label {
+  opacity: 0;
+}
+
+.search-field__input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 0 var(--space-3) 0 calc(var(--space-3) + var(--icon) + var(--space-2));
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: var(--text-body-size);
+  color: var(--color-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 120ms linear;
+}
+
+.search-field[data-open='true'] .search-field__input {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 120ms linear 80ms; /* after the label has faded */
+}
+
+.search-field__input:focus {
+  outline: none; /* the box shows focus with its border */
+}
+
+.search-field__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+/* The browser's own cross is replaced by the design-system close icon. */
+.search-field__input::-webkit-search-cancel-button,
+.search-field__input::-webkit-search-decoration {
+  display: none;
+  -webkit-appearance: none;
+}
+
+/* Room for the clear button only once there is text to clear. */
+.search-field__input:not(:placeholder-shown) {
+  padding-right: calc(var(--space-2) + 32px);
+}
+
+.search-field__clear,
+.search-field__close {
+  position: absolute;
+  top: 50%;
+  right: var(--space-2);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.search-field__clear:hover,
+.search-field__close:hover {
+  color: var(--color-core-dark-red);
+}
+
+.search-field__clear:focus-visible,
+.search-field__close:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+}
+
+/* The close button only exists for the bar variant, and only shows when the field covers the bar. */
+.search-field__close {
+  display: none;
+}
+
+/* ---- Bar variant below 1024px: the open field covers the whole bar ------ */
+
+@media (max-width: 1023px) {
+  .search-field[data-variant='bar'][data-open='true'] {
+    position: absolute;
+    inset: 0;
+    align-self: stretch; /* "center" would shrink an absolutely placed box inside the bar */
+    z-index: 3;
+    width: auto;
+    max-width: none;
+    height: auto;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: var(--color-neutral-white);
+    box-shadow: inset 0 -2px 0 var(--color-focus);
+  }
+
+  .search-field[data-variant='bar'][data-open='true'] .search-field__input {
+    padding-right: calc(var(--space-2) + 44px);
+    font-size: var(--text-body-lg-size);
+  }
+
+  .search-field[data-variant='bar'] .search-field__button {
+    padding-left: var(--nav-gutter);
+  }
+
+  .search-field[data-variant='bar'][data-open='true'] .search-field__input {
+    padding-left: calc(var(--nav-gutter) + var(--icon) + var(--space-2));
+  }
+
+  .search-field[data-variant='bar'] .search-field__clear {
+    display: none;
+  }
+
+  .search-field[data-variant='bar'] .search-field__close {
+    right: var(--nav-gutter);
+    display: flex;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* Mobile: the closed button is icon only (the label stays for screen readers). */
+@media (max-width: 767px) {
+  .search-field[data-variant='bar'] {
+    --closed: 36px;
+  }
+
+  .search-field[data-variant='bar']:not([data-open='true']) .search-field__button {
+    padding-left: var(--space-1);
+  }
+}

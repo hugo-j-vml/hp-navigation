@@ -45,6 +45,7 @@
   max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
   height: 88px;
   margin: 0 auto;
+  position: relative; /* the open search field covers the bar below 1024px */
   padding: 0 var(--nav-gutter);
 }
 

@@ -1,12 +1,12 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import type { KeyboardEvent } from 'react'
 import type { NavNode } from '../../types/navigation'
+import { SearchField } from '../SearchField/SearchField'
 import { Glyph } from '../SimpleHeader/Glyph'
 import iconClose from '../../assets/nav/icon-close.svg'
 import iconLogin from '../../assets/simple/icon-login.svg'
 import iconMenu from '../../assets/simple/icon-menu.svg'
 import iconOutage from '../../assets/simple/icon-outage.svg'
-import iconSearch from '../../assets/simple/icon-search.svg'
 import '../SimpleHeader/SimpleHeader.css'
 import { TileIconSvg } from './icons'
 import type { TilesHeaderProps } from './types'
@@ -109,12 +109,7 @@ export function TilesHeader({
               </span>
               <span className="simple-header__label simple-header__label--menu">{menuLabel}</span>
             </button>
-            <a className="simple-header__action tiles-header__search" href={search.href}>
-              <span className="simple-header__icon simple-header__icon--small">
-                <Glyph src={iconSearch} width={23} height={22} />
-              </span>
-              <span className="simple-header__label">{search.title}</span>
-            </a>
+            <SearchField variant="bar" label={search.title} action={search.href} className="tiles-header__search" labelClassName="simple-header__label" />
           </div>
           <div className="tiles-header__group tiles-header__group--end">
             <a className="simple-header__action tiles-header__outages" href={outages.href}>

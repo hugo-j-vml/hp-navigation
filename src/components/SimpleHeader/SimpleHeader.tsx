@@ -4,12 +4,12 @@ import { useMediaQuery } from '../../hooks/useMediaQuery'
 import { DESKTOP_QUERY, TABLET_QUERY } from '../AudienceHeader/breakpoints'
 import type { NavNode } from '../../types/navigation'
 import chevronRight from '../../assets/nav/chevron-right.svg'
+import { SearchField } from '../SearchField/SearchField'
 import { Glyph } from './Glyph'
 import iconClose from '../../assets/nav/icon-close.svg'
 import iconLogin from '../../assets/simple/icon-login.svg'
 import iconMenu from '../../assets/simple/icon-menu.svg'
 import iconOutage from '../../assets/simple/icon-outage.svg'
-import iconSearch from '../../assets/simple/icon-search.svg'
 import type { SimpleHeaderProps } from './types'
 import './SimpleHeader.css'
 
@@ -159,12 +159,7 @@ export function SimpleHeader({
             </span>
             <span className="simple-header__label">{login.title}</span>
           </a>
-          <a className="simple-header__action" href={search.href}>
-            <span className="simple-header__icon simple-header__icon--small">
-              <Glyph src={iconSearch} width={23} height={22} />
-            </span>
-            <span className="simple-header__label">{search.title}</span>
-          </a>
+          <SearchField variant="bar" label={search.title} action={search.href} labelClassName="simple-header__label" />
           <a className="simple-header__action" href={outages.href}>
             <span className="simple-header__icon simple-header__icon--small">
               <Glyph src={iconOutage} width={28} height={28} />
