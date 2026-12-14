@@ -180,21 +180,22 @@ export function CentredHeader({
 
           {showEmergency ? (
             <aside className="centred-header__emergency" aria-label={emergency.title}>
-              <div className="centred-header__emergency-main">
+              <div className="centred-header__emergency-block">
                 <Glyph className="centred-header__glyph" src={iconOutage} width={32} height={32} />
                 <h3>{emergency.title}</h3>
                 <p>{emergency.text}</p>
                 <a className="centred-header__phone" href={emergency.phoneHref}>
                   {emergency.phone}
                 </a>
-              </div>
-              <div className="centred-header__emergency-foot">
-                <p className="centred-header__danger">
-                  {emergency.danger.text}{' '}
-                  <a href={emergency.danger.phoneHref}>{emergency.danger.phone}</a>.
-                </p>
                 <a className="centred-header__emergency-cta" href={emergency.cta.href}>
                   {emergency.cta.title}
+                </a>
+              </div>
+              <div className="centred-header__emergency-block centred-header__emergency-block--danger">
+                <h3>{emergency.danger.title}</h3>
+                <p>{emergency.danger.text}</p>
+                <a className="centred-header__phone" href={emergency.danger.phoneHref}>
+                  {emergency.danger.phone}
                 </a>
               </div>
             </aside>

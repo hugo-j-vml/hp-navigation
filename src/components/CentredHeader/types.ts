@@ -46,8 +46,8 @@ export interface CentredHeaderProps {
     phone: string
     phoneHref: string
     cta: UtilityLink
-    /** Safety note shown under the phone number: `text`, then `phone` as a link, then a full stop. */
-    danger: { text: string; phone: string; phoneHref: string }
+    /** Second block under a divider: heading, line of copy and a large number, like the first. */
+    danger: { title: string; text: string; phone: string; phoneHref: string }
   }
   /**
    * Minimum panel height (any CSS length). Size it to the tallest panel in the

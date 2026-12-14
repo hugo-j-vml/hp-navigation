@@ -303,18 +303,18 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: var(--space-6);
+  gap: var(--space-4);
   box-sizing: border-box;
-  padding: var(--space-8);
+  padding: var(--space-6);
   background: var(--color-core-navy);
   color: var(--color-neutral-white);
 }
 
-.centred-header__emergency-main {
+.centred-header__emergency-block {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-3);
+  gap: var(--space-2);
 }
 
 .centred-header__emergency h3 {
@@ -331,7 +331,6 @@
 }
 
 .centred-header__phone {
-  margin-top: var(--space-2);
   font-size: 2.75rem; /* 44 */
   font-weight: var(--font-weight-semibold);
   line-height: 1.1;
@@ -339,24 +338,17 @@
   white-space: nowrap;
 }
 
-.centred-header__emergency-foot {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--space-5);
-  padding-top: var(--space-5);
+/* Second block, under a divider: same type as the first. */
+.centred-header__emergency-block--danger {
+  padding-top: var(--space-4);
   border-top: 1px solid rgba(255, 255, 255, 0.3);
-}
-
-/* Safety note: the 000 number is bold and underlined-free like other links, but stands out. */
-.centred-header__danger a {
-  font-weight: var(--font-weight-semibold);
 }
 
 .centred-header__emergency-cta {
   display: inline-flex;
   align-items: center;
   height: 48px;
+  margin-top: var(--space-2);
   padding: 0 var(--space-4);
   border-radius: 4px;
   background: var(--color-core-orange);
