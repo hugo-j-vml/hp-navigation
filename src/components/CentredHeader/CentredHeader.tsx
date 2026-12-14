@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import type { NavNode } from '../../types/navigation'
+import iconClose from '../../assets/nav/icon-close.svg'
 import iconLogin from '../../assets/simple/icon-login.svg'
 import iconOutage from '../../assets/simple/icon-outage.svg'
 import iconSearch from '../../assets/simple/icon-search.svg'
@@ -51,6 +52,7 @@ export function CentredHeader({
 }: CentredHeaderProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
   const [searching, setSearching] = useState(false)
+  const [query, setQuery] = useState('')
   const searchInput = useRef<HTMLInputElement>(null)
   const searchButton = useRef<HTMLButtonElement>(null)
   const rootRef = useRef<HTMLElement>(null)
@@ -132,7 +134,22 @@ export function CentredHeader({
         aria-label={search.title}
         autoComplete="off"
         tabIndex={searching ? 0 : -1}
+        value={query}
+        onChange={(event) => setQuery(event.target.value)}
       />
+      {searching && query && (
+        <button
+          type="button"
+          className="centred-header__search-clear"
+          aria-label="Clear search"
+          onClick={() => {
+            setQuery('')
+            searchInput.current?.focus()
+          }}
+        >
+          <Glyph className="centred-header__glyph" src={iconClose} width={20} height={20} />
+        </button>
+      )}
     </form>
   )
   const loginLink = (
