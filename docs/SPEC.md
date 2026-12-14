@@ -293,6 +293,10 @@ two levels are shown:
   no children and no description show no summary. Icons are chosen by keyword
   in the prototype; production would take them from the CMS.
 
+Tabs reserve their semibold width (a hidden copy of the label, `data-label` and
+`::after`), so selecting a tab never shifts the others. No fixed pixel widths, so
+CMS label changes still fit.
+
 Switcher by IA (the `tabStyle` prop):
 
 - Audience-led: `pills`. The three audiences (Home, Business, Contractors &

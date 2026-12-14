@@ -41,6 +41,23 @@
   transition: background-color var(--duration-fast) var(--ease-standard);
 }
 
+/* Reserves the semibold width of the label (hidden copy of the same text), so
+   choosing a tab never changes its width or nudges the tabs beside it. */
+.tiles-header__tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tiles-header__tab::after {
+  content: attr(data-label);
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+  font-weight: var(--font-weight-semibold);
+}
+
 .tiles-header__tab[aria-selected='true'] {
   background: #e0ecff;
   font-weight: var(--font-weight-semibold);
@@ -141,6 +158,7 @@
 }
 
 .tiles-header__inner[data-tab-style='rail'] .tiles-header__tab {
+  align-items: flex-start;
   width: 100%;
   text-align: left;
   font-size: var(--text-body-lg-size);

@@ -144,6 +144,7 @@ export function TilesHeader({
                   aria-controls={`${panelId}-tiles`}
                   tabIndex={index === tabIndex ? 0 : -1}
                   className="tiles-header__tab"
+                data-label={item.title}
                   onClick={() => setTabIndex(index)}
                   onKeyDown={(e) => onTabKeyDown(e, index)}
                 >
