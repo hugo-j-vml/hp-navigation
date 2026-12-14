@@ -38,6 +38,10 @@ html { pointer-events: none; }
 @media (min-width: 48em) {
   .swiper-slide:not(:only-child) { width: 360px; margin-right: 24px; }
 }
+/* Desktop: the quick-links band sits below the hero instead of overlapping it, so the whole image (and the button) shows and the red band is only as tall as its links. */
+@media (min-width: 64em) {
+  .hero-banner-utility-bar.u-background-wavy-line { margin-top: 0; padding-top: 24px; }
+}
 /* Hero carousel: below desktop the controls sit inside the navy block, so give it room. */
 @media (max-width: 63.99em) {
   /* The quick-links band overlaps the hero by this much (as on the live site). */
