@@ -3,6 +3,7 @@ import type { KeyboardEvent } from 'react'
 import type { NavNode } from '../../types/navigation'
 import { SearchField } from '../SearchField/SearchField'
 import { Glyph } from '../SimpleHeader/Glyph'
+import chevronRight from '../../assets/nav/chevron-right.svg'
 import iconClose from '../../assets/nav/icon-close.svg'
 import iconLogin from '../../assets/simple/icon-login.svg'
 import iconMenu from '../../assets/simple/icon-menu.svg'
@@ -159,6 +160,12 @@ export function TilesHeader({
             aria-labelledby={`${panelId}-tab-${tabIndex}`}
             className="tiles-header__content"
           >
+            {tabStyle === 'rail' && tab && (
+              <a className="tiles-header__section" href={tab.href}>
+                {tab.title}
+                <Glyph src={chevronRight} width={24} height={24} />
+              </a>
+            )}
             <ul className="tiles-header__grid">
               {(tab?.children ?? []).map((item) => {
                 const text = summary(item)

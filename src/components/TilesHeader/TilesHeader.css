@@ -6,6 +6,7 @@
  */
 
 .tiles-header__inner {
+  --section-row: 3rem; /* height of the section heading row (problem-led rail) */
   box-sizing: border-box;
   max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
   margin: 0 auto;
@@ -124,11 +125,39 @@
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr);
   column-gap: var(--space-8);
-  min-height: 31rem; /* tallest topic in the rail layout */
+  min-height: 32.25rem; /* tallest topic in the rail layout (with the section heading row) */
 }
 
+/* The list starts level with the first tile, under the section heading's row. */
 .tiles-header__inner[data-tab-style='rail'] .tiles-header__switcher {
+  align-items: flex-start;
+  margin-top: var(--section-row);
   margin-bottom: 0;
+}
+
+/* Section heading: a link to the topic's landing page, above the tiles. */
+.tiles-header__section {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  height: var(--section-row);
+  font-size: 1.375rem; /* 22 */
+  font-weight: var(--font-weight-semibold);
+  line-height: 1.75rem;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.tiles-header__section:hover {
+  color: var(--color-core-dark-red);
+}
+
+.tiles-header__section .simple-header__glyph {
+  flex: none;
+  transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.tiles-header__section:hover .simple-header__glyph {
+  transform: translateX(4px);
 }
 
 .tiles-header__inner[data-tab-style='rail'] .tiles-header__tabs {
@@ -165,6 +194,7 @@
   }
 
   .tiles-header__inner[data-tab-style='rail'] .tiles-header__switcher {
+    margin-top: 0;
     margin-bottom: var(--space-8);
   }
 
