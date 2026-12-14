@@ -19,7 +19,7 @@ import './SimpleHeader.css'
  * tap, or the right arrow key) opens its children in the next column, and so
  * on to any depth. Items without children are plain links.
  *
- * How many columns are visible depends on the screen: 4 on desktop, 2 on
+ * How many columns are visible depends on the screen: 4 on desktop (or `desktopColumns`), 2 on
  * tablet, 1 on mobile. When the path is deeper than that, the earlier columns
  * are hidden and a Back button appears, so one component covers every size.
  *
@@ -27,10 +27,18 @@ import './SimpleHeader.css'
  * except the last. Column 0 is `sections`; column n is the children of the item
  * chosen in column n - 1.
  */
-export function SimpleHeader({ logo, sections, menuLabel, login, search, outages }: SimpleHeaderProps) {
+export function SimpleHeader({
+  logo,
+  sections,
+  desktopColumns = 4,
+  menuLabel,
+  login,
+  search,
+  outages,
+}: SimpleHeaderProps) {
   const isDesktop = useMediaQuery(DESKTOP_QUERY)
   const isTablet = useMediaQuery(TABLET_QUERY)
-  const visibleColumns = isDesktop ? 4 : isTablet ? 2 : 1
+  const visibleColumns = isDesktop ? desktopColumns : isTablet ? 2 : 1
 
   const [open, setOpen] = useState(false)
   const [path, setPath] = useState<number[]>([])

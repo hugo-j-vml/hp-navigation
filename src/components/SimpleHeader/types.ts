@@ -11,6 +11,11 @@ export interface SimpleHeaderProps {
   logo: { src: string; alt: string; href: string }
   /** Level 1 of the IA. The mega menu reveals deeper levels as visitors interact. */
   sections: NavNode[]
+  /**
+   * Columns visible on desktop (default 4). Fewer columns make each one wider,
+   * which suits a shallow IA. Tablet and mobile always show 2 and 1.
+   */
+  desktopColumns?: number
   /** Label on the Menu button. */
   menuLabel: string
   login: UtilityLink

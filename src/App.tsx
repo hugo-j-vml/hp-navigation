@@ -22,9 +22,10 @@ const DEFAULT_VARIANT = 'control'
  * Variants that use the "simple" design (slim bar and mega menu) with one of
  * the IAs. The key goes in ?ia=; `ia` names the IA tree it shows.
  */
-const simpleVariants: Record<string, { label: string; ia: string }> = {
+const simpleVariants: Record<string, { label: string; ia: string; desktopColumns?: number }> = {
   'audience-simple': { label: 'Audience-led, simple design', ia: 'audience' },
-  'problem-led-simple': { label: 'Problem-led, simple design', ia: 'problem-led' },
+  // Shallow IA (3 levels): 3 wider columns, so labels do not wrap.
+  'problem-led-simple': { label: 'Problem-led, simple design', ia: 'problem-led', desktopColumns: 3 },
 }
 
 /** Variants that use the "tiles" design (simple bar, tile grid menu). */
@@ -82,6 +83,7 @@ export default function App() {
           <SimpleHeader
             {...simpleHeaderBase}
             sections={iaVariants[simpleVariants[variant].ia].sections}
+            desktopColumns={simpleVariants[variant].desktopColumns}
           />
         ) : variant === 'audience' ? (
           <AudienceHeader {...audienceHeaderProps} />

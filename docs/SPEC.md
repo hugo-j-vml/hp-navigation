@@ -255,7 +255,8 @@ one column at a time:
 - The chosen item has a pale grey background. Chevrons mark items that open, and
   nudge 4px to the right on hover.
 
-Columns visible: 4 from 1024px, 2 from 768px, 1 below that. When the chosen path
+Columns visible: 4 from 1024px (3 in the problem-led variant, via the
+`desktopColumns` prop, so each column is wider and labels do not wrap), 2 from 768px, 1 below that. When the chosen path
 is deeper than the visible columns, the earlier ones are hidden and a Back
 button appears, so mobile works as a drill-in list without a separate design.
 In the bar: from 1024px all four items show their text. On tablet (768 to
