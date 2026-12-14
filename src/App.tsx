@@ -34,11 +34,25 @@ const tilesVariants: Record<string, { label: string; props: typeof tilesAudience
   'problem-led-tiles': { label: 'Problem-led, tiles design', props: tilesProblemLedProps },
 }
 
-const variantLabels: Record<string, string> = {
+const allLabels: Record<string, string> = {
   ...Object.fromEntries(Object.entries(iaVariants).map(([key, v]) => [key, v.label])),
   ...Object.fromEntries(Object.entries(simpleVariants).map(([key, v]) => [key, v.label])),
   ...Object.fromEntries(Object.entries(tilesVariants).map(([key, v]) => [key, v.label])),
 }
+
+/** Order in the chooser: control first, the designed variants, then the plain audience-led and problem-led. */
+const variantOrder = [
+  'control',
+  'audience-simple',
+  'problem-led-simple',
+  'audience-tiles',
+  'problem-led-tiles',
+  'audience',
+  'problem-led',
+]
+const variantLabels: Record<string, string> = Object.fromEntries(
+  variantOrder.filter((key) => key in allLabels).map((key) => [key, allLabels[key]]),
+)
 
 /** Reads ?ia=audience etc. so a specific variant can be shared as a link. */
 function initialVariant(): string {
