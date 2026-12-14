@@ -16,6 +16,12 @@ export interface SimpleHeaderProps {
    * which suits a shallow IA. Tablet and mobile always show 2 and 1.
    */
   desktopColumns?: number
+  /**
+   * Minimum height of the menu on tablet and desktop (any CSS length). Size it
+   * to the tallest column in the IA so the menu never changes height when a
+   * visitor picks a different item. Default 26.25rem.
+   */
+  minHeight?: string
   /** Label on the Menu button. */
   menuLabel: string
   login: UtilityLink

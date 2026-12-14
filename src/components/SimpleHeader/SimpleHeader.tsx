@@ -31,6 +31,7 @@ export function SimpleHeader({
   logo,
   sections,
   desktopColumns = 4,
+  minHeight,
   menuLabel,
   login,
   search,
@@ -182,7 +183,7 @@ export function SimpleHeader({
         // Closed panels are removed from the tab order and the accessibility tree.
         inert={!open}
       >
-        <div className="simple-header__columns" style={{ '--columns': visibleColumns } as React.CSSProperties}>
+        <div className="simple-header__columns" style={{ '--columns': visibleColumns, '--columns-min-height': minHeight } as React.CSSProperties}>
           {shown.map(({ parent, items }, offset) => {
             const column = firstVisible + offset
             return (

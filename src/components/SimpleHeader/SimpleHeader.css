@@ -151,7 +151,8 @@
   grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
   box-sizing: border-box;
   max-width: calc(var(--nav-container-max) + 2 * var(--nav-gutter));
-  min-height: 420px;
+  /* Sized to the tallest column so the menu never changes height (minHeight prop). */
+  min-height: var(--columns-min-height, 26.25rem);
   margin: 0 auto;
   padding: 0 var(--nav-gutter);
 }

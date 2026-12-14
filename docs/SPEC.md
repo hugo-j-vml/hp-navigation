@@ -255,6 +255,11 @@ one column at a time:
 - The chosen item has a pale grey background. Chevrons mark items that open, and
   nudge 4px to the right on hover.
 
+Fixed height (tablet and desktop): the menu never changes height as items are
+chosen. Its minimum height (the `minHeight` prop) is set to the tallest column in
+the IA: 34rem (544px) for audience-led, 29.5rem (472px) for problem-led. Measure
+it again whenever the IA changes. Mobile is a drill-in list and sizes to content.
+
 Columns visible: 4 from 1024px (3 in the problem-led variant, via the
 `desktopColumns` prop, so each column is wider and labels do not wrap), 2 from 768px, 1 below that. When the chosen path
 is deeper than the visible columns, the earlier ones are hidden and a Back
