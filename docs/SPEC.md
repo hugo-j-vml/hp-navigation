@@ -233,6 +233,10 @@ the icon and label both go dark red, and the Menu item stays dark red while the
 menu is open. Login, Search and Outages icons are 28px (Search 23x22), a touch
 smaller than the 32px box before; the hamburger and close icons keep their size.
 
+Selected items (the open parent in each column) show a dark red label and
+chevron, and keep the light grey fill. The chevron is a CSS mask filled with the
+text colour, so it also goes dark red on hover. Simple design only.
+
 Mega menu: opens under the bar on click of Menu, full width, with the page
 dimmed and blurred behind it. Content is limited to 1200px. It reveals the IA
 one column at a time:

@@ -220,7 +220,7 @@ export function SimpleHeader({ logo, sections, menuLabel, login, search, outages
                             onClick={() => choose(column, index)}
                           >
                             <span>{item.title}</span>
-                            <img src={chevronRight} alt="" width={24} height={24} />
+                            <Glyph src={chevronRight} width={24} height={24} />
                           </button>
                         ) : (
                           <a href={item.href} {...common}>

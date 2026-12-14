@@ -236,18 +236,22 @@
   transition: background-color var(--duration-fast) var(--ease-standard);
 }
 
-.simple-header__item img {
+.simple-header__item img,
+.simple-header__item .simple-header__glyph {
   flex: none;
   transition: transform var(--duration-fast) var(--ease-standard);
 }
 
 /* A small nudge on hover shows the chevron items open something. */
-.simple-header__item:hover img {
+.simple-header__item:hover img,
+.simple-header__item:hover .simple-header__glyph {
   transform: translateX(4px);
 }
 
+/* Selected: dark red label and chevron (the chevron is a mask, so it follows the text colour). */
 .simple-header__item[data-active='true'] {
   background: var(--color-surface-alt);
+  color: var(--color-core-dark-red);
 }
 
 /* Deeper columns read as supporting links, so they are a step lighter. */
