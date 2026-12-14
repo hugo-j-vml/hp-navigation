@@ -179,7 +179,7 @@
   box-sizing: border-box;
   width: 100%;
   height: 100%;
-  padding: 0 calc(var(--space-2) + 32px) 0 calc(var(--space-3) + 24px + var(--space-2));
+  padding: 0 var(--space-3) 0 calc(var(--space-3) + 24px + var(--space-2));
   border: 0;
   background: none;
   font: inherit;
@@ -488,4 +488,9 @@
 .centred-header__search-clear:focus-visible {
   outline: 2px solid var(--color-focus);
   outline-offset: -2px;
+}
+
+/* Room for the clear button only once there is text to clear. */
+.centred-header__search-input:not(:placeholder-shown) {
+  padding-right: calc(var(--space-2) + 32px);
 }

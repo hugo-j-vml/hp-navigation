@@ -130,7 +130,7 @@ export function CentredHeader({
         className="centred-header__search-input"
         type="search"
         name="q"
-        placeholder={`${search.title} Horizon Power`}
+        placeholder={search.title}
         aria-label={search.title}
         autoComplete="off"
         tabIndex={searching ? 0 : -1}
