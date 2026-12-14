@@ -5,6 +5,13 @@
  */
 import type { NavNode, UtilityLink } from '../../types/navigation'
 
+export interface FeaturedCard {
+  image: { src: string; alt: string }
+  title: string
+  summary: string
+  cta: { label: string; href: string }
+}
+
 export interface CentredHeaderProps {
   logo: { src: string; alt: string; href: string }
   /** Level 1 of the IA. Each item with children opens a panel. */
@@ -19,12 +26,12 @@ export interface CentredHeaderProps {
   search: UtilityLink
   login: UtilityLink
   /** Card shown beside the columns in every panel except the emergency one. */
-  featured: {
-    image: { src: string; alt: string }
-    title: string
-    summary: string
-    cta: { label: string; href: string }
-  }
+  featured: FeaturedCard
+  /**
+   * Cards for particular items, keyed by the item's `href`, so the card
+   * changes from menu to menu. Items not listed use `featured`.
+   */
+  featuredByHref?: Record<string, FeaturedCard>
   /**
    * Replaces the featured card in the panel of one item (the faults and
    * outages item), so the fault line is one click from the bar.

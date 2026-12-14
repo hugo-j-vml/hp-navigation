@@ -45,6 +45,7 @@ export function CentredHeader({
   search,
   login,
   featured,
+  featuredByHref,
   emergency,
   minHeight,
 }: CentredHeaderProps) {
@@ -96,6 +97,7 @@ export function CentredHeader({
 
   const groups = node?.children ?? []
   const flat = groups.length > 0 && groups.every((g) => !g.children?.length)
+  const card = (node && featuredByHref?.[node.href]) || featured
   const showEmergency = node !== null && node.href === emergency.forHref
 
   return (
@@ -192,12 +194,12 @@ export function CentredHeader({
               </a>
             </aside>
           ) : (
-            <a className="centred-header__featured" href={featured.cta.href}>
-              <img src={featured.image.src} alt={featured.image.alt} />
+            <a className="centred-header__featured" href={card.cta.href}>
+              <img src={card.image.src} alt={card.image.alt} />
               <span className="centred-header__featured-body">
-                <span className="centred-header__featured-title">{featured.title}</span>
-                <span className="centred-header__featured-summary">{featured.summary}</span>
-                <span className="centred-header__featured-cta">{featured.cta.label}</span>
+                <span className="centred-header__featured-title">{card.title}</span>
+                <span className="centred-header__featured-summary">{card.summary}</span>
+                <span className="centred-header__featured-cta">{card.cta.label}</span>
               </span>
             </a>
           )}

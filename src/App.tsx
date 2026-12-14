@@ -14,7 +14,7 @@ import { baseProps } from './fixtures/base'
 import { audienceHeaderProps } from './fixtures/audienceHeader'
 import { controlHeaderProps } from './fixtures/controlHeader'
 import { tilesAudienceProps, tilesProblemLedProps } from './fixtures/tilesHeader'
-import { centredHeaderBase } from './fixtures/centredHeader'
+import { audienceFeatured, centredHeaderBase, problemLedFeatured } from './fixtures/centredHeader'
 import { simpleHeaderBase } from './fixtures/simpleHeader'
 import { iaVariants } from './fixtures/ia'
 
@@ -127,6 +127,7 @@ export default function App() {
             {...centredHeaderBase}
             items={iaVariants[centredVariants[variant].ia].sections}
             utilities={centredVariants[variant].utilities}
+            featuredByHref={centredVariants[variant].ia === 'audience' ? audienceFeatured : problemLedFeatured}
             minHeight={centredVariants[variant].minHeight}
           />
         ) : variant in centredVariants ? (
