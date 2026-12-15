@@ -13,8 +13,8 @@ import { useMediaQuery } from './hooks/useMediaQuery'
 import { baseProps } from './fixtures/base'
 import { audienceHeaderProps } from './fixtures/audienceHeader'
 import { controlHeaderProps } from './fixtures/controlHeader'
-import { tilesAudienceProps, tilesProblemLedProps } from './fixtures/tilesHeader'
-import { audienceFeatured, centredHeaderBase, problemLedFeatured } from './fixtures/centredHeader'
+import { tilesAudienceProps, tilesControlProps, tilesProblemLedProps } from './fixtures/tilesHeader'
+import { audienceFeatured, centredHeaderBase, controlFeatured, problemLedFeatured } from './fixtures/centredHeader'
 import { simpleHeaderBase } from './fixtures/simpleHeader'
 import { iaVariants } from './fixtures/ia'
 
@@ -28,18 +28,22 @@ const simpleVariants: Record<string, { label: string; ia: string; desktopColumns
   'audience-simple': { label: 'Audience-led, simple design', ia: 'audience', minHeight: '34rem' },
   // Shallow IA (3 levels): 3 wider columns, so labels do not wrap.
   'problem-led-simple': { label: 'Problem-led, simple design', ia: 'problem-led', desktopColumns: 3, minHeight: '29.5rem' },
+  // Sized to the tallest item (Contractors & installers, 11 links); re-measure when the IA changes.
+  'control-simple': { label: 'Control IA, simple design', ia: 'control', minHeight: '52.25rem' },
 }
 
 /** Variants that use the "centred" design (desktop only so far). */
-const centredVariants: Record<string, { label: string; ia: string; utilities: 'with-items' | 'with-logo'; minHeight: string }> = {
-  'audience-centred': { label: 'Audience-led, centred design', ia: 'audience', utilities: 'with-items', minHeight: '33.5rem' },
-  'problem-led-centred': { label: 'Problem-led, centred design', ia: 'problem-led', utilities: 'with-logo', minHeight: '32.5rem' },
+const centredVariants: Record<string, { label: string; ia: string; utilities: 'with-items' | 'with-logo'; minHeight: string; emergencyHref: string }> = {
+  'audience-centred': { label: 'Audience-led, centred design', ia: 'audience', utilities: 'with-items', minHeight: '33.5rem', emergencyHref: '/outages-and-safety' },
+  'problem-led-centred': { label: 'Problem-led, centred design', ia: 'problem-led', utilities: 'with-logo', minHeight: '32.5rem', emergencyHref: '/outages-and-safety' },
+  'control-centred': { label: 'Control IA, centred design', ia: 'control', utilities: 'with-logo', minHeight: '33.5rem', emergencyHref: '/faults-and-outages' },
 }
 
 /** Variants that use the "tiles" design (simple bar, tile grid menu). */
 const tilesVariants: Record<string, { label: string; props: typeof tilesAudienceProps }> = {
   'audience-tiles': { label: 'Audience-led, tiles design', props: tilesAudienceProps },
   'problem-led-tiles': { label: 'Problem-led, tiles design', props: tilesProblemLedProps },
+  'control-tiles': { label: 'Control IA, tiles design', props: tilesControlProps },
 }
 
 /** The two dropdowns in the chooser. A variant key is the IA plus the layout. */
@@ -53,7 +57,13 @@ const layouts = [
 const iaTypes = [
   { value: 'audience', label: 'Audience-led' },
   { value: 'problem-led', label: 'Problem-led' },
+  { value: 'control', label: 'Control IA (current site)' },
 ]
+
+/** The legacy designs only exist for the audience-led and problem-led IAs. */
+function iaTypesFor(layout: string) {
+  return layout === 'legacy' ? iaTypes.filter((i) => i.value !== 'control') : iaTypes
+}
 
 /** Variant key (also the ?ia= value) for a layout and IA. The legacy designs use the bare IA name. */
 function variantKey(layout: string, ia: string): string {
@@ -70,7 +80,9 @@ function splitKey(key: string): { layout: string; ia: string } {
   return { layout: 'legacy', ia: key }
 }
 
-const validKeys = new Set(layouts.flatMap((l) => iaTypes.map((i) => variantKey(l.value, i.value))))
+const validKeys = new Set(
+  layouts.flatMap((l) => iaTypesFor(l.value).map((i) => variantKey(l.value, i.value))),
+)
 
 /** Reads ?ia=audience etc. so a specific variant can be shared as a link. */
 function initialVariant(): string {
@@ -108,11 +120,12 @@ export default function App() {
             label: 'Layout',
             options: layouts,
             value: layout,
-            onChange: (next) => choose(variantKey(next, ia)),
+            // Keep the IA when the new layout has it; the legacy designs have no control IA.
+            onChange: (next) => choose(variantKey(next, next === 'legacy' && ia === 'control' ? 'audience' : ia)),
           },
           {
             label: 'IA type',
-            options: layout === 'control' ? [{ value: 'control', label: 'Current site IA' }] : iaTypes,
+            options: layout === 'control' ? [{ value: 'control', label: 'Current site IA' }] : iaTypesFor(layout),
             value: layout === 'control' ? 'control' : ia,
             onChange: (next) => choose(variantKey(layout, next)),
             disabled: layout === 'control',
@@ -127,7 +140,8 @@ export default function App() {
             {...centredHeaderBase}
             items={iaVariants[centredVariants[variant].ia].sections}
             utilities={centredVariants[variant].utilities}
-            featuredByHref={centredVariants[variant].ia === 'audience' ? audienceFeatured : problemLedFeatured}
+            emergency={{ ...centredHeaderBase.emergency, forHref: centredVariants[variant].emergencyHref }}
+            featuredByHref={{ audience: audienceFeatured, 'problem-led': problemLedFeatured, control: controlFeatured }[centredVariants[variant].ia]}
             minHeight={centredVariants[variant].minHeight}
           />
         ) : variant in centredVariants ? (
@@ -135,7 +149,7 @@ export default function App() {
           <SimpleHeader
             {...simpleHeaderBase}
             sections={iaVariants[centredVariants[variant].ia].sections}
-            desktopColumns={centredVariants[variant].ia === 'problem-led' ? 3 : undefined}
+            desktopColumns={centredVariants[variant].ia === 'audience' ? undefined : 3}
           />
         ) : variant in tilesVariants ? (
           <TilesHeader {...tilesVariants[variant].props} />

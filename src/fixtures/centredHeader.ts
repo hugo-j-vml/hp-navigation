@@ -106,3 +106,13 @@ export const problemLedFeatured: Record<string, FeaturedCard> = {
   '/help-and-support': promos.safety,
   '/our-community-and-impact': promos.bikes,
 }
+
+/** The current site's IA: seven level 1 items, one of them (Faults & outages) is the emergency one. */
+export const controlFeatured: Record<string, FeaturedCard> = {
+  '/for-home': promos.concession,
+  '/for-business': promos.audit,
+  '/contractors-and-installers': promos.plugInSolar,
+  '/help-and-support': promos.safety,
+  '/your-community': promos.bikes,
+  '/about-us': promos.regional,
+}

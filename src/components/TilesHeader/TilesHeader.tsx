@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react'
-import type { KeyboardEvent } from 'react'
+import type { CSSProperties, KeyboardEvent } from 'react'
 import type { NavNode } from '../../types/navigation'
 import { SearchField } from '../SearchField/SearchField'
 import { Glyph } from '../SimpleHeader/Glyph'
@@ -39,6 +39,8 @@ export function TilesHeader({
   logo,
   tabs,
   tabStyle,
+  tileColumns = 2,
+  minHeight,
   iconFor,
   menuLabel,
   login,
@@ -131,7 +133,12 @@ export function TilesHeader({
       </div>
 
       <div id={panelId} className="simple-header__panel" data-open={open} inert={!open}>
-        <div className="tiles-header__inner" data-tab-style={tabStyle}>
+        <div
+          className="tiles-header__inner"
+          data-tab-style={tabStyle}
+          data-tile-columns={tileColumns}
+          style={minHeight ? ({ '--tiles-min-height': minHeight } as CSSProperties) : undefined}
+        >
           <div className="tiles-header__switcher">
             <div className="tiles-header__tabs" role="tablist" aria-label="Menu sections">
               {tabs.map((item, index) => (

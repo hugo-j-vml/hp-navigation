@@ -13,7 +13,7 @@
   padding: var(--space-8) var(--nav-gutter);
   /* Fixed minimum height so the menu does not jump when a tab or tile text
      changes the content height. Sized to the tallest tab (audience-led). */
-  min-height: 34rem;
+  min-height: var(--tiles-min-height, 34rem);
 }
 
 /* ---- Switcher --------------------------------------------------------- */
@@ -125,7 +125,7 @@
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr);
   column-gap: var(--space-8);
-  min-height: 32.25rem; /* tallest topic in the rail layout (with the section heading row) */
+  min-height: var(--tiles-min-height, 32.25rem); /* tallest topic in the rail layout (with the section heading row) */
 }
 
 /* The list starts level with the first tile, under the section heading's row. */
@@ -178,6 +178,10 @@
 
 .tiles-header__inner[data-tab-style='rail'] .tiles-header__grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tiles-header__inner[data-tab-style='rail'][data-tile-columns='3'] .tiles-header__grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 /* ---- Tablet and mobile ------------------------------------------------ */

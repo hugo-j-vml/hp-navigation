@@ -1,6 +1,7 @@
 import type { TileIcon, TilesHeaderProps } from '../components/TilesHeader/types'
 import type { NavNode } from '../types/navigation'
 import { audience } from './ia/audience'
+import { control } from './ia/control'
 import { problemLed } from './ia/problem-led'
 import { simpleHeaderBase } from './simpleHeader'
 
@@ -37,4 +38,14 @@ export const tilesProblemLedProps: TilesHeaderProps = {
   logo, menuLabel, login, search, outages, iconFor,
   tabs: problemLed,
   tabStyle: 'rail',
+}
+
+/** Control IA: seven items, so a rail too. */
+export const tilesControlProps: TilesHeaderProps = {
+  logo, menuLabel, login, search, outages, iconFor,
+  tabs: control,
+  tabStyle: 'rail',
+  tileColumns: 3,
+  // Sized to the tallest topic (Contractors & installers, 11 tiles); re-measure when the IA changes.
+  minHeight: '52.5rem',
 }

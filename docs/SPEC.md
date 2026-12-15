@@ -334,6 +334,15 @@ heading link to its page (the switcher is a button, so the parent page is not
 reachable from the menu), whether the descriptions should be written copy, and
 whether tiles should show a second level on hover or press.
 
+## 1g-2. Control IA in the designed layouts
+
+The IA dropdown offers **Control IA (current site)** for Simple, Centred and Tiles (not the legacy designs). It is the current site's seven level 1 items (For home, For business, Contractors & installers, Faults & outages, Help & support, Your community, About us), generated from `docs/ia/control.csv` like the others.
+
+- **Simple.** Works as is (any depth). Menu height fixed at 52.25rem, sized to Contractors & installers (11 level 2 items), the tallest.
+- **Tiles.** A rail (seven items) with 3 tiles per row (`tileColumns`). Only two levels show as tiles; level 3 appears as the tile summary. Height fixed at 52.5rem (`minHeight`).
+- **Centred.** Search and Log in beside the logo (seven items). Level 2 are headings and level 3 links; level 4 is not shown. Faults & outages (`/faults-and-outages`) gets the emergency module (`emergency.forHref`), the other six get cards. Height fixed at 33.5rem.
+- The Control IA has far more links per item than the other two, so a fixed height sized to the tallest item leaves the shorter items with a lot of empty space in Simple and Tiles. Re-measure when the IA changes.
+
 ## 1h. Search field (Centred, Simple and Tiles)
 
 Shared component `SearchField` (`src/components/SearchField/`). The Search action is a button that morphs into a field in place; the Control and the legacy designs keep a plain Search link.

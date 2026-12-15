@@ -20,6 +20,8 @@ export interface TilesHeaderProps extends Omit<SimpleHeaderProps, 'sections'> {
    * "rail" is a vertical list beside the tiles, suited to many.
    */
   tabStyle: 'pills' | 'rail'
+  /** Tiles per row beside the rail (default 2). A broad IA with many tiles per topic suits 3. */
+  tileColumns?: 2 | 3
   /** Picks a tile's icon. In production the CMS would supply it. */
   iconFor: (node: NavNode) => TileIcon
 }
